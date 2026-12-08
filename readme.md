@@ -77,4 +77,158 @@ Dataset Doctor aims to identify these problems through automated validation and 
 | DuckDB | Analytical queries |
 | Scikit-learn | Planned anomaly detection |
 | Matplotlib | Data visualization |
-| Pytest | Automated testing
+| Pytest | Automated testing |
+| Typer | Command-line interface |
+| Rich | Terminal reporting |
+| Hugging Face Hub | Dataset access |
+
+## Project Structure
+
+```text
+dataset-doctor/
+│
+├── datasets/
+│   ├── raw/
+│   ├── processed/
+│   └── quarantine/
+│
+├── src/dataset_doctor/
+│   ├── ingestion/
+│   │   ├── hub.py
+│   │   └── inspector.py
+│   │
+│   ├── validators/
+│   │   ├── timestamps.py
+│   │   ├── frames.py
+│   │   ├── values.py
+│   │   ├── schema.py
+│   │   ├── sensors.py
+│   │   ├── discontinuities.py
+│   │   ├── synchronization.py
+│   │   └── runner.py
+│   │
+│   ├── anomaly/
+│   ├── scoring/
+│   ├── fault_injection/
+│   ├── release/
+│   ├── monitoring/
+│   ├── config.py
+│   ├── logging_config.py
+│   └── cli.py
+│
+├── tests/
+├── experiments/
+│   └── fault_detection/
+├── scripts/
+├── benchmarks/
+├── reports/
+├── configs/
+├── README.md
+└── pyproject.toml
+```
+
+## Dataset
+
+The initial implementation uses the public **LeRobot PushT dataset**.
+
+Dataset source: https://huggingface.co/datasets/lerobot/pusht
+
+A downloaded Parquet shard contains robot state observations, actions, episode indices, frame indices, timestamps, and task-related information.
+
+The current local sample includes:
+
+- 25,650 rows
+- 26 Parquet row groups
+- Two-dimensional observation state
+- Two-dimensional action vectors
+- Episode and frame identifiers
+- Timestamp information
+
+These figures describe the inspected Parquet shard, not necessarily the entire dataset.
+
+## Running the Project
+
+Clone the repository:
+
+```bash
+git clone https://github.com/dineshkrishnakumarkaushik2006-netizen/dataset-doctor.git
+
+cd dataset-doctor
+```
+
+Activate the virtual environment:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the project:
+
+```bash
+pip install -e ".[dev]"
+```
+
+Run the tests:
+
+```bash
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest -v
+```
+
+Run dataset validation:
+
+```bash
+python scripts/run_validation.py
+```
+
+Run synchronization diagnostics:
+
+```bash
+python experiments/fault_detection/synchronization_demo.py
+```
+
+Inspect the downloaded dataset:
+
+```bash
+python scripts/explore_parquet.py
+```
+
+## Development Roadmap
+
+| Phase | Planned work | Status |
+|---|---|---|
+| Day 1 | Project foundation and configuration | Completed |
+| Day 2 | LeRobot dataset ingestion | Completed |
+| Day 3 | Dataset and episode exploration | Completed |
+| Day 4 | Structural and numerical validation | Completed |
+| Day 5 | Frozen sensor detection | Completed |
+| Day 6 | State/action discontinuity detection | Completed |
+| Day 7 | Timestamp synchronization diagnostics | Completed |
+| Day 8 | Video frame integrity validation | Planned |
+| Days 9–13 | Advanced data validation and anomaly detection | Planned |
+| Days 14–17 | Fault injection and detection benchmarking | Planned |
+| Days 18–21 | Quality scoring, quarantine, and release management | Planned |
+| Days 22–24 | Scalable processing and performance optimization | Planned |
+| Days 25–28 | Robotics model-training experiments | Planned |
+| Days 29–30 | CLI, Docker, documentation, and final evaluation | Planned |
+
+## Long-Term Objective
+
+The goal is to evolve Dataset Doctor into a robotics data quality intelligence platform that can:
+
+1. Ingest large robotics datasets.
+2. Validate structured and multimodal sensor streams.
+3. Detect corrupted demonstrations and anomalous robot behaviour.
+4. Measure dataset quality at episode and dataset levels.
+5. Identify synchronization problems across sensors.
+6. Quarantine unreliable demonstrations.
+7. Track dataset versions and quality changes.
+8. Produce training-ready datasets.
+9. Measure how data quality affects downstream robotics model performance.
+
+## Current Development Status
+
+**Development stage: Initial validation engine**
+
+The project has established its ingestion foundation and implemented several deterministic data-quality checks. The next major milestone is real video-stream integrity analysis, followed by advanced anomaly detection, dataset quality scoring, and training experiments.
+
+This is an actively developed engineering project. Features listed as planned are not yet implemented.
