@@ -8,6 +8,7 @@ from dataset_doctor.validators.timestamps import validate_timestamps
 from dataset_doctor.validators.frames import validate_frame_indices
 from dataset_doctor.validators.values import validate_numeric_values
 from dataset_doctor.validators.schema import validate_schema
+from dataset_doctor.validators.sensors import validate_sensor_signal
 
 
 def _flatten_numeric(values):
@@ -16,11 +17,13 @@ def _flatten_numeric(values):
     for value in values:
         if value is None:
             flattened.append(np.nan)
+
         elif isinstance(value, (list, tuple, np.ndarray)):
             flattened.extend(
                 np.nan if item is None else item
                 for item in value
             )
+
         else:
             flattened.append(value)
 
@@ -49,6 +52,7 @@ def validate_dataset(dataset_path):
     total_episodes = 0
 
     for parquet_path in parquet_files:
+
         table = pq.read_table(parquet_path)
 
         schema_issues = validate_schema(table.column_names)
@@ -57,6 +61,7 @@ def validate_dataset(dataset_path):
             for issue in schema_issues:
                 issue["file"] = str(parquet_path)
                 all_issues.append(issue)
+
             continue
 
         frame = table.to_pandas()
@@ -64,6 +69,7 @@ def validate_dataset(dataset_path):
         total_rows += len(frame)
 
         for episode_id, episode in frame.groupby("episode_index"):
+
             total_episodes += 1
 
             episode = episode.sort_values(
@@ -71,6 +77,7 @@ def validate_dataset(dataset_path):
                 kind="stable",
             )
 
+            # 1. Validate frame indices
             frame_issues = validate_frame_indices(
                 episode["frame_index"].to_numpy()
             )
@@ -80,6 +87,7 @@ def validate_dataset(dataset_path):
                 issue["file"] = str(parquet_path)
                 all_issues.append(issue)
 
+            # 2. Validate timestamps
             timestamp_issues = validate_timestamps(
                 episode["timestamp"].to_numpy(),
                 expected_fps=None,
@@ -90,10 +98,12 @@ def validate_dataset(dataset_path):
                 issue["file"] = str(parquet_path)
                 all_issues.append(issue)
 
+            # 3. Validate numeric values
             for feature in [
                 "observation.state",
                 "action",
             ]:
+
                 values = _flatten_numeric(
                     episode[feature].tolist()
                 )
@@ -108,6 +118,20 @@ def validate_dataset(dataset_path):
                     issue["file"] = str(parquet_path)
                     all_issues.append(issue)
 
+            # 4. Validate sensor signals
+            sensor_issues = validate_sensor_signal(
+                values=episode["observation.state"].tolist(),
+                feature_name="observation.state",
+                frame_indices=episode["frame_index"].to_numpy(),
+                min_run_length=10,
+            )
+
+            for issue in sensor_issues:
+                issue["episode"] = int(episode_id)
+                issue["file"] = str(parquet_path)
+                all_issues.append(issue)
+
+    # 5. Return complete dataset report
     return {
         "dataset": str(root),
         "files_scanned": len(parquet_files),
@@ -116,3 +140,5 @@ def validate_dataset(dataset_path):
         "issue_count": len(all_issues),
         "issues": all_issues,
     }
+
+
