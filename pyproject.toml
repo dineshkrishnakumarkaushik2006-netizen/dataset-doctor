@@ -19,6 +19,7 @@ dependencies = [
     "rich",
     "pyyaml",
     "tqdm",
+    "av>=14.0.0",
     "huggingface_hub"
 ]
 
