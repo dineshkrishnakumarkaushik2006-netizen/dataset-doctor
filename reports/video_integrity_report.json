@@ -1,0 +1,1263 @@
+{
+    "dataset_path": "datasets/raw/pusht",
+    "video_count": 1,
+    "videos": [
+        {
+            "video_path": "datasets/raw/pusht/videos/observation.image/chunk-000/file-000.mp4",
+            "status": "ok",
+            "issues": [
+                {
+                    "type": "duplicate_frames_detected",
+                    "count": 612
+                },
+                {
+                    "type": "frozen_video_segments_detected",
+                    "count": 121
+                }
+            ],
+            "detected_fps": 10.0,
+            "codec": "libdav1d",
+            "width": 96,
+            "height": 96,
+            "analysis": {
+                "frame_count": 25650,
+                "valid_timestamp_count": 25650,
+                "duplicate_frame_count": 612,
+                "duplicate_frame_indices": [
+                    3,
+                    119,
+                    127,
+                    129,
+                    220,
+                    224,
+                    226,
+                    228,
+                    232,
+                    234,
+                    284,
+                    362,
+                    372,
+                    374,
+                    376,
+                    398,
+                    423,
+                    515,
+                    517,
+                    582,
+                    584,
+                    636,
+                    638,
+                    646,
+                    684,
+                    702,
+                    704,
+                    706,
+                    708,
+                    710,
+                    712,
+                    741,
+                    795,
+                    801,
+                    805,
+                    809,
+                    863,
+                    867,
+                    898,
+                    962,
+                    993,
+                    1035,
+                    1154,
+                    1164,
+                    1192,
+                    1194,
+                    1196,
+                    1200,
+                    1248,
+                    1252,
+                    1276,
+                    1280,
+                    1290,
+                    1318,
+                    1344,
+                    1350,
+                    1428,
+                    1430,
+                    1456,
+                    1458,
+                    1464,
+                    1466,
+                    1468,
+                    1508,
+                    1540,
+                    1584,
+                    1586,
+                    1638,
+                    1654,
+                    1737,
+                    1777,
+                    1801,
+                    1871,
+                    1873,
+                    1875,
+                    2020,
+                    2022,
+                    2179,
+                    2189,
+                    2191,
+                    2212,
+                    2240,
+                    2250,
+                    2282,
+                    2284,
+                    2338,
+                    2398,
+                    2432,
+                    2434,
+                    2506,
+                    2657,
+                    2673,
+                    2681,
+                    2683,
+                    2685,
+                    2687,
+                    2709,
+                    2713,
+                    2811,
+                    2813,
+                    2858,
+                    3047,
+                    3143,
+                    3145,
+                    3147,
+                    3151,
+                    3175,
+                    3267,
+                    3271,
+                    3273,
+                    3291,
+                    3362,
+                    3440,
+                    3456,
+                    3458,
+                    3520,
+                    3548,
+                    3550,
+                    3552,
+                    3554,
+                    3626,
+                    3628,
+                    3632,
+                    3800,
+                    3844,
+                    3906,
+                    3950,
+                    3974,
+                    3979,
+                    4087,
+                    4205,
+                    4207,
+                    4347,
+                    4389,
+                    4612,
+                    4624,
+                    4632,
+                    4634,
+                    4636,
+                    4638,
+                    4642,
+                    4666,
+                    4670,
+                    4744,
+                    4750,
+                    4790,
+                    4911,
+                    4921,
+                    4925,
+                    4927,
+                    4977,
+                    5051,
+                    5053,
+                    5180,
+                    5253,
+                    5259,
+                    5261,
+                    5340,
+                    5346,
+                    5410,
+                    5542,
+                    5546,
+                    5616,
+                    5624,
+                    5626,
+                    5628,
+                    5630,
+                    5691,
+                    5693,
+                    5761,
+                    5763,
+                    5785,
+                    5787,
+                    5789,
+                    5791,
+                    5799,
+                    5805,
+                    5901,
+                    5952,
+                    6113,
+                    6240,
+                    6242,
+                    6244,
+                    6266,
+                    6268,
+                    6272,
+                    6274,
+                    6298,
+                    6300,
+                    6380,
+                    6510,
+                    6670,
+                    6835,
+                    6837,
+                    6839,
+                    6841,
+                    6865,
+                    6871,
+                    7000,
+                    7072,
+                    7074,
+                    7139,
+                    7153,
+                    7157,
+                    7188,
+                    7234,
+                    7244,
+                    7272,
+                    7306,
+                    7612,
+                    7614,
+                    7638,
+                    7815,
+                    7847,
+                    7903,
+                    7905,
+                    7992,
+                    8052,
+                    8088,
+                    8090,
+                    8457,
+                    8475,
+                    8481,
+                    8647,
+                    8675,
+                    8677,
+                    8679,
+                    8681,
+                    8683,
+                    8705,
+                    8715,
+                    8839,
+                    8903,
+                    8957,
+                    8959,
+                    8961,
+                    9065,
+                    9069,
+                    9107,
+                    9145,
+                    9147,
+                    9157,
+                    9203,
+                    9205,
+                    9207,
+                    9215,
+                    9217,
+                    9219,
+                    9309,
+                    9311,
+                    9313,
+                    9317,
+                    9403,
+                    9412,
+                    9456,
+                    9500,
+                    9502,
+                    9586,
+                    9624,
+                    9670,
+                    9682,
+                    9684,
+                    9688,
+                    9868,
+                    9890,
+                    10040,
+                    10072,
+                    10190,
+                    10192,
+                    10194,
+                    10196,
+                    10198,
+                    10202,
+                    10204,
+                    10277,
+                    10383,
+                    10391,
+                    10393,
+                    10411,
+                    10423,
+                    10425,
+                    10427,
+                    10490,
+                    10492,
+                    10494,
+                    10500,
+                    10630,
+                    10632,
+                    10634,
+                    10644,
+                    10646,
+                    10705,
+                    10848,
+                    10850,
+                    10870,
+                    10920,
+                    11067,
+                    11073,
+                    11080,
+                    11158,
+                    11198,
+                    11200,
+                    11204,
+                    11222,
+                    11248,
+                    11262,
+                    11264,
+                    11289,
+                    11349,
+                    11369,
+                    11371,
+                    11373,
+                    11375,
+                    11494,
+                    11496,
+                    11522,
+                    11548,
+                    11552,
+                    11558,
+                    11727,
+                    11729,
+                    11733,
+                    11817,
+                    11847,
+                    11901,
+                    12012,
+                    12100,
+                    12136,
+                    12208,
+                    12268,
+                    12270,
+                    12304,
+                    12306,
+                    12311,
+                    12615,
+                    12617,
+                    12641,
+                    12771,
+                    12801,
+                    12803,
+                    12805,
+                    13030,
+                    13062,
+                    13155,
+                    13197,
+                    13199,
+                    13201,
+                    13219,
+                    13221,
+                    13225,
+                    13227,
+                    13358,
+                    13396,
+                    13398,
+                    13447,
+                    13477,
+                    13509,
+                    13533,
+                    13535,
+                    13652,
+                    13654,
+                    13656,
+                    13686,
+                    13745,
+                    13747,
+                    13874,
+                    13876,
+                    13904,
+                    13906,
+                    13936,
+                    13962,
+                    13964,
+                    13968,
+                    14262,
+                    14331,
+                    14333,
+                    14335,
+                    14383,
+                    14385,
+                    14389,
+                    14391,
+                    14460,
+                    14488,
+                    14498,
+                    14526,
+                    14528,
+                    14535,
+                    14621,
+                    14623,
+                    14625,
+                    14629,
+                    14633,
+                    14637,
+                    14645,
+                    14647,
+                    14714,
+                    14746,
+                    14758,
+                    14790,
+                    14844,
+                    14846,
+                    14848,
+                    14852,
+                    14993,
+                    14995,
+                    15101,
+                    15113,
+                    15115,
+                    15268,
+                    15393,
+                    15478,
+                    15636,
+                    15730,
+                    15786,
+                    15872,
+                    16063,
+                    16139,
+                    16298,
+                    16300,
+                    16332,
+                    16465,
+                    16467,
+                    16526,
+                    16544,
+                    16546,
+                    16700,
+                    16928,
+                    16930,
+                    16934,
+                    16972,
+                    17151,
+                    17171,
+                    17173,
+                    17175,
+                    17195,
+                    17279,
+                    17553,
+                    17717,
+                    17735,
+                    17761,
+                    17930,
+                    18011,
+                    18172,
+                    18410,
+                    18578,
+                    18580,
+                    18608,
+                    18694,
+                    18786,
+                    18812,
+                    18816,
+                    18818,
+                    18848,
+                    18884,
+                    19308,
+                    19507,
+                    19573,
+                    19609,
+                    19663,
+                    19665,
+                    19776,
+                    19778,
+                    19967,
+                    20054,
+                    20132,
+                    20188,
+                    20258,
+                    20260,
+                    20262,
+                    20264,
+                    20296,
+                    20298,
+                    20300,
+                    20302,
+                    20328,
+                    20352,
+                    20407,
+                    20441,
+                    20443,
+                    20475,
+                    20477,
+                    20479,
+                    20582,
+                    20584,
+                    20586,
+                    20620,
+                    20622,
+                    20711,
+                    20771,
+                    20773,
+                    20775,
+                    20801,
+                    20803,
+                    20805,
+                    20847,
+                    20883,
+                    20885,
+                    20887,
+                    20889,
+                    20937,
+                    21017,
+                    21049,
+                    21051,
+                    21126,
+                    21148,
+                    21299,
+                    21383,
+                    21385,
+                    21491,
+                    21493,
+                    21509,
+                    21533,
+                    21535,
+                    21541,
+                    21621,
+                    21747,
+                    21751,
+                    21780,
+                    21848,
+                    22047,
+                    22049,
+                    22057,
+                    22083,
+                    22085,
+                    22093,
+                    22125,
+                    22149,
+                    22151,
+                    22153,
+                    22179,
+                    22199,
+                    22205,
+                    22380,
+                    22446,
+                    22448,
+                    22489,
+                    22563,
+                    22625,
+                    22639,
+                    22641,
+                    22643,
+                    22649,
+                    22682,
+                    22802,
+                    22846,
+                    22884,
+                    22939,
+                    22977,
+                    23001,
+                    23023,
+                    23025,
+                    23027,
+                    23067,
+                    23129,
+                    23141,
+                    23145,
+                    23212,
+                    23272,
+                    23298,
+                    23300,
+                    23417,
+                    23449,
+                    23543,
+                    23585,
+                    23607,
+                    23647,
+                    23649,
+                    23651,
+                    23681,
+                    23705,
+                    23733,
+                    23785,
+                    23791,
+                    23811,
+                    23813,
+                    23815,
+                    23817,
+                    23819,
+                    23821,
+                    23829,
+                    23831,
+                    23842,
+                    23928,
+                    23930,
+                    23970,
+                    23998,
+                    24020,
+                    24025,
+                    24089,
+                    24141,
+                    24220,
+                    24311,
+                    24411,
+                    24534,
+                    24610,
+                    24617,
+                    24733,
+                    24852,
+                    24878,
+                    24888,
+                    25035,
+                    25204,
+                    25232,
+                    25262,
+                    25321,
+                    25373,
+                    25375,
+                    25423,
+                    25439,
+                    25441,
+                    25579,
+                    25632
+                ],
+                "frozen_segment_count": 121,
+                "frozen_segments": [
+                    {
+                        "start_frame": 173,
+                        "end_frame": 186,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 223,
+                        "end_frame": 238,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 409,
+                        "end_frame": 419,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 420,
+                        "end_frame": 439,
+                        "transition_count": 19
+                    },
+                    {
+                        "start_frame": 601,
+                        "end_frame": 618,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 697,
+                        "end_frame": 714,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 746,
+                        "end_frame": 756,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 826,
+                        "end_frame": 843,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 953,
+                        "end_frame": 963,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 979,
+                        "end_frame": 993,
+                        "transition_count": 14
+                    },
+                    {
+                        "start_frame": 1082,
+                        "end_frame": 1092,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 1181,
+                        "end_frame": 1198,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 1243,
+                        "end_frame": 1255,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 1443,
+                        "end_frame": 1460,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 1556,
+                        "end_frame": 1580,
+                        "transition_count": 24
+                    },
+                    {
+                        "start_frame": 2300,
+                        "end_frame": 2310,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 2609,
+                        "end_frame": 2619,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 2678,
+                        "end_frame": 2689,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 2704,
+                        "end_frame": 2715,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 3172,
+                        "end_frame": 3187,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 3214,
+                        "end_frame": 3227,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 3228,
+                        "end_frame": 3241,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 3284,
+                        "end_frame": 3295,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 3451,
+                        "end_frame": 3462,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 3479,
+                        "end_frame": 3494,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 3706,
+                        "end_frame": 3733,
+                        "transition_count": 27
+                    },
+                    {
+                        "start_frame": 3913,
+                        "end_frame": 3924,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 4086,
+                        "end_frame": 4101,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 4402,
+                        "end_frame": 4415,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 4547,
+                        "end_frame": 4557,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 4619,
+                        "end_frame": 4640,
+                        "transition_count": 21
+                    },
+                    {
+                        "start_frame": 4765,
+                        "end_frame": 4778,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 4896,
+                        "end_frame": 4909,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 4926,
+                        "end_frame": 4937,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 5272,
+                        "end_frame": 5282,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 5481,
+                        "end_frame": 5491,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 5776,
+                        "end_frame": 5791,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 5967,
+                        "end_frame": 5978,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 6287,
+                        "end_frame": 6302,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 6706,
+                        "end_frame": 6722,
+                        "transition_count": 16
+                    },
+                    {
+                        "start_frame": 6999,
+                        "end_frame": 7012,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 7164,
+                        "end_frame": 7179,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 7259,
+                        "end_frame": 7274,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 7679,
+                        "end_frame": 7690,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 8003,
+                        "end_frame": 8014,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 8660,
+                        "end_frame": 8685,
+                        "transition_count": 25
+                    },
+                    {
+                        "start_frame": 8708,
+                        "end_frame": 8719,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 9196,
+                        "end_frame": 9209,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 9475,
+                        "end_frame": 9486,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 10041,
+                        "end_frame": 10056,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 10075,
+                        "end_frame": 10092,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 10189,
+                        "end_frame": 10200,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 10551,
+                        "end_frame": 10565,
+                        "transition_count": 14
+                    },
+                    {
+                        "start_frame": 10619,
+                        "end_frame": 10638,
+                        "transition_count": 19
+                    },
+                    {
+                        "start_frame": 10913,
+                        "end_frame": 10923,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 11054,
+                        "end_frame": 11073,
+                        "transition_count": 19
+                    },
+                    {
+                        "start_frame": 11511,
+                        "end_frame": 11522,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 11814,
+                        "end_frame": 11825,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 12133,
+                        "end_frame": 12151,
+                        "transition_count": 18
+                    },
+                    {
+                        "start_frame": 13212,
+                        "end_frame": 13227,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 13231,
+                        "end_frame": 13245,
+                        "transition_count": 14
+                    },
+                    {
+                        "start_frame": 13255,
+                        "end_frame": 13266,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 13635,
+                        "end_frame": 13658,
+                        "transition_count": 23
+                    },
+                    {
+                        "start_frame": 13675,
+                        "end_frame": 13686,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 13742,
+                        "end_frame": 13753,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 13975,
+                        "end_frame": 13988,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 14530,
+                        "end_frame": 14545,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 14665,
+                        "end_frame": 14684,
+                        "transition_count": 19
+                    },
+                    {
+                        "start_frame": 14799,
+                        "end_frame": 14812,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 14936,
+                        "end_frame": 14947,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 14984,
+                        "end_frame": 14997,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 15104,
+                        "end_frame": 15117,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 15402,
+                        "end_frame": 15413,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 16235,
+                        "end_frame": 16246,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 16747,
+                        "end_frame": 16768,
+                        "transition_count": 21
+                    },
+                    {
+                        "start_frame": 16855,
+                        "end_frame": 16867,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 16906,
+                        "end_frame": 16917,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 17061,
+                        "end_frame": 17076,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 17200,
+                        "end_frame": 17213,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 17626,
+                        "end_frame": 17639,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 17744,
+                        "end_frame": 17755,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 17954,
+                        "end_frame": 17965,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 18093,
+                        "end_frame": 18110,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 18169,
+                        "end_frame": 18180,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 18307,
+                        "end_frame": 18320,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 18515,
+                        "end_frame": 18525,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 18809,
+                        "end_frame": 18820,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 19999,
+                        "end_frame": 20016,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 20045,
+                        "end_frame": 20057,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 20199,
+                        "end_frame": 20212,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 21326,
+                        "end_frame": 21343,
+                        "transition_count": 17
+                    },
+                    {
+                        "start_frame": 21526,
+                        "end_frame": 21537,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 21596,
+                        "end_frame": 21609,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 21732,
+                        "end_frame": 21743,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 21891,
+                        "end_frame": 21903,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 22076,
+                        "end_frame": 22089,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 22129,
+                        "end_frame": 22143,
+                        "transition_count": 14
+                    },
+                    {
+                        "start_frame": 22192,
+                        "end_frame": 22205,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 22261,
+                        "end_frame": 22272,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 22601,
+                        "end_frame": 22611,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 22632,
+                        "end_frame": 22653,
+                        "transition_count": 21
+                    },
+                    {
+                        "start_frame": 22960,
+                        "end_frame": 22971,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 23006,
+                        "end_frame": 23016,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 23034,
+                        "end_frame": 23045,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 23497,
+                        "end_frame": 23509,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 23545,
+                        "end_frame": 23557,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 23584,
+                        "end_frame": 23599,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 23802,
+                        "end_frame": 23821,
+                        "transition_count": 19
+                    },
+                    {
+                        "start_frame": 23822,
+                        "end_frame": 23836,
+                        "transition_count": 14
+                    },
+                    {
+                        "start_frame": 23981,
+                        "end_frame": 23992,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 24009,
+                        "end_frame": 24020,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 24022,
+                        "end_frame": 24044,
+                        "transition_count": 22
+                    },
+                    {
+                        "start_frame": 24134,
+                        "end_frame": 24145,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 24599,
+                        "end_frame": 24612,
+                        "transition_count": 13
+                    },
+                    {
+                        "start_frame": 24881,
+                        "end_frame": 24891,
+                        "transition_count": 10
+                    },
+                    {
+                        "start_frame": 24910,
+                        "end_frame": 24921,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 25129,
+                        "end_frame": 25140,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 25380,
+                        "end_frame": 25395,
+                        "transition_count": 15
+                    },
+                    {
+                        "start_frame": 25418,
+                        "end_frame": 25429,
+                        "transition_count": 11
+                    },
+                    {
+                        "start_frame": 25450,
+                        "end_frame": 25462,
+                        "transition_count": 12
+                    },
+                    {
+                        "start_frame": 25492,
+                        "end_frame": 25502,
+                        "transition_count": 10
+                    }
+                ],
+                "timestamp_issue_count": 0,
+                "timestamp_issues": [],
+                "expected_fps": 10.0,
+                "near_duplicate_threshold": 0.5,
+                "frozen_run_length": 10
+            }
+        }
+    ],
+    "summary": {
+        "success": 1,
+        "failed": 0,
+        "videos_with_issues": 1
+    },
+    "message": "Video scan completed.",
+    "generated_at": "2026-12-08T17:53:45.900182+00:00"
+}
