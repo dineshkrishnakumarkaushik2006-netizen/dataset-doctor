@@ -18,7 +18,8 @@ dependencies = [
     "typer",
     "rich",
     "pyyaml",
-    "tqdm"
+    "tqdm",
+    "huggingface_hub"
 ]
 
 [project.optional-dependencies]
