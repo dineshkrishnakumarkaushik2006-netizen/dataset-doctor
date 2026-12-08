@@ -66,6 +66,21 @@ Dataset Doctor aims to identify these problems through automated validation and 
 
 **Note:** Synchronization currently operates on timestamp arrays. Actual video-frame extraction, one-to-one frame matching, and dropped-frame analysis are still under development.
 
+### 8. Episode-Level Video-to-Robot Synchronization
+
+- Extract video presentation timestamps using PyAV.
+- Load episode-specific robot timestamps from Parquet.
+- Perform monotonic one-to-one timestamp matching.
+- Prevent reuse of camera frames across robot samples.
+- Report unmatched robot samples and video frames.
+- Calculate synchronization error statistics.
+- Estimate clock drift in parts per million.
+- Generate episode-level JSON synchronization reports.
+
+Note: Episode-level matching currently requires a video segment
+corresponding to the selected episode. Chunk-level video metadata
+mapping is a planned extension.
+
 ## Technology Stack
 
 | Technology | Purpose |
