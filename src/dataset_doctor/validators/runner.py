@@ -9,6 +9,9 @@ from dataset_doctor.validators.frames import validate_frame_indices
 from dataset_doctor.validators.values import validate_numeric_values
 from dataset_doctor.validators.schema import validate_schema
 from dataset_doctor.validators.sensors import validate_sensor_signal
+from dataset_doctor.validators.discontinuities import (
+    validate_discontinuities,
+)
 
 
 def _flatten_numeric(values):
@@ -55,6 +58,7 @@ def validate_dataset(dataset_path):
 
         table = pq.read_table(parquet_path)
 
+        # 1. Validate schema
         schema_issues = validate_schema(table.column_names)
 
         if schema_issues:
@@ -77,9 +81,11 @@ def validate_dataset(dataset_path):
                 kind="stable",
             )
 
-            # 1. Validate frame indices
+            frame_indices = episode["frame_index"].to_numpy()
+
+            # 2. Validate frame indices
             frame_issues = validate_frame_indices(
-                episode["frame_index"].to_numpy()
+                frame_indices
             )
 
             for issue in frame_issues:
@@ -87,7 +93,7 @@ def validate_dataset(dataset_path):
                 issue["file"] = str(parquet_path)
                 all_issues.append(issue)
 
-            # 2. Validate timestamps
+            # 3. Validate timestamps
             timestamp_issues = validate_timestamps(
                 episode["timestamp"].to_numpy(),
                 expected_fps=None,
@@ -98,7 +104,7 @@ def validate_dataset(dataset_path):
                 issue["file"] = str(parquet_path)
                 all_issues.append(issue)
 
-            # 3. Validate numeric values
+            # 4. Validate numeric values
             for feature in [
                 "observation.state",
                 "action",
@@ -118,11 +124,11 @@ def validate_dataset(dataset_path):
                     issue["file"] = str(parquet_path)
                     all_issues.append(issue)
 
-            # 4. Validate sensor signals
+            # 5. Validate sensor signals
             sensor_issues = validate_sensor_signal(
                 values=episode["observation.state"].tolist(),
                 feature_name="observation.state",
-                frame_indices=episode["frame_index"].to_numpy(),
+                frame_indices=frame_indices,
                 min_run_length=10,
             )
 
@@ -131,7 +137,29 @@ def validate_dataset(dataset_path):
                 issue["file"] = str(parquet_path)
                 all_issues.append(issue)
 
-    # 5. Return complete dataset report
+            # 6. Detect suspicious jumps in robot state
+            state_discontinuities = validate_discontinuities(
+                values=episode["observation.state"].tolist(),
+                feature_name="observation.state",
+                frame_indices=frame_indices,
+            )
+
+            # 7. Detect suspicious jumps in robot actions
+            action_discontinuities = validate_discontinuities(
+                values=episode["action"].tolist(),
+                feature_name="action",
+                frame_indices=frame_indices,
+            )
+
+            # 8. Collect discontinuity issues
+            for issue in (
+                state_discontinuities + action_discontinuities
+            ):
+                issue["episode"] = int(episode_id)
+                issue["file"] = str(parquet_path)
+                all_issues.append(issue)
+
+    # 9. Return complete dataset report
     return {
         "dataset": str(root),
         "files_scanned": len(parquet_files),
@@ -140,5 +168,3 @@ def validate_dataset(dataset_path):
         "issue_count": len(all_issues),
         "issues": all_issues,
     }
-
-
