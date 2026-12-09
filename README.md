@@ -154,6 +154,40 @@ Report:
 reports/day24_resource_profile.json
 
 
+## Day 25 — PushT Behavior Cloning
+
+Implemented a low-dimensional robot behavior-cloning pipeline
+using filtered PushT demonstrations.
+
+Features:
+- Parquet demonstration ingestion.
+- Episode-level train/validation/test splitting.
+- Prevention of episode leakage.
+- Training-only feature normalization.
+- MLP state-to-action policy.
+- Validation-based checkpoint selection.
+- Held-out test evaluation.
+- Mean-action baseline comparison.
+- Training history and model artifact export.
+
+Model:
+- Input: observation.state
+- Output: action
+- Architecture: 128 → 128 hidden layers
+- Activation: ReLU
+- Optimizer: Adam
+
+Artifacts:
+- experiments/pusht_training/day25/pusht_bc_policy.joblib
+- experiments/pusht_training/day25/metrics.json
+- reports/day25_behavior_cloning.json
+
+Scope:
+Low-dimensional state-to-action behavior cloning.
+This experiment does not yet establish visual policy learning
+or successful closed-loop simulation performance.
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.
