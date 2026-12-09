@@ -259,6 +259,43 @@ Offline low-dimensional action prediction.
 No claim of closed-loop simulation performance.
 
 
+## Day 28 — Production Release Gate
+
+Implemented a policy-controlled release candidate builder for robotics datasets.
+
+### Release policy
+
+- Minimum quality score: 75
+- Manual-review episodes are quarantined.
+- Timestamp validation failures are quarantined.
+- Frame-index integrity failures are quarantined.
+- Invalid numeric state/action measurements are quarantined.
+- Critical integrity failures override numerical quality scores.
+
+### Release verification
+
+The release gate checks:
+
+- Every episode receives exactly one destination.
+- Input and output episode counts match.
+- Input rows are conserved.
+- No critical or manual-review episode enters the processed dataset.
+
+### Artifacts
+
+- `src/dataset_doctor/release/gate.py`
+- `scripts/build_release_candidate.py`
+- `tests/test_release_gate.py`
+- `datasets/day28_release/pusht/release_gate_report.json`
+
+The output is a per-episode Parquet release candidate. It copies
+`meta/info.json` when available, but does not reconstruct complete
+LeRobot episode metadata or video references.
+
+A passing release gate verifies policy enforcement and data
+conservation; it does not prove that undetected defects are absent.
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.
