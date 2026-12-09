@@ -108,6 +108,52 @@ Implemented a DuckDB-based analytics engine for robotics demonstration datasets.
 - JSON benchmark reports.
 
 
+## Day 23 — Parallel Robotics Dataset Processing
+
+Implemented concurrent Parquet analytics using Python
+ThreadPoolExecutor and independent DuckDB connections.
+
+Features:
+- Configurable worker counts.
+- Configurable Parquet batch sizes.
+- Concurrent batch processing.
+- Sequential versus parallel benchmarking.
+- Execution time and throughput measurements.
+- Aggregate result consistency checks.
+- Automated tests for worker and batch validation.
+
+Benchmark:
+- Dataset: Filtered PushT
+- Parquet files: 206
+- Worker configurations: 1, 2, 4, 8
+- Repetitions: 3
+- Report: reports/day23_parallel_benchmark.json
+
+
+## Day 24 — Memory and Resource Profiling
+
+Implemented isolated-process resource profiling for robotics
+Parquet analytics.
+
+Features:
+- Peak resident memory measurement.
+- CPU time measurement.
+- Wall-clock execution measurement.
+- Independent process execution for each benchmark run.
+- DuckDB versus Pandas versus parallel DuckDB comparison.
+- Result consistency verification.
+- JSON resource profiling report.
+
+Benchmark configuration:
+- Dataset: Filtered PushT
+- Repetitions: 3
+- Parallel workers: 8
+- Batch size: 8
+
+Report:
+reports/day24_resource_profile.json
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.

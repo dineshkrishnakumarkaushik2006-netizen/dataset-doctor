@@ -1,0 +1,179 @@
+{
+  "benchmark": "Robotics Parquet Resource Profiling",
+  "dataset": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht",
+  "repetitions": 3,
+  "parallel_workers": 8,
+  "batch_size": 8,
+  "results": [
+    {
+      "engine": "sequential_duckdb",
+      "repetitions": 3,
+      "wall_time": {
+        "median": 0.1443727530004253,
+        "mean": 0.14427139533381705,
+        "minimum": 0.14324498000041785,
+        "maximum": 0.14519645300060802
+      },
+      "peak_memory_mb": {
+        "median": 172.78515625,
+        "mean": 172.83854166666666,
+        "minimum": 172.77734375,
+        "maximum": 172.953125
+      },
+      "cpu_time": {
+        "median": 1.045799,
+        "mean": 1.04666,
+        "minimum": 1.0454329999999998,
+        "maximum": 1.048748
+      },
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "individual_runs": [
+        {
+          "engine": "sequential_duckdb",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.1443727530004253,
+          "peak_memory_mb": 172.78515625,
+          "cpu_time_seconds": 1.0454329999999998
+        },
+        {
+          "engine": "sequential_duckdb",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.14519645300060802,
+          "peak_memory_mb": 172.77734375,
+          "cpu_time_seconds": 1.045799
+        },
+        {
+          "engine": "sequential_duckdb",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.14324498000041785,
+          "peak_memory_mb": 172.953125,
+          "cpu_time_seconds": 1.048748
+        }
+      ]
+    },
+    {
+      "engine": "pandas",
+      "repetitions": 3,
+      "wall_time": {
+        "median": 0.7282941800003755,
+        "mean": 0.7272956903334489,
+        "minimum": 0.7226569490003385,
+        "maximum": 0.7309359419996326
+      },
+      "peak_memory_mb": {
+        "median": 155.10546875,
+        "mean": 155.13932291666666,
+        "minimum": 155.09765625,
+        "maximum": 155.21484375
+      },
+      "cpu_time": {
+        "median": 1.6229740000000001,
+        "mean": 1.6236306666666667,
+        "minimum": 1.615389,
+        "maximum": 1.6325290000000001
+      },
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "individual_runs": [
+        {
+          "engine": "pandas",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.7282941800003755,
+          "peak_memory_mb": 155.09765625,
+          "cpu_time_seconds": 1.6229740000000001
+        },
+        {
+          "engine": "pandas",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.7309359419996326,
+          "peak_memory_mb": 155.10546875,
+          "cpu_time_seconds": 1.6325290000000001
+        },
+        {
+          "engine": "pandas",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.7226569490003385,
+          "peak_memory_mb": 155.21484375,
+          "cpu_time_seconds": 1.615389
+        }
+      ]
+    },
+    {
+      "engine": "parallel_duckdb",
+      "repetitions": 3,
+      "wall_time": {
+        "median": 0.519209456999306,
+        "mean": 0.5199888119996103,
+        "minimum": 0.512684351999269,
+        "maximum": 0.528072627000256
+      },
+      "peak_memory_mb": {
+        "median": 201.90234375,
+        "mean": 202.33333333333334,
+        "minimum": 199.3359375,
+        "maximum": 205.76171875
+      },
+      "cpu_time": {
+        "median": 2.61025,
+        "mean": 2.609744666666667,
+        "minimum": 2.597594,
+        "maximum": 2.6213900000000003
+      },
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "individual_runs": [
+        {
+          "engine": "parallel_duckdb",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.528072627000256,
+          "peak_memory_mb": 205.76171875,
+          "cpu_time_seconds": 2.597594
+        },
+        {
+          "engine": "parallel_duckdb",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.519209456999306,
+          "peak_memory_mb": 199.3359375,
+          "cpu_time_seconds": 2.6213900000000003
+        },
+        {
+          "engine": "parallel_duckdb",
+          "total_rows": 25650,
+          "total_episodes": 206,
+          "wall_time_seconds": 0.512684351999269,
+          "peak_memory_mb": 201.90234375,
+          "cpu_time_seconds": 2.61025
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "engine": "sequential_duckdb",
+      "results_match": true
+    },
+    {
+      "engine": "pandas",
+      "results_match": true
+    },
+    {
+      "engine": "parallel_duckdb",
+      "results_match": true
+    }
+  ],
+  "measurement_notes": {
+    "memory": "Peak process resident memory (RSS), including Python interpreter and imported libraries.",
+    "wall_time": "Includes dataset discovery and engine execution inside the worker process.",
+    "cpu_time": "User CPU time plus system CPU time.",
+    "limitations": "Peak RSS is total process peak memory, not incremental memory used only by the analytics operation."
+  }
+}
