@@ -77,6 +77,20 @@ Dataset Doctor aims to identify these problems through automated validation and 
 - Estimate clock drift in parts per million.
 - Generate episode-level JSON synchronization reports.
 
+## Day 21 — Dataset Version Comparison
+
+Dataset Doctor can compare two content-addressed dataset releases.
+
+The comparison engine identifies:
+
+- Added, removed, modified, and unchanged Parquet files.
+- Added, removed, modified, and unchanged episodes.
+- Dataset episode, row, and file count differences.
+- Episode-level quality score changes.
+- Episode-level filtering decision changes.
+- Filtering provenance hash changes.
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.
