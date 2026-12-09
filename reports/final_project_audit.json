@@ -1,0 +1,201 @@
+{
+  "project": "Dataset Doctor",
+  "generated_at": "2026-12-09T19:39:46.256041+00:00",
+  "audit_status": "PASS",
+  "tests": {
+    "command": [
+      "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/.venv/bin/python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "return_code": 0,
+    "stdout": "........................................................................ [ 38%]\n........................................................................ [ 77%]\n...........................................                              [100%]\n187 passed in 4.88s\n",
+    "stderr": "",
+    "passed": true
+  },
+  "source_files": [
+    {
+      "path": "scripts/dd.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "scripts/build_release_candidate.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "scripts/evaluate_corruption_impact.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/release/gate.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/release/versioning.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/release/comparison.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/analytics/duckdb_engine.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/analytics/parallel_engine.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/analytics/resource_monitor.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/training/behavior_cloning.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "src/dataset_doctor/training/data_comparison.py",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "reports/day22_parquet_benchmark.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "reports/day23_parallel_benchmark.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "reports/day24_resource_profile.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "reports/day27_corrupted_quality.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "reports/day27_corruption_impact.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "datasets/day28_release/pusht/release_gate_report.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    },
+    {
+      "path": "releases/pusht/a6b51701eb67bc72200768280d2fa45bf44646408b4fb4d596ad2385d2711016/manifest.json",
+      "exists": true,
+      "is_file": true,
+      "is_directory": false
+    }
+  ],
+  "source_files_passed": true,
+  "artifacts_passed": true,
+  "release_gate": {
+    "available": true,
+    "passed": true,
+    "release_status": "PASS",
+    "summary": {
+      "total_episodes": 206,
+      "accepted_episodes": 192,
+      "quarantined_episodes": 14,
+      "retention_rate": 0.932,
+      "input_rows": 25649,
+      "processed_rows": 23607,
+      "quarantined_rows": 2042,
+      "rows_conserved": true,
+      "episodes_conserved": true
+    },
+    "verification": {
+      "integrity_passed": true,
+      "critical_leaks": [],
+      "missing_episode_ids": [],
+      "unexpected_episode_ids": [],
+      "overlapping_episode_ids": []
+    }
+  },
+  "version_manifest": {
+    "available": true,
+    "version_id": "a6b51701eb67bc72200768280d2fa45bf44646408b4fb4d596ad2385d2711016",
+    "dataset_name": null,
+    "episode_count": null,
+    "row_count": null,
+    "file_count": 207
+  },
+  "git": {
+    "branch": "master",
+    "commit": "e2fcc840f89187e73f87555706869605c4578c7d",
+    "working_tree": [
+      "M README.md",
+      " D readme.md",
+      " M scripts/run_validation.py",
+      " M scripts/score_dataset_quality.py",
+      " M scripts/synchronize_episode.py",
+      " M src/dataset_doctor/validators/episode_sync.py",
+      "?? datasets/day27_filtered/",
+      "?? datasets/day28_release/",
+      "?? datasets/day29_pipeline_release/",
+      "?? datasets/day29_release/",
+      "?? datasets/filtered/",
+      "?? docs/",
+      "?? experiments/fault_detection/ground_truth.json",
+      "?? experiments/fault_detection/injected_dataset/",
+      "?? experiments/pusht_training/",
+      "?? releases/",
+      "?? reports/day09_episode_sync/",
+      "?? reports/day10_statistical_anomalies.json",
+      "?? reports/day11_isolation_forest.json",
+      "?? reports/day12_multimodal_anomalies.json",
+      "?? reports/day13_explainability.json",
+      "?? reports/day15_fault_detection_benchmark.json",
+      "?? reports/day19_filtering_report.json",
+      "?? reports/day21_version_comparison.json",
+      "?? reports/day22_parquet_benchmark.json",
+      "?? reports/day27_corrupted_quality.json",
+      "?? reports/day29_pipeline_quality.json",
+      "?? reports/day29_quality.json",
+      "?? reports/episode_sync/",
+      "?? reports/final_project_audit.json",
+      "?? reports/validation.json",
+      "?? scripts/finalize_project.py"
+    ],
+    "commands_passed": true
+  }
+}

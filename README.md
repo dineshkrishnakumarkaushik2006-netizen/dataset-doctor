@@ -296,6 +296,156 @@ A passing release gate verifies policy enforcement and data
 conservation; it does not prove that undetected defects are absent.
 
 
+## Day 29 — Unified Production CLI
+
+Dataset Doctor now provides a unified command-line interface for
+orchestrating its existing robotics data-engineering workflows.
+
+### Commands
+
+| Command | Purpose |
+|---|---|
+| `dd health` | Check project health |
+| `dd validate` | Run deterministic validation |
+| `dd score` | Calculate episode quality scores |
+| `dd filter` | Filter and quarantine episodes |
+| `dd release` | Build a production release candidate |
+| `dd create-version` | Create a content-addressed release |
+| `dd verify-version` | Verify a dataset manifest |
+| `dd compare-versions` | Compare dataset versions |
+| `dd pipeline` | Run quality scoring and release construction |
+
+### Engineering features
+
+- Centralized command interface.
+- Structured logging.
+- Consistent error handling.
+- Propagation of subprocess exit codes.
+- Configurable dataset and report paths.
+- Sequential pipeline execution.
+- Existing validation and release engines reused without duplication.
+
+### Example
+
+```bash
+python scripts/dd.py pipeline \
+  --dataset experiments/fault_detection/injected_dataset \
+  --quality-report reports/day29_pipeline_quality.json \
+  --output datasets/day29_pipeline_release/pusht \
+  --minimum-score 75
+```
+
+The pipeline stops on failure and does not report success before
+both stages complete.
+
+### Limitations
+
+The deterministic validation command currently retains the
+configuration of the original validation script. The CLI
+orchestrates existing tools; it does not yet provide a complete
+configuration system or a fully self-contained LeRobot rebuild.
+
+
+# Dataset Doctor — Robotics Dataset Quality Intelligence
+
+Dataset Doctor is an end-to-end robotics data-engineering platform
+for inspecting, validating, analyzing, filtering, versioning and
+releasing robot demonstration datasets.
+
+The project uses the LeRobot PushT dataset to demonstrate a
+reproducible data-quality workflow.
+
+## Core capabilities
+
+- LeRobot dataset ingestion and structural inspection.
+- Timestamp, frame-index and numeric-value validation.
+- Frozen sensor and robot state/action discontinuity detection.
+- Video integrity analysis and episode-level synchronization.
+- Statistical and Isolation Forest anomaly detection.
+- Multimodal feature extraction and anomaly explainability.
+- Controlled data corruption and detection benchmarking.
+- Evidence-based threshold calibration.
+- Episode quality scoring and quarantine.
+- SHA-256 content-addressed dataset versioning.
+- Dataset version comparison.
+- DuckDB and Pandas analytics benchmarking.
+- Parallel-processing and resource profiling.
+- PushT behavior-cloning model training.
+- Raw, corrupted and filtered data comparisons.
+- Policy-controlled production release gate.
+- Unified command-line interface.
+
+## Technology
+
+- Python
+- NumPy
+- Pandas
+- PyArrow / Parquet
+- DuckDB
+- scikit-learn
+- PyAV
+- PyTorch is not required by the current MLP baseline.
+- pytest
+- Typer (where used by the existing project CLI)
+- Git
+
+## Quick start
+
+```bash
+git clone https://github.com/dineshkrishnakumarkaushik2006-netizen/dataset-doctor.git
+
+cd dataset-doctor
+
+python -m venv .venv
+source .venv/bin/activate
+
+pip install -e ".[dev]"
+
+python scripts/dd.py health
+python scripts/dd.py --help
+
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q
+```
+
+## Project documentation
+
+- `docs/DEMO.md` — reproducible demonstration.
+- `docs/FINAL_TECHNICAL_REPORT.md` — experimental results and limitations.
+- `reports/` — benchmark and experiment reports.
+- `tests/` — automated tests.
+
+## Experimental results
+
+The recorded PushT experiments demonstrated:
+
+- Approximately 4.05x DuckDB speed advantage over Pandas in the
+  Day 22 benchmark.
+- Correct aggregate results across sequential and parallel
+  analytics implementations.
+- Resource and performance trade-off measurements.
+- Six deliberately injected fault cases detected in the
+  original fault-detection benchmark.
+- Offline behavior-cloning performance substantially better
+  than a mean-action baseline.
+- A policy-controlled release gate with episode and row
+  conservation checks.
+
+These measurements are workload-specific and are not universal
+performance claims.
+
+## Engineering limitations
+
+- False-positive reduction remains an area for improvement.
+- The release output is not yet a fully reconstructed LeRobot
+  dataset with complete video and episode metadata.
+- Behavior cloning is an offline state-to-action baseline,
+  not a closed-loop visual robotics evaluation.
+- Larger datasets and additional robot embodiments are needed
+  to establish general scalability.
+
+This generates a final project audit and technical report.
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.
