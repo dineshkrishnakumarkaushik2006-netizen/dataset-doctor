@@ -188,6 +188,42 @@ This experiment does not yet establish visual policy learning
 or successful closed-loop simulation performance.
 
 
+## Day 26 — Raw vs Filtered Policy Comparison
+
+Implemented a controlled experiment comparing behavior-cloning
+policies trained on raw and quality-filtered PushT demonstrations.
+
+Features:
+- Raw and filtered Parquet ingestion.
+- Identification of quarantined episodes.
+- Shared episode-level validation and test splits.
+- Raw-only episodes included in raw-policy training.
+- Identical held-out accepted test episodes for both policies.
+- Independent training-only feature normalization.
+- Identical MLP architecture and random seed.
+- Validation-based checkpoint selection.
+- Test MSE, MAE and RMSE comparison.
+- Accepted-episode content comparison.
+
+Policies:
+- Raw demonstration policy.
+- Filtered demonstration policy.
+
+Artifacts:
+- experiments/pusht_training/day26/raw_policy.joblib
+- experiments/pusht_training/day26/filtered_policy.joblib
+- experiments/pusht_training/day26/comparison_report.json
+- reports/day26_raw_vs_filtered.json
+
+Objective:
+Measure whether quality filtering changes downstream
+robot action-prediction performance.
+
+Evaluation scope:
+Offline held-out action prediction, not closed-loop
+robot simulation.
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.
