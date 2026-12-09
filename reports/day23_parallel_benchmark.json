@@ -1,0 +1,114 @@
+{
+  "benchmark": "Sequential vs Parallel DuckDB Processing",
+  "dataset": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht",
+  "parquet_file_count": 206,
+  "repetitions": 3,
+  "batch_size": 8,
+  "sequential": {
+    "runs_seconds": [
+      0.05999492599949008,
+      0.053163677000156895,
+      0.05157614900053886
+    ],
+    "median_seconds": 0.053163677000156895,
+    "mean_seconds": 0.05491158400006194,
+    "total_rows": 25650,
+    "total_episodes": 206
+  },
+  "parallel_results": [
+    {
+      "workers": 1,
+      "batch_size": 8,
+      "runs_seconds": [
+        0.9261680689996865,
+        0.9125339860001986,
+        0.9144108790005703
+      ],
+      "median_seconds": 0.9144108790005703,
+      "mean_seconds": 0.9177043113334852,
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "file_count": 206,
+      "batch_count": 26,
+      "actual_workers": 1,
+      "rows_per_second": 28050.84736965821
+    },
+    {
+      "workers": 2,
+      "batch_size": 8,
+      "runs_seconds": [
+        0.6018567580003946,
+        0.5990928009996423,
+        0.6173950610000247
+      ],
+      "median_seconds": 0.6018567580003946,
+      "mean_seconds": 0.6061148733333539,
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "file_count": 206,
+      "batch_count": 26,
+      "actual_workers": 2,
+      "rows_per_second": 41545.52185508813
+    },
+    {
+      "workers": 4,
+      "batch_size": 8,
+      "runs_seconds": [
+        0.5024191080001401,
+        0.49068532599994796,
+        0.5023773299999448
+      ],
+      "median_seconds": 0.5023773299999448,
+      "mean_seconds": 0.4984939213333443,
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "file_count": 206,
+      "batch_count": 26,
+      "actual_workers": 4,
+      "rows_per_second": 51057.24018239999
+    },
+    {
+      "workers": 8,
+      "batch_size": 8,
+      "runs_seconds": [
+        0.4887078880001354,
+        0.49553939499946864,
+        0.48653018200002407
+      ],
+      "median_seconds": 0.4887078880001354,
+      "mean_seconds": 0.49025915499987605,
+      "total_rows": 25650,
+      "total_episodes": 206,
+      "file_count": 206,
+      "batch_count": 26,
+      "actual_workers": 8,
+      "rows_per_second": 52720.26474196976
+    }
+  ],
+  "comparisons": [
+    {
+      "workers": 1,
+      "results_match": true,
+      "speedup_over_sequential": 0.05813981244215243,
+      "faster_than_sequential": false
+    },
+    {
+      "workers": 2,
+      "results_match": true,
+      "speedup_over_sequential": 0.08833277402548005,
+      "faster_than_sequential": false
+    },
+    {
+      "workers": 4,
+      "results_match": true,
+      "speedup_over_sequential": 0.10582419592891013,
+      "faster_than_sequential": false
+    },
+    {
+      "workers": 8,
+      "results_match": true,
+      "speedup_over_sequential": 0.10878415983361857,
+      "faster_than_sequential": false
+    }
+  ]
+}
