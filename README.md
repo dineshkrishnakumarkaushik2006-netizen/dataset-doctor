@@ -224,6 +224,41 @@ Offline held-out action prediction, not closed-loop
 robot simulation.
 
 
+## Day 27 — Controlled Corruption Impact Evaluation
+
+Built a controlled experiment to evaluate how corrupted
+robot demonstrations affect downstream behavior cloning.
+
+Dataset conditions:
+- Clean PushT demonstrations.
+- Fault-injected PushT demonstrations.
+- Dataset Doctor-filtered demonstrations.
+
+Implemented:
+- Shared episode-level train/validation/test split.
+- Clean validation and test data for all policies.
+- Identical MLP architecture and random seed.
+- Training-only feature normalization.
+- Validation-based checkpoint selection.
+- Held-out action prediction evaluation.
+- Clean, corrupted and filtered policy comparison.
+
+Metrics:
+- Mean squared error.
+- Mean absolute error.
+- Root mean squared error.
+
+Artifacts:
+- clean_policy.joblib
+- corrupted_policy.joblib
+- filtered_policy.joblib
+- day27_report.json
+
+Evaluation scope:
+Offline low-dimensional action prediction.
+No claim of closed-loop simulation performance.
+
+
 Note: Episode-level matching currently requires a video segment
 corresponding to the selected episode. Chunk-level video metadata
 mapping is a planned extension.

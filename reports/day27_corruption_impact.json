@@ -1,0 +1,707 @@
+{
+  "experiment": "Clean vs corrupted vs filtered PushT behavior-cloning evaluation",
+  "seed": 42,
+  "architecture": [
+    128,
+    128
+  ],
+  "evaluation_source": "Original clean PushT data",
+  "dataset_episode_counts": {
+    "clean": 206,
+    "corrupted": 206,
+    "filtered": 206
+  },
+  "split": {
+    "train": [
+      154,
+      26,
+      101,
+      46,
+      38,
+      7,
+      79,
+      104,
+      150,
+      56,
+      20,
+      184,
+      108,
+      24,
+      146,
+      98,
+      196,
+      37,
+      197,
+      50,
+      96,
+      195,
+      159,
+      132,
+      167,
+      107,
+      25,
+      202,
+      149,
+      168,
+      75,
+      70,
+      106,
+      51,
+      9,
+      94,
+      152,
+      119,
+      198,
+      203,
+      201,
+      33,
+      3,
+      29,
+      178,
+      67,
+      112,
+      8,
+      54,
+      84,
+      82,
+      153,
+      155,
+      27,
+      88,
+      205,
+      180,
+      123,
+      2,
+      86,
+      32,
+      4,
+      145,
+      81,
+      68,
+      171,
+      55,
+      66,
+      52,
+      28,
+      157,
+      12,
+      114,
+      120,
+      0,
+      138,
+      89,
+      62,
+      92,
+      80,
+      39,
+      127,
+      169,
+      192,
+      13,
+      162,
+      135,
+      176,
+      5,
+      85,
+      126,
+      48,
+      179,
+      118,
+      115,
+      128,
+      158,
+      148,
+      134,
+      133,
+      174,
+      143,
+      83,
+      45,
+      103,
+      90,
+      130,
+      18,
+      200,
+      78,
+      124,
+      144,
+      185,
+      72,
+      199,
+      111,
+      91,
+      100,
+      73,
+      121,
+      21,
+      131,
+      93,
+      95,
+      87,
+      170,
+      59,
+      65,
+      183,
+      99,
+      71,
+      166,
+      151,
+      125,
+      191,
+      117,
+      74,
+      187,
+      10,
+      116,
+      147,
+      63,
+      1,
+      42
+    ],
+    "validation": [
+      122,
+      17,
+      188,
+      53,
+      76,
+      204,
+      40,
+      69,
+      172,
+      129,
+      156,
+      105,
+      161,
+      11,
+      142,
+      43,
+      177,
+      160,
+      61,
+      57,
+      165,
+      23,
+      164,
+      173,
+      15,
+      60,
+      109,
+      137,
+      31,
+      16,
+      44
+    ],
+    "test": [
+      190,
+      186,
+      34,
+      30,
+      58,
+      35,
+      77,
+      182,
+      49,
+      6,
+      102,
+      175,
+      139,
+      189,
+      41,
+      110,
+      22,
+      19,
+      163,
+      64,
+      47,
+      113,
+      140,
+      181,
+      14,
+      141,
+      194,
+      36,
+      97,
+      193,
+      136
+    ]
+  },
+  "policies": {
+    "clean": {
+      "training_episode_count": 144,
+      "training_row_count": 18277,
+      "validation_episode_count": 31,
+      "test_episode_count": 31,
+      "test_row_count": 3573,
+      "completed_epochs": 24,
+      "best_epoch": 12,
+      "test_metrics": {
+        "mse": 352.4372019850363,
+        "mae": 13.47435825731185,
+        "rmse": 18.77331089565813
+      },
+      "mean_action_baseline": {
+        "mse": 10201.567498190127,
+        "mae": 86.46961359920336,
+        "rmse": 101.00280935790909
+      },
+      "policy_path": "experiments/pusht_training/day27/clean_policy.joblib",
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.06736092720493211,
+          "validation_loss": 0.04125683009624481
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.02138896778875282,
+          "validation_loss": 0.040308110415935516
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.021140973134987587,
+          "validation_loss": 0.03996390104293823
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.021068133511830976,
+          "validation_loss": 0.039818428456783295
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.02103608570992539,
+          "validation_loss": 0.03972342237830162
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.021020185262284392,
+          "validation_loss": 0.03963960334658623
+        },
+        {
+          "epoch": 7,
+          "training_loss": 0.02100740738081392,
+          "validation_loss": 0.03956064209342003
+        },
+        {
+          "epoch": 8,
+          "training_loss": 0.02099974319781504,
+          "validation_loss": 0.03950819745659828
+        },
+        {
+          "epoch": 9,
+          "training_loss": 0.02099480558774394,
+          "validation_loss": 0.039474569261074066
+        },
+        {
+          "epoch": 10,
+          "training_loss": 0.02098958905010318,
+          "validation_loss": 0.039452336728572845
+        },
+        {
+          "epoch": 11,
+          "training_loss": 0.020987043483440115,
+          "validation_loss": 0.03944072499871254
+        },
+        {
+          "epoch": 12,
+          "training_loss": 0.02098374359542848,
+          "validation_loss": 0.03943358734250069
+        },
+        {
+          "epoch": 13,
+          "training_loss": 0.02098076406414027,
+          "validation_loss": 0.03943754360079765
+        },
+        {
+          "epoch": 14,
+          "training_loss": 0.02097905082276025,
+          "validation_loss": 0.039443422108888626
+        },
+        {
+          "epoch": 15,
+          "training_loss": 0.02097796266428189,
+          "validation_loss": 0.039435841143131256
+        },
+        {
+          "epoch": 16,
+          "training_loss": 0.02097457633106888,
+          "validation_loss": 0.03944335877895355
+        },
+        {
+          "epoch": 17,
+          "training_loss": 0.02097886813392885,
+          "validation_loss": 0.03944186866283417
+        },
+        {
+          "epoch": 18,
+          "training_loss": 0.02097598825553193,
+          "validation_loss": 0.03945082798600197
+        },
+        {
+          "epoch": 19,
+          "training_loss": 0.02097509716321862,
+          "validation_loss": 0.03946393355727196
+        },
+        {
+          "epoch": 20,
+          "training_loss": 0.020971248585317234,
+          "validation_loss": 0.03947123885154724
+        },
+        {
+          "epoch": 21,
+          "training_loss": 0.02097037131552878,
+          "validation_loss": 0.03947596624493599
+        },
+        {
+          "epoch": 22,
+          "training_loss": 0.020968589269706274,
+          "validation_loss": 0.03949197754263878
+        },
+        {
+          "epoch": 23,
+          "training_loss": 0.02096738563650265,
+          "validation_loss": 0.03951345384120941
+        },
+        {
+          "epoch": 24,
+          "training_loss": 0.020964997572451464,
+          "validation_loss": 0.03951238468289375
+        }
+      ]
+    },
+    "corrupted": {
+      "training_episode_count": 144,
+      "training_row_count": 18275,
+      "validation_episode_count": 31,
+      "test_episode_count": 31,
+      "test_row_count": 3573,
+      "completed_epochs": 27,
+      "best_epoch": 15,
+      "test_metrics": {
+        "mse": 352.8199130466393,
+        "mae": 13.372103703112085,
+        "rmse": 18.783501085970084
+      },
+      "mean_action_baseline": {
+        "mse": 10201.45344581515,
+        "mae": 86.4688622671918,
+        "rmse": 101.00224475631792
+      },
+      "policy_path": "experiments/pusht_training/day27/corrupted_policy.joblib",
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.06791791193972045,
+          "validation_loss": 0.04120662435889244
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.02179224986700206,
+          "validation_loss": 0.040277089923620224
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.02149835328590609,
+          "validation_loss": 0.04004797339439392
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.02141949127997729,
+          "validation_loss": 0.0399523600935936
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.021389321119163987,
+          "validation_loss": 0.03987466171383858
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.021372676449745037,
+          "validation_loss": 0.03978826478123665
+        },
+        {
+          "epoch": 7,
+          "training_loss": 0.021360599261118676,
+          "validation_loss": 0.03971429169178009
+        },
+        {
+          "epoch": 8,
+          "training_loss": 0.021353814873829098,
+          "validation_loss": 0.03963189944624901
+        },
+        {
+          "epoch": 9,
+          "training_loss": 0.02134831185023289,
+          "validation_loss": 0.03959205374121666
+        },
+        {
+          "epoch": 10,
+          "training_loss": 0.021342321441352122,
+          "validation_loss": 0.03956523537635803
+        },
+        {
+          "epoch": 11,
+          "training_loss": 0.021341365951886744,
+          "validation_loss": 0.039554692804813385
+        },
+        {
+          "epoch": 12,
+          "training_loss": 0.021337136210703003,
+          "validation_loss": 0.039527468383312225
+        },
+        {
+          "epoch": 13,
+          "training_loss": 0.021335757779194456,
+          "validation_loss": 0.03952636942267418
+        },
+        {
+          "epoch": 14,
+          "training_loss": 0.021331770021147344,
+          "validation_loss": 0.03950875252485275
+        },
+        {
+          "epoch": 15,
+          "training_loss": 0.021328507287353887,
+          "validation_loss": 0.03950412943959236
+        },
+        {
+          "epoch": 16,
+          "training_loss": 0.02132632291787871,
+          "validation_loss": 0.039521723985672
+        },
+        {
+          "epoch": 17,
+          "training_loss": 0.021322153040632178,
+          "validation_loss": 0.0395156554877758
+        },
+        {
+          "epoch": 18,
+          "training_loss": 0.02131925110706471,
+          "validation_loss": 0.03951570391654968
+        },
+        {
+          "epoch": 19,
+          "training_loss": 0.021316293646898708,
+          "validation_loss": 0.03951793909072876
+        },
+        {
+          "epoch": 20,
+          "training_loss": 0.021310421381701198,
+          "validation_loss": 0.03952428698539734
+        },
+        {
+          "epoch": 21,
+          "training_loss": 0.021308406907580946,
+          "validation_loss": 0.039535041898489
+        },
+        {
+          "epoch": 22,
+          "training_loss": 0.021307214710010385,
+          "validation_loss": 0.03953387588262558
+        },
+        {
+          "epoch": 23,
+          "training_loss": 0.021303348288388486,
+          "validation_loss": 0.039545897394418716
+        },
+        {
+          "epoch": 24,
+          "training_loss": 0.02130207207099765,
+          "validation_loss": 0.0395580492913723
+        },
+        {
+          "epoch": 25,
+          "training_loss": 0.02129862040444373,
+          "validation_loss": 0.03957822918891907
+        },
+        {
+          "epoch": 26,
+          "training_loss": 0.021294538653806035,
+          "validation_loss": 0.039563652127981186
+        },
+        {
+          "epoch": 27,
+          "training_loss": 0.021295377035534822,
+          "validation_loss": 0.03958076983690262
+        }
+      ]
+    },
+    "filtered": {
+      "training_episode_count": 144,
+      "training_row_count": 18275,
+      "validation_episode_count": 31,
+      "test_episode_count": 31,
+      "test_row_count": 3573,
+      "completed_epochs": 27,
+      "best_epoch": 15,
+      "test_metrics": {
+        "mse": 352.8199130466393,
+        "mae": 13.372103703112085,
+        "rmse": 18.783501085970084
+      },
+      "mean_action_baseline": {
+        "mse": 10201.45344581515,
+        "mae": 86.4688622671918,
+        "rmse": 101.00224475631792
+      },
+      "policy_path": "experiments/pusht_training/day27/filtered_policy.joblib",
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.06791791193972045,
+          "validation_loss": 0.04120662435889244
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.02179224986700206,
+          "validation_loss": 0.040277089923620224
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.02149835328590609,
+          "validation_loss": 0.04004797339439392
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.02141949127997729,
+          "validation_loss": 0.0399523600935936
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.021389321119163987,
+          "validation_loss": 0.03987466171383858
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.021372676449745037,
+          "validation_loss": 0.03978826478123665
+        },
+        {
+          "epoch": 7,
+          "training_loss": 0.021360599261118676,
+          "validation_loss": 0.03971429169178009
+        },
+        {
+          "epoch": 8,
+          "training_loss": 0.021353814873829098,
+          "validation_loss": 0.03963189944624901
+        },
+        {
+          "epoch": 9,
+          "training_loss": 0.02134831185023289,
+          "validation_loss": 0.03959205374121666
+        },
+        {
+          "epoch": 10,
+          "training_loss": 0.021342321441352122,
+          "validation_loss": 0.03956523537635803
+        },
+        {
+          "epoch": 11,
+          "training_loss": 0.021341365951886744,
+          "validation_loss": 0.039554692804813385
+        },
+        {
+          "epoch": 12,
+          "training_loss": 0.021337136210703003,
+          "validation_loss": 0.039527468383312225
+        },
+        {
+          "epoch": 13,
+          "training_loss": 0.021335757779194456,
+          "validation_loss": 0.03952636942267418
+        },
+        {
+          "epoch": 14,
+          "training_loss": 0.021331770021147344,
+          "validation_loss": 0.03950875252485275
+        },
+        {
+          "epoch": 15,
+          "training_loss": 0.021328507287353887,
+          "validation_loss": 0.03950412943959236
+        },
+        {
+          "epoch": 16,
+          "training_loss": 0.02132632291787871,
+          "validation_loss": 0.039521723985672
+        },
+        {
+          "epoch": 17,
+          "training_loss": 0.021322153040632178,
+          "validation_loss": 0.0395156554877758
+        },
+        {
+          "epoch": 18,
+          "training_loss": 0.02131925110706471,
+          "validation_loss": 0.03951570391654968
+        },
+        {
+          "epoch": 19,
+          "training_loss": 0.021316293646898708,
+          "validation_loss": 0.03951793909072876
+        },
+        {
+          "epoch": 20,
+          "training_loss": 0.021310421381701198,
+          "validation_loss": 0.03952428698539734
+        },
+        {
+          "epoch": 21,
+          "training_loss": 0.021308406907580946,
+          "validation_loss": 0.039535041898489
+        },
+        {
+          "epoch": 22,
+          "training_loss": 0.021307214710010385,
+          "validation_loss": 0.03953387588262558
+        },
+        {
+          "epoch": 23,
+          "training_loss": 0.021303348288388486,
+          "validation_loss": 0.039545897394418716
+        },
+        {
+          "epoch": 24,
+          "training_loss": 0.02130207207099765,
+          "validation_loss": 0.0395580492913723
+        },
+        {
+          "epoch": 25,
+          "training_loss": 0.02129862040444373,
+          "validation_loss": 0.03957822918891907
+        },
+        {
+          "epoch": 26,
+          "training_loss": 0.021294538653806035,
+          "validation_loss": 0.039563652127981186
+        },
+        {
+          "epoch": 27,
+          "training_loss": 0.021295377035534822,
+          "validation_loss": 0.03958076983690262
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "clean": {
+      "test_mse": 352.4372019850363,
+      "test_mae": 13.47435825731185,
+      "test_rmse": 18.77331089565813,
+      "mse_change_vs_clean_percent": 0.0
+    },
+    "corrupted": {
+      "test_mse": 352.8199130466393,
+      "test_mae": 13.372103703112085,
+      "test_rmse": 18.783501085970084,
+      "mse_change_vs_clean_percent": -0.10858985925645734
+    },
+    "filtered": {
+      "test_mse": 352.8199130466393,
+      "test_mae": 13.372103703112085,
+      "test_rmse": 18.783501085970084,
+      "mse_change_vs_clean_percent": -0.10858985925645734
+    }
+  },
+  "interpretation": "Offline action prediction on identical clean held-out episodes. This does not establish closed-loop robot execution performance."
+}
