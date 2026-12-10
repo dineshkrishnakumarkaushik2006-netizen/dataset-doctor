@@ -1,0 +1,1495 @@
+{
+  "benchmark": "Dataset Doctor Fault Detection Benchmark",
+  "dataset": "experiments/fault_detection/injected_dataset",
+  "ground_truth": "experiments/fault_detection/ground_truth.json",
+  "metrics": {
+    "true_positives": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "false_positives": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16,
+      18,
+      26,
+      27,
+      34,
+      38,
+      39,
+      40,
+      41,
+      47,
+      54,
+      56,
+      58,
+      64,
+      70,
+      74,
+      77,
+      80,
+      81,
+      82,
+      84,
+      86,
+      91,
+      93,
+      97,
+      101,
+      107,
+      113,
+      120,
+      121,
+      123,
+      156,
+      159,
+      161,
+      162,
+      170,
+      171,
+      178,
+      182,
+      193
+    ],
+    "false_negatives": [],
+    "true_positive_count": 6,
+    "false_positive_count": 48,
+    "false_negative_count": 0,
+    "precision": 0.1111111111111111,
+    "recall": 1.0,
+    "f1_score": 0.19999999999999998,
+    "true_negative_count": 152,
+    "total_episodes": 206,
+    "injected_fault_episodes": 6,
+    "predicted_anomalous_episodes": 54
+  },
+  "per_fault_results": {
+    "action_spike": {
+      "injected_count": 1,
+      "detected_count": 1,
+      "missed_count": 0,
+      "detection_rate": 1.0,
+      "detected_episodes": [
+        3
+      ]
+    },
+    "dropped_frame": {
+      "injected_count": 1,
+      "detected_count": 1,
+      "missed_count": 0,
+      "detection_rate": 1.0,
+      "detected_episodes": [
+        1
+      ]
+    },
+    "duplicate_frame": {
+      "injected_count": 1,
+      "detected_count": 1,
+      "missed_count": 0,
+      "detection_rate": 1.0,
+      "detected_episodes": [
+        5
+      ]
+    },
+    "frozen_sensor": {
+      "injected_count": 1,
+      "detected_count": 1,
+      "missed_count": 0,
+      "detection_rate": 1.0,
+      "detected_episodes": [
+        2
+      ]
+    },
+    "nan_corruption": {
+      "injected_count": 1,
+      "detected_count": 1,
+      "missed_count": 0,
+      "detection_rate": 1.0,
+      "detected_episodes": [
+        4
+      ]
+    },
+    "timestamp_jump": {
+      "injected_count": 1,
+      "detected_count": 1,
+      "missed_count": 0,
+      "detection_rate": 1.0,
+      "detected_episodes": [
+        0
+      ]
+    }
+  },
+  "episode_results": {
+    "0": {
+      "ground_truth_fault": "timestamp_jump",
+      "detected": true,
+      "detected_checks": [
+        "timestamps"
+      ],
+      "validator_errors": {}
+    },
+    "1": {
+      "ground_truth_fault": "dropped_frame",
+      "detected": true,
+      "detected_checks": [
+        "timestamps",
+        "frame_indices",
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "2": {
+      "ground_truth_fault": "frozen_sensor",
+      "detected": true,
+      "detected_checks": [
+        "state_frozen_sensor",
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "3": {
+      "ground_truth_fault": "action_spike",
+      "detected": true,
+      "detected_checks": [
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "4": {
+      "ground_truth_fault": "nan_corruption",
+      "detected": true,
+      "detected_checks": [
+        "state_numeric_values",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "5": {
+      "ground_truth_fault": "duplicate_frame",
+      "detected": true,
+      "detected_checks": [
+        "frame_indices"
+      ],
+      "validator_errors": {
+        "state_discontinuities": "frame_indices must be strictly increasing",
+        "action_discontinuities": "frame_indices must be strictly increasing"
+      }
+    },
+    "6": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "7": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "8": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "9": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "10": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "11": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "12": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "13": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "14": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "15": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "16": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "17": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "18": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "19": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "20": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "21": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "22": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "23": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "24": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "25": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "26": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "27": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "28": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "29": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "30": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "31": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "32": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "33": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "34": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "35": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "36": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "37": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "38": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "39": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "40": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "41": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "42": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "43": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "44": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "45": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "46": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "47": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "48": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "49": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "50": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "51": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "52": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "53": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "54": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "55": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "56": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "57": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "58": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "59": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "60": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "61": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "62": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "63": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "64": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "65": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "66": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "67": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "68": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "69": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "70": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "71": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "72": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "73": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "74": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "75": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "76": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "77": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "78": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "79": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "80": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "81": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "82": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "83": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "84": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "85": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "86": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "87": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "88": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "89": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "90": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "91": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "92": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "93": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "94": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "95": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "96": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "97": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "98": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "99": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "100": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "101": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "102": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "103": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "104": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "105": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "106": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "107": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "state_discontinuities",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "108": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "109": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "110": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "111": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "112": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "113": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "114": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "115": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "116": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "117": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "118": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "119": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "120": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "121": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor",
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "122": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "123": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "124": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "125": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "126": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "127": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "128": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "129": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "130": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "131": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "132": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "133": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "134": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "135": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "136": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "137": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "138": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "139": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "140": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "141": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "142": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "143": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "144": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "145": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "146": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "147": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "148": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "149": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "150": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "151": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "152": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "153": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "154": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "155": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "156": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "157": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "158": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "159": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "160": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "161": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "162": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "163": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "164": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "165": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "166": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "167": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "168": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "169": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "170": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "171": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "172": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "173": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "174": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "175": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "176": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "177": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "178": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "179": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "180": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "181": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "182": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_discontinuities"
+      ],
+      "validator_errors": {}
+    },
+    "183": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "184": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "185": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "186": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "187": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "188": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "189": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "190": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "191": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "192": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "193": {
+      "ground_truth_fault": null,
+      "detected": true,
+      "detected_checks": [
+        "action_frozen_sensor"
+      ],
+      "validator_errors": {}
+    },
+    "194": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "195": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "196": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "197": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "198": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "199": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "200": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "201": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "202": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "203": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "204": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    },
+    "205": {
+      "ground_truth_fault": null,
+      "detected": false,
+      "detected_checks": [],
+      "validator_errors": {}
+    }
+  }
+}

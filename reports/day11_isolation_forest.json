@@ -1,0 +1,3734 @@
+{
+    "method": "IsolationForest",
+    "model_parameters": {
+        "contamination": 0.05,
+        "n_estimators": 300,
+        "max_samples": "auto",
+        "random_state": 42,
+        "feature_names": [
+            "frame_count",
+            "duration_seconds",
+            "state_step_p95",
+            "state_step_max",
+            "action_magnitude_p95",
+            "action_magnitude_max",
+            "action_change_p95",
+            "state_range_mean",
+            "state_range_max"
+        ]
+    },
+    "episodes_analyzed": 206,
+    "anomalous_episode_count": 11,
+    "normal_episode_count": 195,
+    "episodes": [
+        {
+            "episode_index": 190,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.0743447057212222,
+            "anomaly_score": 0.6266477700466948,
+            "features": {
+                "frame_count": 204.0,
+                "duration_seconds": 20.299999237060547,
+                "state_step_p95": 19.939089369036168,
+                "state_step_max": 30.293886986794355,
+                "action_magnitude_p95": 653.2672400107645,
+                "action_magnitude_max": 677.786101952526,
+                "action_change_p95": 25.287232575245042,
+                "state_range_mean": 373.2622957229614,
+                "state_range_max": 466.7449436187744
+            }
+        },
+        {
+            "episode_index": 148,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.06694329452567704,
+            "anomaly_score": 0.6192463588511496,
+            "features": {
+                "frame_count": 78.0,
+                "duration_seconds": 7.699999809265137,
+                "state_step_p95": 36.17790852199017,
+                "state_step_max": 46.213927547358665,
+                "action_magnitude_p95": 542.367518370877,
+                "action_magnitude_max": 552.5260174869596,
+                "action_change_p95": 47.93549771956194,
+                "state_range_mean": 344.7682304382324,
+                "state_range_max": 422.66207122802734
+            }
+        },
+        {
+            "episode_index": 122,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.05636428191397924,
+            "anomaly_score": 0.6086673462394518,
+            "features": {
+                "frame_count": 119.0,
+                "duration_seconds": 11.800000190734863,
+                "state_step_p95": 10.89311612008735,
+                "state_step_max": 12.97004264344852,
+                "action_magnitude_p95": 632.3886467832624,
+                "action_magnitude_max": 639.2808459511359,
+                "action_change_p95": 13.055586054539388,
+                "state_range_mean": 279.7804718017578,
+                "state_range_max": 353.69639587402344
+            }
+        },
+        {
+            "episode_index": 82,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.03134181450932838,
+            "anomaly_score": 0.583644878834801,
+            "features": {
+                "frame_count": 94.0,
+                "duration_seconds": 9.300000190734863,
+                "state_step_p95": 12.11823064324889,
+                "state_step_max": 23.319161427876207,
+                "action_magnitude_p95": 394.2059067136252,
+                "action_magnitude_max": 399.50093867223893,
+                "action_change_p95": 12.016637831516919,
+                "state_range_mean": 166.69408416748047,
+                "state_range_max": 211.00790405273438
+            }
+        },
+        {
+            "episode_index": 50,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.029726695740803444,
+            "anomaly_score": 0.582029760066276,
+            "features": {
+                "frame_count": 69.0,
+                "duration_seconds": 6.800000190734863,
+                "state_step_p95": 13.10105331162306,
+                "state_step_max": 17.17313849042284,
+                "action_magnitude_p95": 506.7642449897191,
+                "action_magnitude_max": 517.8349157791506,
+                "action_change_p95": 15.484365752783386,
+                "state_range_mean": 134.92956161499023,
+                "state_range_max": 146.28945922851562
+            }
+        },
+        {
+            "episode_index": 116,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.02534333124838517,
+            "anomaly_score": 0.5776463955738578,
+            "features": {
+                "frame_count": 178.0,
+                "duration_seconds": 17.700000762939453,
+                "state_step_p95": 34.06675880858993,
+                "state_step_max": 52.64348744111358,
+                "action_magnitude_p95": 515.5207632113453,
+                "action_magnitude_max": 547.6906060907015,
+                "action_change_p95": 43.37801263256033,
+                "state_range_mean": 311.85805892944336,
+                "state_range_max": 349.1812210083008
+            }
+        },
+        {
+            "episode_index": 174,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.021411567546220978,
+            "anomaly_score": 0.5737146318716936,
+            "features": {
+                "frame_count": 246.0,
+                "duration_seconds": 24.5,
+                "state_step_p95": 21.735104610855057,
+                "state_step_max": 30.76052046298183,
+                "action_magnitude_p95": 553.956371730874,
+                "action_magnitude_max": 583.0891870031547,
+                "action_change_p95": 24.014753522039154,
+                "state_range_mean": 340.9218864440918,
+                "state_range_max": 388.11895751953125
+            }
+        },
+        {
+            "episode_index": 51,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.006646873394049235,
+            "anomaly_score": 0.5589499377195218,
+            "features": {
+                "frame_count": 73.0,
+                "duration_seconds": 7.199999809265137,
+                "state_step_p95": 27.00663148390533,
+                "state_step_max": 29.29309324117866,
+                "action_magnitude_p95": 366.2293883590671,
+                "action_magnitude_max": 370.01216196227927,
+                "action_change_p95": 31.87061819169545,
+                "state_range_mean": 239.61780166625977,
+                "state_range_max": 258.5419921875
+            }
+        },
+        {
+            "episode_index": 107,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.004377544264944744,
+            "anomaly_score": 0.5566806085904173,
+            "features": {
+                "frame_count": 197.0,
+                "duration_seconds": 19.600000381469727,
+                "state_step_p95": 29.401904236162554,
+                "state_step_max": 59.18841282715186,
+                "action_magnitude_p95": 532.7883764457006,
+                "action_magnitude_max": 568.2006687782055,
+                "action_change_p95": 31.40150392695609,
+                "state_range_mean": 336.8280334472656,
+                "state_range_max": 353.5864562988281
+            }
+        },
+        {
+            "episode_index": 54,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.003578698077308373,
+            "anomaly_score": 0.555881762402781,
+            "features": {
+                "frame_count": 205.0,
+                "duration_seconds": 20.399999618530273,
+                "state_step_p95": 27.574693728643254,
+                "state_step_max": 58.04388145882132,
+                "action_magnitude_p95": 505.52578104398935,
+                "action_magnitude_max": 522.498803826382,
+                "action_change_p95": 31.782741872607943,
+                "state_range_mean": 336.5974464416504,
+                "state_range_max": 355.37889862060547
+            }
+        },
+        {
+            "episode_index": 120,
+            "status": "suspicious",
+            "prediction": -1,
+            "decision_score": -0.0007760395299556411,
+            "anomaly_score": 0.5530791038554282,
+            "features": {
+                "frame_count": 65.0,
+                "duration_seconds": 6.400000095367432,
+                "state_step_p95": 27.707408561887327,
+                "state_step_max": 43.90809735773094,
+                "action_magnitude_p95": 571.0572242772505,
+                "action_magnitude_max": 575.6570159391788,
+                "action_change_p95": 28.57135207777595,
+                "state_range_mean": 194.960205078125,
+                "state_range_max": 201.62005615234375
+            }
+        },
+        {
+            "episode_index": 98,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.002328118589866923,
+            "anomaly_score": 0.5499749457356057,
+            "features": {
+                "frame_count": 68.0,
+                "duration_seconds": 6.699999809265137,
+                "state_step_p95": 15.92823789096667,
+                "state_step_max": 18.215440561594747,
+                "action_magnitude_p95": 377.60935651764606,
+                "action_magnitude_max": 381.8442090696152,
+                "action_change_p95": 20.951557486603303,
+                "state_range_mean": 171.12964630126953,
+                "state_range_max": 221.90310668945312
+            }
+        },
+        {
+            "episode_index": 38,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.0027200878138234907,
+            "anomaly_score": 0.5495829765116491,
+            "features": {
+                "frame_count": 186.0,
+                "duration_seconds": 18.5,
+                "state_step_p95": 15.193843464041203,
+                "state_step_max": 21.813990206284767,
+                "action_magnitude_p95": 592.9140867590107,
+                "action_magnitude_max": 615.7962325315087,
+                "action_change_p95": 21.093668374094793,
+                "state_range_mean": 378.2181911468506,
+                "state_range_max": 398.00219345092773
+            }
+        },
+        {
+            "episode_index": 149,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.005229672873746316,
+            "anomaly_score": 0.5470733914517263,
+            "features": {
+                "frame_count": 137.0,
+                "duration_seconds": 13.600000381469727,
+                "state_step_p95": 26.7088322367844,
+                "state_step_max": 31.22278417835628,
+                "action_magnitude_p95": 607.9117663479384,
+                "action_magnitude_max": 625.9049448598405,
+                "action_change_p95": 32.35743517906564,
+                "state_range_mean": 414.3001308441162,
+                "state_range_max": 425.5396957397461
+            }
+        },
+        {
+            "episode_index": 159,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.008500211124924939,
+            "anomaly_score": 0.5438028532005477,
+            "features": {
+                "frame_count": 94.0,
+                "duration_seconds": 9.300000190734863,
+                "state_step_p95": 26.757924433909057,
+                "state_step_max": 54.29325572140667,
+                "action_magnitude_p95": 557.8738647508837,
+                "action_magnitude_max": 570.0701711193105,
+                "action_change_p95": 38.07555134992725,
+                "state_range_mean": 362.0187187194824,
+                "state_range_max": 410.81197357177734
+            }
+        },
+        {
+            "episode_index": 64,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.017165054856522977,
+            "anomaly_score": 0.5351380094689496,
+            "features": {
+                "frame_count": 103.0,
+                "duration_seconds": 10.199999809265137,
+                "state_step_p95": 11.70939188246606,
+                "state_step_max": 15.263311723852071,
+                "action_magnitude_p95": 411.9500200015498,
+                "action_magnitude_max": 419.3578424210045,
+                "action_change_p95": 15.091999706064287,
+                "state_range_mean": 198.94878578186035,
+                "state_range_max": 248.92457580566406
+            }
+        },
+        {
+            "episode_index": 182,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.018046552877093336,
+            "anomaly_score": 0.5342565114483793,
+            "features": {
+                "frame_count": 56.0,
+                "duration_seconds": 5.5,
+                "state_step_p95": 22.22741524764306,
+                "state_step_max": 25.835887998646555,
+                "action_magnitude_p95": 554.5444070990036,
+                "action_magnitude_max": 559.3755446924722,
+                "action_change_p95": 25.488116173416604,
+                "state_range_mean": 163.65016174316406,
+                "state_range_max": 166.8450927734375
+            }
+        },
+        {
+            "episode_index": 101,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.02288787370060963,
+            "anomaly_score": 0.529415190624863,
+            "features": {
+                "frame_count": 92.0,
+                "duration_seconds": 9.100000381469727,
+                "state_step_p95": 27.630411987662313,
+                "state_step_max": 42.143936763423476,
+                "action_magnitude_p95": 370.80010689054984,
+                "action_magnitude_max": 424.02122588379933,
+                "action_change_p95": 33.68716463936996,
+                "state_range_mean": 273.4797554016113,
+                "state_range_max": 330.45149993896484
+            }
+        },
+        {
+            "episode_index": 79,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.023451348378703107,
+            "anomaly_score": 0.5288517159467695,
+            "features": {
+                "frame_count": 70.0,
+                "duration_seconds": 6.900000095367432,
+                "state_step_p95": 32.602274260702785,
+                "state_step_max": 38.49355843716065,
+                "action_magnitude_p95": 488.51947026678175,
+                "action_magnitude_max": 496.2277702829619,
+                "action_change_p95": 40.83658423062287,
+                "state_range_mean": 275.14420318603516,
+                "state_range_max": 311.72576904296875
+            }
+        },
+        {
+            "episode_index": 186,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.023504147529228803,
+            "anomaly_score": 0.5287989167962438,
+            "features": {
+                "frame_count": 92.0,
+                "duration_seconds": 9.100000381469727,
+                "state_step_p95": 14.264952865517323,
+                "state_step_max": 20.072351875594986,
+                "action_magnitude_p95": 504.5165690878251,
+                "action_magnitude_max": 512.6012095186667,
+                "action_change_p95": 17.235154228233586,
+                "state_range_mean": 134.75247192382812,
+                "state_range_max": 160.39395141601562
+            }
+        },
+        {
+            "episode_index": 97,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.024019157175691364,
+            "anomaly_score": 0.5282839071497812,
+            "features": {
+                "frame_count": 111.0,
+                "duration_seconds": 11.0,
+                "state_step_p95": 33.829724414181605,
+                "state_step_max": 44.79476974534032,
+                "action_magnitude_p95": 558.0131591168373,
+                "action_magnitude_max": 572.2805256165896,
+                "action_change_p95": 42.13105456400285,
+                "state_range_mean": 306.624324798584,
+                "state_range_max": 306.8266830444336
+            }
+        },
+        {
+            "episode_index": 83,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.02562396832463265,
+            "anomaly_score": 0.52667909600084,
+            "features": {
+                "frame_count": 139.0,
+                "duration_seconds": 13.800000190734863,
+                "state_step_p95": 22.453617512733747,
+                "state_step_max": 40.58515352666221,
+                "action_magnitude_p95": 628.0495901135334,
+                "action_magnitude_max": 646.9142137872687,
+                "action_change_p95": 29.19317790404835,
+                "state_range_mean": 385.0343532562256,
+                "state_range_max": 416.52031326293945
+            }
+        },
+        {
+            "episode_index": 179,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.027645323379920206,
+            "anomaly_score": 0.5246577409455524,
+            "features": {
+                "frame_count": 155.0,
+                "duration_seconds": 15.399999618530273,
+                "state_step_p95": 23.324481925902777,
+                "state_step_max": 25.52564451843506,
+                "action_magnitude_p95": 635.4684814686894,
+                "action_magnitude_max": 635.6138765005056,
+                "action_change_p95": 27.006479260274407,
+                "state_range_mean": 383.0651321411133,
+                "state_range_max": 437.9578857421875
+            }
+        },
+        {
+            "episode_index": 172,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.03419888759968526,
+            "anomaly_score": 0.5181041767257873,
+            "features": {
+                "frame_count": 78.0,
+                "duration_seconds": 7.699999809265137,
+                "state_step_p95": 18.953722976112587,
+                "state_step_max": 22.601083340356503,
+                "action_magnitude_p95": 411.66166891587375,
+                "action_magnitude_max": 421.74874036563523,
+                "action_change_p95": 24.675836635878888,
+                "state_range_mean": 154.2181854248047,
+                "state_range_max": 193.47161865234375
+            }
+        },
+        {
+            "episode_index": 184,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.041452321076586585,
+            "anomaly_score": 0.510850743248886,
+            "features": {
+                "frame_count": 229.0,
+                "duration_seconds": 22.799999237060547,
+                "state_step_p95": 22.372499222703286,
+                "state_step_max": 25.77496773924626,
+                "action_magnitude_p95": 476.9102693650954,
+                "action_magnitude_max": 508.4889379327735,
+                "action_change_p95": 26.049926253526888,
+                "state_range_mean": 279.1154146194458,
+                "state_range_max": 314.5240116119385
+            }
+        },
+        {
+            "episode_index": 201,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.04172984713611683,
+            "anomaly_score": 0.5105732171893558,
+            "features": {
+                "frame_count": 92.0,
+                "duration_seconds": 9.100000381469727,
+                "state_step_p95": 12.026071431666871,
+                "state_step_max": 14.553279812798603,
+                "action_magnitude_p95": 405.0996785213816,
+                "action_magnitude_max": 413.2807762284619,
+                "action_change_p95": 18.64130846500384,
+                "state_range_mean": 219.3247995376587,
+                "state_range_max": 305.1947021484375
+            }
+        },
+        {
+            "episode_index": 161,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.042621470976399234,
+            "anomaly_score": 0.5096815933490734,
+            "features": {
+                "frame_count": 137.0,
+                "duration_seconds": 13.600000381469727,
+                "state_step_p95": 15.707353306213362,
+                "state_step_max": 40.372594113942455,
+                "action_magnitude_p95": 480.2466554853252,
+                "action_magnitude_max": 495.5582710438804,
+                "action_change_p95": 20.22992549494666,
+                "state_range_mean": 360.18500328063965,
+                "state_range_max": 420.36133193969727
+            }
+        },
+        {
+            "episode_index": 62,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.045325957445869425,
+            "anomaly_score": 0.5069771068796032,
+            "features": {
+                "frame_count": 67.0,
+                "duration_seconds": 6.599999904632568,
+                "state_step_p95": 14.256324832794197,
+                "state_step_max": 19.026202840507462,
+                "action_magnitude_p95": 412.4925669591658,
+                "action_magnitude_max": 416.6173304124542,
+                "action_change_p95": 17.908635115549536,
+                "state_range_mean": 219.81274032592773,
+                "state_range_max": 337.9528999328613
+            }
+        },
+        {
+            "episode_index": 60,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.049099866152674254,
+            "anomaly_score": 0.5032031981727983,
+            "features": {
+                "frame_count": 60.0,
+                "duration_seconds": 5.900000095367432,
+                "state_step_p95": 17.09335137171258,
+                "state_step_max": 18.732717365793892,
+                "action_magnitude_p95": 399.3609599764499,
+                "action_magnitude_max": 406.5033825197522,
+                "action_change_p95": 18.843347318127297,
+                "state_range_mean": 219.30294036865234,
+                "state_range_max": 268.4645690917969
+            }
+        },
+        {
+            "episode_index": 168,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.05173671278005654,
+            "anomaly_score": 0.5005663515454161,
+            "features": {
+                "frame_count": 85.0,
+                "duration_seconds": 8.399999618530273,
+                "state_step_p95": 15.390748640873042,
+                "state_step_max": 17.741379641143762,
+                "action_magnitude_p95": 599.9048249310828,
+                "action_magnitude_max": 603.6132867987583,
+                "action_change_p95": 19.069421537978357,
+                "state_range_mean": 197.31159210205078,
+                "state_range_max": 226.7098846435547
+            }
+        },
+        {
+            "episode_index": 170,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.054780979297168686,
+            "anomaly_score": 0.4975220850283039,
+            "features": {
+                "frame_count": 130.0,
+                "duration_seconds": 12.899999618530273,
+                "state_step_p95": 16.939504826138233,
+                "state_step_max": 26.600751957452882,
+                "action_magnitude_p95": 429.567277868964,
+                "action_magnitude_max": 462.15365410218277,
+                "action_change_p95": 20.40921737374969,
+                "state_range_mean": 179.61884689331055,
+                "state_range_max": 196.9151153564453
+            }
+        },
+        {
+            "episode_index": 114,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.05531795868588002,
+            "anomaly_score": 0.4969851056395926,
+            "features": {
+                "frame_count": 165.0,
+                "duration_seconds": 16.399999618530273,
+                "state_step_p95": 30.415485246253773,
+                "state_step_max": 41.350042574708375,
+                "action_magnitude_p95": 531.083742804673,
+                "action_magnitude_max": 570.747755142322,
+                "action_change_p95": 37.925028475070235,
+                "state_range_mean": 347.55297088623047,
+                "state_range_max": 353.7500228881836
+            }
+        },
+        {
+            "episode_index": 2,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.057677535575938466,
+            "anomaly_score": 0.49462552874953414,
+            "features": {
+                "frame_count": 141.0,
+                "duration_seconds": 14.0,
+                "state_step_p95": 15.348387277549692,
+                "state_step_max": 24.580315816588783,
+                "action_magnitude_p95": 386.5811687084615,
+                "action_magnitude_max": 401.47851748256716,
+                "action_change_p95": 17.1698039027185,
+                "state_range_mean": 234.1714973449707,
+                "state_range_max": 311.30054473876953
+            }
+        },
+        {
+            "episode_index": 96,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.061012429858810946,
+            "anomaly_score": 0.49129063446666166,
+            "features": {
+                "frame_count": 190.0,
+                "duration_seconds": 18.899999618530273,
+                "state_step_p95": 25.21100488267822,
+                "state_step_max": 32.637290607208044,
+                "action_magnitude_p95": 476.4614108277338,
+                "action_magnitude_max": 498.9919839035493,
+                "action_change_p95": 32.18913666412355,
+                "state_range_mean": 249.2583465576172,
+                "state_range_max": 250.90487670898438
+            }
+        },
+        {
+            "episode_index": 25,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.0643919963804746,
+            "anomaly_score": 0.487911067944998,
+            "features": {
+                "frame_count": 133.0,
+                "duration_seconds": 13.199999809265137,
+                "state_step_p95": 15.03589173456034,
+                "state_step_max": 18.851504723156868,
+                "action_magnitude_p95": 563.0879756231622,
+                "action_magnitude_max": 567.5226867711986,
+                "action_change_p95": 15.811388300841896,
+                "state_range_mean": 220.8521385192871,
+                "state_range_max": 237.29158782958984
+            }
+        },
+        {
+            "episode_index": 118,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.06650787560110227,
+            "anomaly_score": 0.48579518872437033,
+            "features": {
+                "frame_count": 102.0,
+                "duration_seconds": 10.100000381469727,
+                "state_step_p95": 24.341295909598266,
+                "state_step_max": 29.889274731213398,
+                "action_magnitude_p95": 375.27188342745256,
+                "action_magnitude_max": 418.2594888343838,
+                "action_change_p95": 35.22782990761707,
+                "state_range_mean": 263.4200325012207,
+                "state_range_max": 265.3367919921875
+            }
+        },
+        {
+            "episode_index": 71,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.06683770429711094,
+            "anomaly_score": 0.48546536002836166,
+            "features": {
+                "frame_count": 134.0,
+                "duration_seconds": 13.300000190734863,
+                "state_step_p95": 17.08095787398144,
+                "state_step_max": 36.858256819371384,
+                "action_magnitude_p95": 413.0042857188244,
+                "action_magnitude_max": 416.0588900624526,
+                "action_change_p95": 20.396078054371138,
+                "state_range_mean": 308.9203586578369,
+                "state_range_max": 309.9674987792969
+            }
+        },
+        {
+            "episode_index": 15,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.0677801306650413,
+            "anomaly_score": 0.4845229336604313,
+            "features": {
+                "frame_count": 153.0,
+                "duration_seconds": 15.199999809265137,
+                "state_step_p95": 28.744107228685078,
+                "state_step_max": 38.4278175679346,
+                "action_magnitude_p95": 508.19689785675763,
+                "action_magnitude_max": 526.5405967254567,
+                "action_change_p95": 39.5579330029693,
+                "state_range_mean": 262.2688846588135,
+                "state_range_max": 273.9448699951172
+            }
+        },
+        {
+            "episode_index": 105,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.06994815499176604,
+            "anomaly_score": 0.48235490933370656,
+            "features": {
+                "frame_count": 75.0,
+                "duration_seconds": 7.400000095367432,
+                "state_step_p95": 29.44318145042735,
+                "state_step_max": 39.578878800892554,
+                "action_magnitude_p95": 495.9147672276276,
+                "action_magnitude_max": 538.8172231842631,
+                "action_change_p95": 35.2689864985336,
+                "state_range_mean": 236.19285583496094,
+                "state_range_max": 290.2944030761719
+            }
+        },
+        {
+            "episode_index": 123,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07072682789175333,
+            "anomaly_score": 0.4815762364337193,
+            "features": {
+                "frame_count": 205.0,
+                "duration_seconds": 20.399999618530273,
+                "state_step_p95": 20.58777875269817,
+                "state_step_max": 34.389757891747806,
+                "action_magnitude_p95": 527.6792941015249,
+                "action_magnitude_max": 609.7245279632434,
+                "action_change_p95": 23.706054609786637,
+                "state_range_mean": 308.1273536682129,
+                "state_range_max": 320.80204010009766
+            }
+        },
+        {
+            "episode_index": 185,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07081297177038326,
+            "anomaly_score": 0.48149009255508934,
+            "features": {
+                "frame_count": 64.0,
+                "duration_seconds": 6.300000190734863,
+                "state_step_p95": 24.435978432423017,
+                "state_step_max": 27.698640265121124,
+                "action_magnitude_p95": 475.6321234203333,
+                "action_magnitude_max": 490.6179776567508,
+                "action_change_p95": 32.33088370025499,
+                "state_range_mean": 202.91127395629883,
+                "state_range_max": 230.5997543334961
+            }
+        },
+        {
+            "episode_index": 6,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07210549505117025,
+            "anomaly_score": 0.48019756927430235,
+            "features": {
+                "frame_count": 69.0,
+                "duration_seconds": 6.800000190734863,
+                "state_step_p95": 12.40514153196234,
+                "state_step_max": 25.23990468657295,
+                "action_magnitude_p95": 507.99960194308204,
+                "action_magnitude_max": 530.1254568496028,
+                "action_change_p95": 18.003573514746343,
+                "state_range_mean": 200.84331512451172,
+                "state_range_max": 283.0423889160156
+            }
+        },
+        {
+            "episode_index": 93,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07243008413509122,
+            "anomaly_score": 0.4798729801903814,
+            "features": {
+                "frame_count": 64.0,
+                "duration_seconds": 6.300000190734863,
+                "state_step_p95": 17.285299235054527,
+                "state_step_max": 24.90732972293008,
+                "action_magnitude_p95": 581.924831061992,
+                "action_magnitude_max": 591.1514188429222,
+                "action_change_p95": 22.081052573553077,
+                "state_range_mean": 188.50006103515625,
+                "state_range_max": 251.87158203125
+            }
+        },
+        {
+            "episode_index": 205,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.0727458562825638,
+            "anomaly_score": 0.4795572080429088,
+            "features": {
+                "frame_count": 49.0,
+                "duration_seconds": 4.800000190734863,
+                "state_step_p95": 20.648158088318663,
+                "state_step_max": 23.557479009063726,
+                "action_magnitude_p95": 515.1633913550289,
+                "action_magnitude_max": 531.6032355055789,
+                "action_change_p95": 24.14940466410318,
+                "state_range_mean": 224.2057342529297,
+                "state_range_max": 262.0443878173828
+            }
+        },
+        {
+            "episode_index": 127,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07454072087791008,
+            "anomaly_score": 0.4777623434475625,
+            "features": {
+                "frame_count": 141.0,
+                "duration_seconds": 14.0,
+                "state_step_p95": 13.866563532777866,
+                "state_step_max": 19.84231906786689,
+                "action_magnitude_p95": 437.4528546026417,
+                "action_magnitude_max": 446.4000448028651,
+                "action_change_p95": 18.88503278652247,
+                "state_range_mean": 228.49030303955078,
+                "state_range_max": 283.830078125
+            }
+        },
+        {
+            "episode_index": 111,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.0747003216096988,
+            "anomaly_score": 0.4776027427157738,
+            "features": {
+                "frame_count": 98.0,
+                "duration_seconds": 9.699999809265137,
+                "state_step_p95": 13.775314883411916,
+                "state_step_max": 17.429104222670517,
+                "action_magnitude_p95": 547.5365854489702,
+                "action_magnitude_max": 571.8356407220522,
+                "action_change_p95": 17.19999999999999,
+                "state_range_mean": 190.10224151611328,
+                "state_range_max": 244.57749938964844
+            }
+        },
+        {
+            "episode_index": 146,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07477125567829773,
+            "anomaly_score": 0.47753180864717487,
+            "features": {
+                "frame_count": 103.0,
+                "duration_seconds": 10.199999809265137,
+                "state_step_p95": 20.30238035301169,
+                "state_step_max": 25.561505200562625,
+                "action_magnitude_p95": 633.5014796610569,
+                "action_magnitude_max": 643.2363484754262,
+                "action_change_p95": 24.67089496596588,
+                "state_range_mean": 229.5126953125,
+                "state_range_max": 239.07843017578125
+            }
+        },
+        {
+            "episode_index": 56,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07617561284924362,
+            "anomaly_score": 0.476127451476229,
+            "features": {
+                "frame_count": 105.0,
+                "duration_seconds": 10.399999618530273,
+                "state_step_p95": 14.944343147200094,
+                "state_step_max": 26.823566360541033,
+                "action_magnitude_p95": 599.6378138655326,
+                "action_magnitude_max": 610.4498341387276,
+                "action_change_p95": 16.957920214624465,
+                "state_range_mean": 209.9324722290039,
+                "state_range_max": 282.25807189941406
+            }
+        },
+        {
+            "episode_index": 59,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07707688591537826,
+            "anomaly_score": 0.47522617841009435,
+            "features": {
+                "frame_count": 122.0,
+                "duration_seconds": 12.100000381469727,
+                "state_step_p95": 13.949962758498232,
+                "state_step_max": 15.316116146787277,
+                "action_magnitude_p95": 487.9339151727435,
+                "action_magnitude_max": 496.0493927019768,
+                "action_change_p95": 15.811388300841896,
+                "state_range_mean": 218.83465957641602,
+                "state_range_max": 257.3451156616211
+            }
+        },
+        {
+            "episode_index": 66,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.07822278130375304,
+            "anomaly_score": 0.47408028302171956,
+            "features": {
+                "frame_count": 67.0,
+                "duration_seconds": 6.599999904632568,
+                "state_step_p95": 24.15058932068778,
+                "state_step_max": 28.158764798135152,
+                "action_magnitude_p95": 405.63307586231366,
+                "action_magnitude_max": 407.49233121618374,
+                "action_change_p95": 25.68465843842649,
+                "state_range_mean": 258.1641368865967,
+                "state_range_max": 265.16072845458984
+            }
+        },
+        {
+            "episode_index": 126,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08044830969940575,
+            "anomaly_score": 0.47185475462606685,
+            "features": {
+                "frame_count": 171.0,
+                "duration_seconds": 17.0,
+                "state_step_p95": 16.69127394970588,
+                "state_step_max": 22.67074786528428,
+                "action_magnitude_p95": 590.1316308765713,
+                "action_magnitude_max": 610.8109363788438,
+                "action_change_p95": 21.726346232528158,
+                "state_range_mean": 338.0257911682129,
+                "state_range_max": 373.8150863647461
+            }
+        },
+        {
+            "episode_index": 48,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08095444119250977,
+            "anomaly_score": 0.47134862313296283,
+            "features": {
+                "frame_count": 138.0,
+                "duration_seconds": 13.699999809265137,
+                "state_step_p95": 22.31713445254781,
+                "state_step_max": 36.44865844053111,
+                "action_magnitude_p95": 602.5421427596898,
+                "action_magnitude_max": 617.9846276405264,
+                "action_change_p95": 28.06051884719228,
+                "state_range_mean": 381.62954330444336,
+                "state_range_max": 390.29097747802734
+            }
+        },
+        {
+            "episode_index": 7,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08197927062504906,
+            "anomaly_score": 0.47032379370042354,
+            "features": {
+                "frame_count": 169.0,
+                "duration_seconds": 16.799999237060547,
+                "state_step_p95": 19.103479471764615,
+                "state_step_max": 24.732607949377343,
+                "action_magnitude_p95": 396.8106693156217,
+                "action_magnitude_max": 458.9128457561414,
+                "action_change_p95": 22.314883726199586,
+                "state_range_mean": 262.53035736083984,
+                "state_range_max": 262.54810333251953
+            }
+        },
+        {
+            "episode_index": 84,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08259172176728313,
+            "anomaly_score": 0.46971134255818947,
+            "features": {
+                "frame_count": 80.0,
+                "duration_seconds": 7.900000095367432,
+                "state_step_p95": 21.89187824496043,
+                "state_step_max": 31.47005232009794,
+                "action_magnitude_p95": 520.2800977660752,
+                "action_magnitude_max": 527.193512858419,
+                "action_change_p95": 30.7485263769449,
+                "state_range_mean": 179.99005889892578,
+                "state_range_max": 205.59805297851562
+            }
+        },
+        {
+            "episode_index": 95,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08262918390219887,
+            "anomaly_score": 0.46967388042327374,
+            "features": {
+                "frame_count": 107.0,
+                "duration_seconds": 10.600000381469727,
+                "state_step_p95": 27.464553569621273,
+                "state_step_max": 42.14393470065165,
+                "action_magnitude_p95": 561.0195400087009,
+                "action_magnitude_max": 572.880441278981,
+                "action_change_p95": 33.859195189647934,
+                "state_range_mean": 339.5507164001465,
+                "state_range_max": 405.6112060546875
+            }
+        },
+        {
+            "episode_index": 87,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.0847721402368648,
+            "anomaly_score": 0.4675309240886078,
+            "features": {
+                "frame_count": 115.0,
+                "duration_seconds": 11.399999618530273,
+                "state_step_p95": 14.512209594961837,
+                "state_step_max": 16.30339847492629,
+                "action_magnitude_p95": 556.5921342934716,
+                "action_magnitude_max": 559.7722751262338,
+                "action_change_p95": 16.353581263329534,
+                "state_range_mean": 251.57466888427734,
+                "state_range_max": 253.5518035888672
+            }
+        },
+        {
+            "episode_index": 110,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08679496391963964,
+            "anomaly_score": 0.46550810040583296,
+            "features": {
+                "frame_count": 131.0,
+                "duration_seconds": 13.0,
+                "state_step_p95": 19.01337870222162,
+                "state_step_max": 23.18117558653411,
+                "action_magnitude_p95": 467.824403893002,
+                "action_magnitude_max": 491.86278574415445,
+                "action_change_p95": 20.840075480535486,
+                "state_range_mean": 181.06463241577148,
+                "state_range_max": 209.77926635742188
+            }
+        },
+        {
+            "episode_index": 104,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08684908834600574,
+            "anomaly_score": 0.46545397597946686,
+            "features": {
+                "frame_count": 137.0,
+                "duration_seconds": 13.600000381469727,
+                "state_step_p95": 29.835118207500546,
+                "state_step_max": 38.55690479196825,
+                "action_magnitude_p95": 548.2919032958623,
+                "action_magnitude_max": 578.0700649575274,
+                "action_change_p95": 37.68132682548929,
+                "state_range_mean": 277.86983489990234,
+                "state_range_max": 287.58116149902344
+            }
+        },
+        {
+            "episode_index": 176,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08768696333183118,
+            "anomaly_score": 0.4646161009936414,
+            "features": {
+                "frame_count": 89.0,
+                "duration_seconds": 8.800000190734863,
+                "state_step_p95": 19.61184334457006,
+                "state_step_max": 23.975106782206037,
+                "action_magnitude_p95": 488.7183687587877,
+                "action_magnitude_max": 493.6000405186369,
+                "action_change_p95": 26.198327426736107,
+                "state_range_mean": 165.24288940429688,
+                "state_range_max": 191.39004516601562
+            }
+        },
+        {
+            "episode_index": 69,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08832572608968992,
+            "anomaly_score": 0.4639773382357827,
+            "features": {
+                "frame_count": 150.0,
+                "duration_seconds": 14.899999618530273,
+                "state_step_p95": 16.22688733248353,
+                "state_step_max": 20.97865725179623,
+                "action_magnitude_p95": 421.03376356399144,
+                "action_magnitude_max": 435.2022518324095,
+                "action_change_p95": 19.90422380602688,
+                "state_range_mean": 265.88894748687744,
+                "state_range_max": 268.69981575012207
+            }
+        },
+        {
+            "episode_index": 18,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.08882519811296563,
+            "anomaly_score": 0.463477866212507,
+            "features": {
+                "frame_count": 86.0,
+                "duration_seconds": 8.5,
+                "state_step_p95": 13.71958041750284,
+                "state_step_max": 16.850997112722897,
+                "action_magnitude_p95": 497.1639636520058,
+                "action_magnitude_max": 505.0009900980393,
+                "action_change_p95": 16.167284815830943,
+                "state_range_mean": 222.26422500610352,
+                "state_range_max": 255.67801666259766
+            }
+        },
+        {
+            "episode_index": 137,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09035385079576197,
+            "anomaly_score": 0.46194921352971063,
+            "features": {
+                "frame_count": 92.0,
+                "duration_seconds": 9.100000381469727,
+                "state_step_p95": 13.40830047655411,
+                "state_step_max": 16.701584484719067,
+                "action_magnitude_p95": 467.16039199962336,
+                "action_magnitude_max": 473.0169130168603,
+                "action_change_p95": 17.34875310931058,
+                "state_range_mean": 265.85349893569946,
+                "state_range_max": 266.30785846710205
+            }
+        },
+        {
+            "episode_index": 163,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09113929619221728,
+            "anomaly_score": 0.4611637681332553,
+            "features": {
+                "frame_count": 76.0,
+                "duration_seconds": 7.5,
+                "state_step_p95": 19.409774925429463,
+                "state_step_max": 21.393252104333158,
+                "action_magnitude_p95": 511.17432501584994,
+                "action_magnitude_max": 514.3471590278301,
+                "action_change_p95": 22.61590088188166,
+                "state_range_mean": 176.2771759033203,
+                "state_range_max": 180.42335510253906
+            }
+        },
+        {
+            "episode_index": 94,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09161691544448008,
+            "anomaly_score": 0.4606861488809925,
+            "features": {
+                "frame_count": 67.0,
+                "duration_seconds": 6.599999904632568,
+                "state_step_p95": 22.19442593390427,
+                "state_step_max": 26.39835112414227,
+                "action_magnitude_p95": 514.4509798808625,
+                "action_magnitude_max": 543.4786104346701,
+                "action_change_p95": 27.998600006591886,
+                "state_range_mean": 178.63724517822266,
+                "state_range_max": 213.34242248535156
+            }
+        },
+        {
+            "episode_index": 39,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09437838519579145,
+            "anomaly_score": 0.45792467912968116,
+            "features": {
+                "frame_count": 99.0,
+                "duration_seconds": 9.800000190734863,
+                "state_step_p95": 23.978396008496382,
+                "state_step_max": 28.54300783864544,
+                "action_magnitude_p95": 409.97439153738236,
+                "action_magnitude_max": 495.26154706377116,
+                "action_change_p95": 24.523487609778766,
+                "state_range_mean": 332.71289443969727,
+                "state_range_max": 398.72509002685547
+            }
+        },
+        {
+            "episode_index": 92,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09503468886669825,
+            "anomaly_score": 0.45726837545877436,
+            "features": {
+                "frame_count": 78.0,
+                "duration_seconds": 7.699999809265137,
+                "state_step_p95": 18.135146651909505,
+                "state_step_max": 24.573526365425227,
+                "action_magnitude_p95": 432.4532042067424,
+                "action_magnitude_max": 435.5800730061007,
+                "action_change_p95": 21.033264077240116,
+                "state_range_mean": 238.3675479888916,
+                "state_range_max": 335.20062255859375
+            }
+        },
+        {
+            "episode_index": 112,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09583574657282301,
+            "anomaly_score": 0.4564673177526496,
+            "features": {
+                "frame_count": 71.0,
+                "duration_seconds": 7.0,
+                "state_step_p95": 23.296606456911928,
+                "state_step_max": 26.323254170819276,
+                "action_magnitude_p95": 572.8179170461142,
+                "action_magnitude_max": 586.2021835510338,
+                "action_change_p95": 30.856947641215346,
+                "state_range_mean": 242.50008392333984,
+                "state_range_max": 262.7590637207031
+            }
+        },
+        {
+            "episode_index": 194,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09666164543838313,
+            "anomaly_score": 0.4556414188870895,
+            "features": {
+                "frame_count": 95.0,
+                "duration_seconds": 9.399999618530273,
+                "state_step_p95": 22.46421164565483,
+                "state_step_max": 27.602067974767433,
+                "action_magnitude_p95": 608.6982152689563,
+                "action_magnitude_max": 621.7981987751332,
+                "action_change_p95": 31.04469575172943,
+                "state_range_mean": 279.5237007141113,
+                "state_range_max": 333.15149688720703
+            }
+        },
+        {
+            "episode_index": 46,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09710784768283726,
+            "anomaly_score": 0.45519521664263535,
+            "features": {
+                "frame_count": 83.0,
+                "duration_seconds": 8.199999809265137,
+                "state_step_p95": 20.527040366812713,
+                "state_step_max": 25.473226073720554,
+                "action_magnitude_p95": 477.22704969363434,
+                "action_magnitude_max": 493.65980188789933,
+                "action_change_p95": 27.287148628663807,
+                "state_range_mean": 174.44731903076172,
+                "state_range_max": 185.09364318847656
+            }
+        },
+        {
+            "episode_index": 57,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.09800939091175093,
+            "anomaly_score": 0.4542936734137217,
+            "features": {
+                "frame_count": 83.0,
+                "duration_seconds": 8.199999809265137,
+                "state_step_p95": 18.685219084829946,
+                "state_step_max": 22.39449833124957,
+                "action_magnitude_p95": 398.48070198051613,
+                "action_magnitude_max": 404.2598174441778,
+                "action_change_p95": 22.48772808357556,
+                "state_range_mean": 255.76906204223633,
+                "state_range_max": 318.6920471191406
+            }
+        },
+        {
+            "episode_index": 5,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10029439894237774,
+            "anomaly_score": 0.45200866538309487,
+            "features": {
+                "frame_count": 157.0,
+                "duration_seconds": 15.600000381469727,
+                "state_step_p95": 14.432634552468127,
+                "state_step_max": 31.694805319343892,
+                "action_magnitude_p95": 496.9812608925578,
+                "action_magnitude_max": 505.69259436934607,
+                "action_change_p95": 18.894388188337473,
+                "state_range_mean": 258.38648223876953,
+                "state_range_max": 304.46102142333984
+            }
+        },
+        {
+            "episode_index": 203,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10041329580349645,
+            "anomaly_score": 0.45188976852197615,
+            "features": {
+                "frame_count": 150.0,
+                "duration_seconds": 14.899999618530273,
+                "state_step_p95": 16.84261124430349,
+                "state_step_max": 20.036183275558372,
+                "action_magnitude_p95": 568.344318813099,
+                "action_magnitude_max": 590.444747626736,
+                "action_change_p95": 20.525091724907597,
+                "state_range_mean": 243.88114166259766,
+                "state_range_max": 270.9082946777344
+            }
+        },
+        {
+            "episode_index": 106,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10099049695215412,
+            "anomaly_score": 0.4513125673733185,
+            "features": {
+                "frame_count": 126.0,
+                "duration_seconds": 12.5,
+                "state_step_p95": 26.033817249379428,
+                "state_step_max": 38.11932846467679,
+                "action_magnitude_p95": 438.11921152528475,
+                "action_magnitude_max": 511.5281028447997,
+                "action_change_p95": 32.04576024519382,
+                "state_range_mean": 337.7566947937012,
+                "state_range_max": 372.1223678588867
+            }
+        },
+        {
+            "episode_index": 128,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10189097881070958,
+            "anomaly_score": 0.450412085514763,
+            "features": {
+                "frame_count": 96.0,
+                "duration_seconds": 9.5,
+                "state_step_p95": 24.91182663883934,
+                "state_step_max": 29.5936188688773,
+                "action_magnitude_p95": 418.5879028103727,
+                "action_magnitude_max": 428.45886617037115,
+                "action_change_p95": 33.129675095822876,
+                "state_range_mean": 278.3880672454834,
+                "state_range_max": 286.3662757873535
+            }
+        },
+        {
+            "episode_index": 193,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10289742798973028,
+            "anomaly_score": 0.4494056363357423,
+            "features": {
+                "frame_count": 125.0,
+                "duration_seconds": 12.399999618530273,
+                "state_step_p95": 17.685418597340508,
+                "state_step_max": 24.301217269557668,
+                "action_magnitude_p95": 613.467680666446,
+                "action_magnitude_max": 626.3433563150487,
+                "action_change_p95": 19.912473175842138,
+                "state_range_mean": 232.0684356689453,
+                "state_range_max": 315.6551513671875
+            }
+        },
+        {
+            "episode_index": 52,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10291865909672221,
+            "anomaly_score": 0.4493844052287504,
+            "features": {
+                "frame_count": 136.0,
+                "duration_seconds": 13.5,
+                "state_step_p95": 18.453158986860437,
+                "state_step_max": 20.681195800000665,
+                "action_magnitude_p95": 406.41047820693177,
+                "action_magnitude_max": 410.3522876748709,
+                "action_change_p95": 20.660763340509103,
+                "state_range_mean": 283.17552375793457,
+                "state_range_max": 298.9663887023926
+            }
+        },
+        {
+            "episode_index": 153,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1032441844526833,
+            "anomaly_score": 0.4490588798727893,
+            "features": {
+                "frame_count": 97.0,
+                "duration_seconds": 9.600000381469727,
+                "state_step_p95": 27.950295007512565,
+                "state_step_max": 32.287316949067616,
+                "action_magnitude_p95": 565.1123159036521,
+                "action_magnitude_max": 572.3224615546728,
+                "action_change_p95": 36.49072363812839,
+                "state_range_mean": 296.09779357910156,
+                "state_range_max": 336.37608337402344
+            }
+        },
+        {
+            "episode_index": 19,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10324910687842581,
+            "anomaly_score": 0.4490539574470468,
+            "features": {
+                "frame_count": 75.0,
+                "duration_seconds": 7.400000095367432,
+                "state_step_p95": 19.21339792934345,
+                "state_step_max": 20.936271011394716,
+                "action_magnitude_p95": 421.3867206935715,
+                "action_magnitude_max": 426.5301865050116,
+                "action_change_p95": 24.08318915758459,
+                "state_range_mean": 231.81093215942383,
+                "state_range_max": 272.97186279296875
+            }
+        },
+        {
+            "episode_index": 4,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10463432141427015,
+            "anomaly_score": 0.44766874291120246,
+            "features": {
+                "frame_count": 159.0,
+                "duration_seconds": 15.800000190734863,
+                "state_step_p95": 17.737492303544748,
+                "state_step_max": 31.949968794356593,
+                "action_magnitude_p95": 494.23882569534516,
+                "action_magnitude_max": 500.4048361077259,
+                "action_change_p95": 21.9453627013739,
+                "state_range_mean": 230.59973907470703,
+                "state_range_max": 244.44566345214844
+            }
+        },
+        {
+            "episode_index": 192,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1046835346885856,
+            "anomaly_score": 0.447619529636887,
+            "features": {
+                "frame_count": 185.0,
+                "duration_seconds": 18.399999618530273,
+                "state_step_p95": 22.811545536480086,
+                "state_step_max": 27.602406494349307,
+                "action_magnitude_p95": 564.0530857480759,
+                "action_magnitude_max": 587.5185103466954,
+                "action_change_p95": 26.487944983874222,
+                "state_range_mean": 284.1675567626953,
+                "state_range_max": 290.32220458984375
+            }
+        },
+        {
+            "episode_index": 43,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10479208336965323,
+            "anomaly_score": 0.44751098095581937,
+            "features": {
+                "frame_count": 118.0,
+                "duration_seconds": 11.699999809265137,
+                "state_step_p95": 16.04519113204084,
+                "state_step_max": 22.873675000063223,
+                "action_magnitude_p95": 608.8510480224478,
+                "action_magnitude_max": 618.2442882874051,
+                "action_change_p95": 20.317017441448066,
+                "state_range_mean": 233.30835723876953,
+                "state_range_max": 305.4115753173828
+            }
+        },
+        {
+            "episode_index": 0,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10538750363894506,
+            "anomaly_score": 0.44691556068652755,
+            "features": {
+                "frame_count": 161.0,
+                "duration_seconds": 16.0,
+                "state_step_p95": 16.536338747461766,
+                "state_step_max": 21.730368698910837,
+                "action_magnitude_p95": 525.6700486046357,
+                "action_magnitude_max": 538.3474714345745,
+                "action_change_p95": 18.38836506120203,
+                "state_range_mean": 321.96377182006836,
+                "state_range_max": 363.8986053466797
+            }
+        },
+        {
+            "episode_index": 13,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1060002045771054,
+            "anomaly_score": 0.4463028597483672,
+            "features": {
+                "frame_count": 125.0,
+                "duration_seconds": 12.399999618530273,
+                "state_step_p95": 22.734421812430398,
+                "state_step_max": 32.61555862043658,
+                "action_magnitude_p95": 421.10842974372275,
+                "action_magnitude_max": 467.3949079739744,
+                "action_change_p95": 27.570934277301124,
+                "state_range_mean": 340.8374652862549,
+                "state_range_max": 370.7626152038574
+            }
+        },
+        {
+            "episode_index": 49,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10682154096493951,
+            "anomaly_score": 0.4454815233605331,
+            "features": {
+                "frame_count": 83.0,
+                "duration_seconds": 8.199999809265137,
+                "state_step_p95": 21.3762290991499,
+                "state_step_max": 23.54271481668419,
+                "action_magnitude_p95": 508.62392780579387,
+                "action_magnitude_max": 511.44110120325684,
+                "action_change_p95": 28.80158407895138,
+                "state_range_mean": 187.14755249023438,
+                "state_range_max": 204.384033203125
+            }
+        },
+        {
+            "episode_index": 16,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10735307907734282,
+            "anomaly_score": 0.4449499852481298,
+            "features": {
+                "frame_count": 126.0,
+                "duration_seconds": 12.5,
+                "state_step_p95": 29.43803879681224,
+                "state_step_max": 37.32051143350908,
+                "action_magnitude_p95": 495.51948961886535,
+                "action_magnitude_max": 518.2991414231747,
+                "action_change_p95": 34.950747629385795,
+                "state_range_mean": 256.21241760253906,
+                "state_range_max": 296.2129364013672
+            }
+        },
+        {
+            "episode_index": 154,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10906076725798952,
+            "anomaly_score": 0.4432422970674831,
+            "features": {
+                "frame_count": 99.0,
+                "duration_seconds": 9.800000190734863,
+                "state_step_p95": 27.34473281206836,
+                "state_step_max": 35.79881530029938,
+                "action_magnitude_p95": 443.63737922286026,
+                "action_magnitude_max": 501.4299552280458,
+                "action_change_p95": 34.526307893643875,
+                "state_range_mean": 288.55905532836914,
+                "state_range_max": 309.8233947753906
+            }
+        },
+        {
+            "episode_index": 20,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10920424792668348,
+            "anomaly_score": 0.4430988163987891,
+            "features": {
+                "frame_count": 142.0,
+                "duration_seconds": 14.100000381469727,
+                "state_step_p95": 16.413986066808683,
+                "state_step_max": 22.114924275131745,
+                "action_magnitude_p95": 598.3005314773858,
+                "action_magnitude_max": 602.8283337733886,
+                "action_change_p95": 19.235384061671343,
+                "state_range_mean": 316.3701477050781,
+                "state_range_max": 322.4965362548828
+            }
+        },
+        {
+            "episode_index": 3,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.10936415707592212,
+            "anomaly_score": 0.4429389072495505,
+            "features": {
+                "frame_count": 159.0,
+                "duration_seconds": 15.800000190734863,
+                "state_step_p95": 20.734690258528335,
+                "state_step_max": 42.420802175023645,
+                "action_magnitude_p95": 537.8766674305315,
+                "action_magnitude_max": 575.1669322900962,
+                "action_change_p95": 26.128379386974462,
+                "state_range_mean": 273.28919219970703,
+                "state_range_max": 280.11077880859375
+            }
+        },
+        {
+            "episode_index": 41,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11169771352605712,
+            "anomaly_score": 0.4406053507994155,
+            "features": {
+                "frame_count": 73.0,
+                "duration_seconds": 7.199999809265137,
+                "state_step_p95": 21.735900124589765,
+                "state_step_max": 27.533572742113297,
+                "action_magnitude_p95": 481.27494488107476,
+                "action_magnitude_max": 492.603288661373,
+                "action_change_p95": 31.195302299916186,
+                "state_range_mean": 219.49036026000977,
+                "state_range_max": 241.04607391357422
+            }
+        },
+        {
+            "episode_index": 30,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11180659711029045,
+            "anomaly_score": 0.44049646721518215,
+            "features": {
+                "frame_count": 84.0,
+                "duration_seconds": 8.300000190734863,
+                "state_step_p95": 14.628761022235974,
+                "state_step_max": 22.015034627221098,
+                "action_magnitude_p95": 536.5486163633077,
+                "action_magnitude_max": 542.0857865688788,
+                "action_change_p95": 22.885319432761914,
+                "state_range_mean": 193.5640640258789,
+                "state_range_max": 270.2200164794922
+            }
+        },
+        {
+            "episode_index": 158,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11213571285408686,
+            "anomaly_score": 0.44016735147138575,
+            "features": {
+                "frame_count": 105.0,
+                "duration_seconds": 10.399999618530273,
+                "state_step_p95": 18.921789495120187,
+                "state_step_max": 24.26632376401336,
+                "action_magnitude_p95": 593.3915967511583,
+                "action_magnitude_max": 599.9083263299485,
+                "action_change_p95": 22.401374296107594,
+                "state_range_mean": 227.8831558227539,
+                "state_range_max": 231.48074340820312
+            }
+        },
+        {
+            "episode_index": 99,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11245140858817176,
+            "anomaly_score": 0.43985165573730084,
+            "features": {
+                "frame_count": 82.0,
+                "duration_seconds": 8.100000381469727,
+                "state_step_p95": 27.922109784864837,
+                "state_step_max": 37.399332342829545,
+                "action_magnitude_p95": 490.79466111752873,
+                "action_magnitude_max": 495.07373188243383,
+                "action_change_p95": 29.427877939124322,
+                "state_range_mean": 295.23536682128906,
+                "state_range_max": 333.48614501953125
+            }
+        },
+        {
+            "episode_index": 100,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11311055373333939,
+            "anomaly_score": 0.4391925105921332,
+            "features": {
+                "frame_count": 117.0,
+                "duration_seconds": 11.600000381469727,
+                "state_step_p95": 24.814459227241784,
+                "state_step_max": 31.635589070073962,
+                "action_magnitude_p95": 422.00580684074697,
+                "action_magnitude_max": 446.1625264407579,
+                "action_change_p95": 30.0,
+                "state_range_mean": 262.6594696044922,
+                "state_range_max": 264.1003112792969
+            }
+        },
+        {
+            "episode_index": 14,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11333616615803532,
+            "anomaly_score": 0.4389668981674373,
+            "features": {
+                "frame_count": 107.0,
+                "duration_seconds": 10.600000381469727,
+                "state_step_p95": 22.47266819210545,
+                "state_step_max": 33.269880626788435,
+                "action_magnitude_p95": 607.9832612252601,
+                "action_magnitude_max": 611.857009439297,
+                "action_change_p95": 27.83219397999184,
+                "state_range_mean": 305.2575149536133,
+                "state_range_max": 317.91493225097656
+            }
+        },
+        {
+            "episode_index": 85,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11379287857345471,
+            "anomaly_score": 0.4385101857520179,
+            "features": {
+                "frame_count": 111.0,
+                "duration_seconds": 11.0,
+                "state_step_p95": 14.719536346944219,
+                "state_step_max": 20.17982001677402,
+                "action_magnitude_p95": 474.5281844638733,
+                "action_magnitude_max": 485.1082353454742,
+                "action_change_p95": 19.217217993875803,
+                "state_range_mean": 215.1907615661621,
+                "state_range_max": 257.54232025146484
+            }
+        },
+        {
+            "episode_index": 88,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11461290205930724,
+            "anomaly_score": 0.43769016226616536,
+            "features": {
+                "frame_count": 81.0,
+                "duration_seconds": 8.0,
+                "state_step_p95": 27.80629040281165,
+                "state_step_max": 32.994343780573416,
+                "action_magnitude_p95": 477.4484265342174,
+                "action_magnitude_max": 550.600581183856,
+                "action_change_p95": 33.848464917446506,
+                "state_range_mean": 281.4340133666992,
+                "state_range_max": 294.39080810546875
+            }
+        },
+        {
+            "episode_index": 35,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11502430038739841,
+            "anomaly_score": 0.4372787639380742,
+            "features": {
+                "frame_count": 143.0,
+                "duration_seconds": 14.199999809265137,
+                "state_step_p95": 16.220103325637552,
+                "state_step_max": 20.490563068588823,
+                "action_magnitude_p95": 504.5197691909501,
+                "action_magnitude_max": 510.5536210820564,
+                "action_change_p95": 17.442506055040646,
+                "state_range_mean": 306.8023223876953,
+                "state_range_max": 341.9236602783203
+            }
+        },
+        {
+            "episode_index": 156,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11628021986790321,
+            "anomaly_score": 0.4360228444575694,
+            "features": {
+                "frame_count": 90.0,
+                "duration_seconds": 8.899999618530273,
+                "state_step_p95": 26.12778309189189,
+                "state_step_max": 37.31828829768334,
+                "action_magnitude_p95": 515.4160755790075,
+                "action_magnitude_max": 519.0240842196054,
+                "action_change_p95": 28.375981842730198,
+                "state_range_mean": 248.52995491027832,
+                "state_range_max": 250.3073616027832
+            }
+        },
+        {
+            "episode_index": 26,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1164431989795569,
+            "anomaly_score": 0.4358598653459157,
+            "features": {
+                "frame_count": 158.0,
+                "duration_seconds": 15.699999809265137,
+                "state_step_p95": 19.19475350201674,
+                "state_step_max": 33.13558171536603,
+                "action_magnitude_p95": 571.3437121381504,
+                "action_magnitude_max": 582.3126308092587,
+                "action_change_p95": 23.647659491028463,
+                "state_range_mean": 248.47898864746094,
+                "state_range_max": 278.8142395019531
+            }
+        },
+        {
+            "episode_index": 165,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11842728354763854,
+            "anomaly_score": 0.43387578077783406,
+            "features": {
+                "frame_count": 193.0,
+                "duration_seconds": 19.200000762939453,
+                "state_step_p95": 21.78662635138643,
+                "state_step_max": 24.02687331844424,
+                "action_magnitude_p95": 476.11750778537214,
+                "action_magnitude_max": 520.0317298011728,
+                "action_change_p95": 25.307111715795816,
+                "state_range_mean": 329.9611015319824,
+                "state_range_max": 346.87892150878906
+            }
+        },
+        {
+            "episode_index": 70,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11875355521334047,
+            "anomaly_score": 0.43354950911213214,
+            "features": {
+                "frame_count": 186.0,
+                "duration_seconds": 18.5,
+                "state_step_p95": 22.499243645024823,
+                "state_step_max": 34.01356627643744,
+                "action_magnitude_p95": 558.3722861004659,
+                "action_magnitude_max": 570.8773948931591,
+                "action_change_p95": 23.769463863518325,
+                "state_range_mean": 308.2413673400879,
+                "state_range_max": 322.50318908691406
+            }
+        },
+        {
+            "episode_index": 10,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.11878498719143965,
+            "anomaly_score": 0.43351807713403295,
+            "features": {
+                "frame_count": 188.0,
+                "duration_seconds": 18.700000762939453,
+                "state_step_p95": 23.057720567872465,
+                "state_step_max": 37.4166025439673,
+                "action_magnitude_p95": 491.33686945141073,
+                "action_magnitude_max": 521.8783383126761,
+                "action_change_p95": 27.87673708392507,
+                "state_range_mean": 305.24932861328125,
+                "state_range_max": 332.6973876953125
+            }
+        },
+        {
+            "episode_index": 144,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12022571644804769,
+            "anomaly_score": 0.4320773478774249,
+            "features": {
+                "frame_count": 133.0,
+                "duration_seconds": 13.199999809265137,
+                "state_step_p95": 23.688411424516385,
+                "state_step_max": 32.96350182552712,
+                "action_magnitude_p95": 538.6543747100749,
+                "action_magnitude_max": 620.1653005449434,
+                "action_change_p95": 32.75197048021447,
+                "state_range_mean": 293.27144622802734,
+                "state_range_max": 331.9840393066406
+            }
+        },
+        {
+            "episode_index": 119,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12035081365023803,
+            "anomaly_score": 0.4319522506752346,
+            "features": {
+                "frame_count": 121.0,
+                "duration_seconds": 12.0,
+                "state_step_p95": 25.426216845416526,
+                "state_step_max": 32.594780927963306,
+                "action_magnitude_p95": 556.6560877238297,
+                "action_magnitude_max": 570.8283454769919,
+                "action_change_p95": 32.60642221617389,
+                "state_range_mean": 351.50512313842773,
+                "state_range_max": 363.6236877441406
+            }
+        },
+        {
+            "episode_index": 121,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12036346762755645,
+            "anomaly_score": 0.43193959669791615,
+            "features": {
+                "frame_count": 137.0,
+                "duration_seconds": 13.600000381469727,
+                "state_step_p95": 26.406301226610957,
+                "state_step_max": 44.9029989333719,
+                "action_magnitude_p95": 487.06723527631,
+                "action_magnitude_max": 506.25783944547464,
+                "action_change_p95": 29.578966233024776,
+                "state_range_mean": 295.9061584472656,
+                "state_range_max": 320.02024841308594
+            }
+        },
+        {
+            "episode_index": 23,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12039126138557577,
+            "anomaly_score": 0.43191180293989684,
+            "features": {
+                "frame_count": 110.0,
+                "duration_seconds": 10.899999618530273,
+                "state_step_p95": 18.916289154670007,
+                "state_step_max": 25.321469838151668,
+                "action_magnitude_p95": 397.28230136773215,
+                "action_magnitude_max": 408.91686196585243,
+                "action_change_p95": 24.5581971937006,
+                "state_range_mean": 237.59132194519043,
+                "state_range_max": 300.4619598388672
+            }
+        },
+        {
+            "episode_index": 90,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12046314463850677,
+            "anomaly_score": 0.43183991968696583,
+            "features": {
+                "frame_count": 109.0,
+                "duration_seconds": 10.800000190734863,
+                "state_step_p95": 16.60308914480157,
+                "state_step_max": 19.296843291195792,
+                "action_magnitude_p95": 458.44634252771317,
+                "action_magnitude_max": 470.34030233438426,
+                "action_change_p95": 19.059015649806415,
+                "state_range_mean": 262.9167022705078,
+                "state_range_max": 335.5266418457031
+            }
+        },
+        {
+            "episode_index": 11,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1211770558499381,
+            "anomaly_score": 0.4311260084755345,
+            "features": {
+                "frame_count": 149.0,
+                "duration_seconds": 14.800000190734863,
+                "state_step_p95": 17.682456734252785,
+                "state_step_max": 21.46600622400256,
+                "action_magnitude_p95": 566.6450762870949,
+                "action_magnitude_max": 575.7924973460491,
+                "action_change_p95": 19.563137912874726,
+                "state_range_mean": 297.5270080566406,
+                "state_range_max": 359.0152893066406
+            }
+        },
+        {
+            "episode_index": 12,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12186087690797925,
+            "anomaly_score": 0.43044218741749335,
+            "features": {
+                "frame_count": 140.0,
+                "duration_seconds": 13.899999618530273,
+                "state_step_p95": 20.442857895524046,
+                "state_step_max": 25.41459359466606,
+                "action_magnitude_p95": 614.5633311192066,
+                "action_magnitude_max": 635.0212594866412,
+                "action_change_p95": 24.999557592927715,
+                "state_range_mean": 309.2235870361328,
+                "state_range_max": 309.2545623779297
+            }
+        },
+        {
+            "episode_index": 200,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1221825290645489,
+            "anomaly_score": 0.4301205352609237,
+            "features": {
+                "frame_count": 167.0,
+                "duration_seconds": 16.600000381469727,
+                "state_step_p95": 21.503917142013073,
+                "state_step_max": 28.52175231331784,
+                "action_magnitude_p95": 602.5668811879422,
+                "action_magnitude_max": 616.2799688453292,
+                "action_change_p95": 26.05760721560795,
+                "state_range_mean": 313.23697662353516,
+                "state_range_max": 315.7698669433594
+            }
+        },
+        {
+            "episode_index": 65,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12312764850059449,
+            "anomaly_score": 0.4291754158248781,
+            "features": {
+                "frame_count": 166.0,
+                "duration_seconds": 16.5,
+                "state_step_p95": 21.639919445591598,
+                "state_step_max": 42.58767916443027,
+                "action_magnitude_p95": 519.2017629318747,
+                "action_magnitude_max": 536.3058828690955,
+                "action_change_p95": 25.302154027525045,
+                "state_range_mean": 327.1409435272217,
+                "state_range_max": 340.73875427246094
+            }
+        },
+        {
+            "episode_index": 155,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12359642431817491,
+            "anomaly_score": 0.4287066400072977,
+            "features": {
+                "frame_count": 94.0,
+                "duration_seconds": 9.300000190734863,
+                "state_step_p95": 25.351346493577015,
+                "state_step_max": 37.21290835795478,
+                "action_magnitude_p95": 526.6678268956892,
+                "action_magnitude_max": 547.0063985000542,
+                "action_change_p95": 33.86767003819622,
+                "state_range_mean": 308.3477973937988,
+                "state_range_max": 335.19747161865234
+            }
+        },
+        {
+            "episode_index": 108,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12386040509485152,
+            "anomaly_score": 0.4284426592306211,
+            "features": {
+                "frame_count": 112.0,
+                "duration_seconds": 11.100000381469727,
+                "state_step_p95": 24.90700199511213,
+                "state_step_max": 29.990685656925113,
+                "action_magnitude_p95": 460.9260328946864,
+                "action_magnitude_max": 475.31042488041436,
+                "action_change_p95": 33.45882909952706,
+                "state_range_mean": 247.97792434692383,
+                "state_range_max": 259.02930450439453
+            }
+        },
+        {
+            "episode_index": 204,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12388360862973591,
+            "anomaly_score": 0.4284194556957367,
+            "features": {
+                "frame_count": 133.0,
+                "duration_seconds": 13.199999809265137,
+                "state_step_p95": 20.413225299745392,
+                "state_step_max": 25.845850317559737,
+                "action_magnitude_p95": 606.7328891418128,
+                "action_magnitude_max": 619.2132104533946,
+                "action_change_p95": 21.755466292757156,
+                "state_range_mean": 319.5669631958008,
+                "state_range_max": 357.2702941894531
+            }
+        },
+        {
+            "episode_index": 68,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12416816677242654,
+            "anomaly_score": 0.42813489755304607,
+            "features": {
+                "frame_count": 90.0,
+                "duration_seconds": 8.899999618530273,
+                "state_step_p95": 16.77372614703633,
+                "state_step_max": 26.506989135338305,
+                "action_magnitude_p95": 576.3879322623619,
+                "action_magnitude_max": 579.2451985126851,
+                "action_change_p95": 21.02379604162864,
+                "state_range_mean": 254.80874633789062,
+                "state_range_max": 278.947021484375
+            }
+        },
+        {
+            "episode_index": 147,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12447565383797388,
+            "anomaly_score": 0.4278274104874987,
+            "features": {
+                "frame_count": 162.0,
+                "duration_seconds": 16.100000381469727,
+                "state_step_p95": 19.503790154895633,
+                "state_step_max": 24.08600935833325,
+                "action_magnitude_p95": 510.1654665680683,
+                "action_magnitude_max": 529.3174850692163,
+                "action_change_p95": 23.345235059857504,
+                "state_range_mean": 359.78650665283203,
+                "state_range_max": 372.2541961669922
+            }
+        },
+        {
+            "episode_index": 164,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12571798770567855,
+            "anomaly_score": 0.42658507661979406,
+            "features": {
+                "frame_count": 126.0,
+                "duration_seconds": 12.5,
+                "state_step_p95": 18.631150409056083,
+                "state_step_max": 21.611202945187237,
+                "action_magnitude_p95": 434.8735224869197,
+                "action_magnitude_max": 452.08516896708744,
+                "action_change_p95": 20.314882768038906,
+                "state_range_mean": 256.12881088256836,
+                "state_range_max": 259.92728424072266
+            }
+        },
+        {
+            "episode_index": 28,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12597963175346188,
+            "anomaly_score": 0.4263234325720107,
+            "features": {
+                "frame_count": 107.0,
+                "duration_seconds": 10.600000381469727,
+                "state_step_p95": 19.745189761399732,
+                "state_step_max": 29.633034711395453,
+                "action_magnitude_p95": 477.0813087696827,
+                "action_magnitude_max": 485.3802632987872,
+                "action_change_p95": 24.51740553621775,
+                "state_range_mean": 205.543701171875,
+                "state_range_max": 226.8897705078125
+            }
+        },
+        {
+            "episode_index": 131,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1268972087979119,
+            "anomaly_score": 0.4254058555275607,
+            "features": {
+                "frame_count": 183.0,
+                "duration_seconds": 18.200000762939453,
+                "state_step_p95": 24.184951495278703,
+                "state_step_max": 30.235109991043334,
+                "action_magnitude_p95": 487.4334817460738,
+                "action_magnitude_max": 508.8428048032123,
+                "action_change_p95": 26.811212821742007,
+                "state_range_mean": 327.9188766479492,
+                "state_range_max": 364.3329162597656
+            }
+        },
+        {
+            "episode_index": 171,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12694284184730487,
+            "anomaly_score": 0.42536022247816774,
+            "features": {
+                "frame_count": 115.0,
+                "duration_seconds": 11.399999618530273,
+                "state_step_p95": 22.63048557411393,
+                "state_step_max": 31.846308569869656,
+                "action_magnitude_p95": 460.09948280809147,
+                "action_magnitude_max": 462.07358721311914,
+                "action_change_p95": 25.266550534181665,
+                "state_range_mean": 338.26052474975586,
+                "state_range_max": 367.4189453125
+            }
+        },
+        {
+            "episode_index": 31,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1269666747490399,
+            "anomaly_score": 0.4253363895764327,
+            "features": {
+                "frame_count": 95.0,
+                "duration_seconds": 9.399999618530273,
+                "state_step_p95": 19.64352496266637,
+                "state_step_max": 23.16476675247271,
+                "action_magnitude_p95": 399.93739676249226,
+                "action_magnitude_max": 408.648993636348,
+                "action_change_p95": 24.579308198430567,
+                "state_range_mean": 251.54309463500977,
+                "state_range_max": 278.6873474121094
+            }
+        },
+        {
+            "episode_index": 151,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12710785116879397,
+            "anomaly_score": 0.42519521315667863,
+            "features": {
+                "frame_count": 152.0,
+                "duration_seconds": 15.100000381469727,
+                "state_step_p95": 20.630432503737424,
+                "state_step_max": 27.127868974199686,
+                "action_magnitude_p95": 409.6103062713355,
+                "action_magnitude_max": 499.2524411557744,
+                "action_change_p95": 25.90348790056394,
+                "state_range_mean": 303.2412643432617,
+                "state_range_max": 369.23055267333984
+            }
+        },
+        {
+            "episode_index": 180,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.12726712816240943,
+            "anomaly_score": 0.4250359361630632,
+            "features": {
+                "frame_count": 170.0,
+                "duration_seconds": 16.899999618530273,
+                "state_step_p95": 22.24190578472383,
+                "state_step_max": 26.752689508275367,
+                "action_magnitude_p95": 504.77957970932044,
+                "action_magnitude_max": 524.3815404836444,
+                "action_change_p95": 25.956307288343915,
+                "state_range_mean": 324.0210304260254,
+                "state_range_max": 419.1643867492676
+            }
+        },
+        {
+            "episode_index": 181,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13027194994415991,
+            "anomaly_score": 0.4220311143813127,
+            "features": {
+                "frame_count": 107.0,
+                "duration_seconds": 10.600000381469727,
+                "state_step_p95": 20.420531955941723,
+                "state_step_max": 24.06709522937267,
+                "action_magnitude_p95": 600.2380395126426,
+                "action_magnitude_max": 613.616329639295,
+                "action_change_p95": 26.137422465937007,
+                "state_range_mean": 233.20438385009766,
+                "state_range_max": 304.6228790283203
+            }
+        },
+        {
+            "episode_index": 141,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13095548436164073,
+            "anomaly_score": 0.4213475799638319,
+            "features": {
+                "frame_count": 186.0,
+                "duration_seconds": 18.5,
+                "state_step_p95": 19.589903041357662,
+                "state_step_max": 29.080558185485597,
+                "action_magnitude_p95": 489.75360066790046,
+                "action_magnitude_max": 510.1391966904719,
+                "action_change_p95": 23.73595240688992,
+                "state_range_mean": 316.41187477111816,
+                "state_range_max": 345.75238037109375
+            }
+        },
+        {
+            "episode_index": 55,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13150857952150097,
+            "anomaly_score": 0.42079448480397164,
+            "features": {
+                "frame_count": 106.0,
+                "duration_seconds": 10.5,
+                "state_step_p95": 19.521251392928175,
+                "state_step_max": 24.88846101269655,
+                "action_magnitude_p95": 397.6749955424389,
+                "action_magnitude_max": 425.2175913576483,
+                "action_change_p95": 23.5236973692374,
+                "state_range_mean": 242.12772941589355,
+                "state_range_max": 273.63007736206055
+            }
+        },
+        {
+            "episode_index": 191,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13182379404952044,
+            "anomaly_score": 0.42047927027595217,
+            "features": {
+                "frame_count": 159.0,
+                "duration_seconds": 15.800000190734863,
+                "state_step_p95": 19.509086993264056,
+                "state_step_max": 23.52280122196694,
+                "action_magnitude_p95": 447.36212609544646,
+                "action_magnitude_max": 465.72524088780074,
+                "action_change_p95": 25.495097567963924,
+                "state_range_mean": 276.74566650390625,
+                "state_range_max": 279.1551513671875
+            }
+        },
+        {
+            "episode_index": 125,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1319076664451636,
+            "anomaly_score": 0.420395397880309,
+            "features": {
+                "frame_count": 159.0,
+                "duration_seconds": 15.800000190734863,
+                "state_step_p95": 23.237762759183397,
+                "state_step_max": 31.680026463583733,
+                "action_magnitude_p95": 563.9939298004001,
+                "action_magnitude_max": 577.1906097642268,
+                "action_change_p95": 28.338102635459073,
+                "state_range_mean": 272.8765106201172,
+                "state_range_max": 273.0436706542969
+            }
+        },
+        {
+            "episode_index": 202,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1322830992986755,
+            "anomaly_score": 0.4200199650267971,
+            "features": {
+                "frame_count": 167.0,
+                "duration_seconds": 16.600000381469727,
+                "state_step_p95": 23.90117245503225,
+                "state_step_max": 32.171317854295665,
+                "action_magnitude_p95": 552.2091771671654,
+                "action_magnitude_max": 564.0443244994137,
+                "action_change_p95": 31.253507831562313,
+                "state_range_mean": 323.5729446411133,
+                "state_range_max": 343.64295959472656
+            }
+        },
+        {
+            "episode_index": 132,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13340753899460311,
+            "anomaly_score": 0.4188955253308695,
+            "features": {
+                "frame_count": 155.0,
+                "duration_seconds": 15.399999618530273,
+                "state_step_p95": 26.815994122224595,
+                "state_step_max": 29.466716480025354,
+                "action_magnitude_p95": 514.2737736110187,
+                "action_magnitude_max": 555.8021230617961,
+                "action_change_p95": 32.17836713160263,
+                "state_range_mean": 318.56492614746094,
+                "state_range_max": 337.55665588378906
+            }
+        },
+        {
+            "episode_index": 138,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13364056543849323,
+            "anomaly_score": 0.4186624988869794,
+            "features": {
+                "frame_count": 186.0,
+                "duration_seconds": 18.5,
+                "state_step_p95": 19.847316051454644,
+                "state_step_max": 24.841654312132196,
+                "action_magnitude_p95": 534.3493261338233,
+                "action_magnitude_max": 553.7734193693301,
+                "action_change_p95": 26.415624603118918,
+                "state_range_mean": 301.38436460494995,
+                "state_range_max": 344.21520137786865
+            }
+        },
+        {
+            "episode_index": 40,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1338119490798872,
+            "anomaly_score": 0.4184911152455854,
+            "features": {
+                "frame_count": 139.0,
+                "duration_seconds": 13.800000190734863,
+                "state_step_p95": 25.356877220033393,
+                "state_step_max": 41.43520566593093,
+                "action_magnitude_p95": 488.94732833016184,
+                "action_magnitude_max": 510.56243496755616,
+                "action_change_p95": 29.37598909536564,
+                "state_range_mean": 322.2071723937988,
+                "state_range_max": 340.5906448364258
+            }
+        },
+        {
+            "episode_index": 17,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13408060935579785,
+            "anomaly_score": 0.41822245496967475,
+            "features": {
+                "frame_count": 102.0,
+                "duration_seconds": 10.100000381469727,
+                "state_step_p95": 17.63132468971646,
+                "state_step_max": 25.545979846523824,
+                "action_magnitude_p95": 549.3269936862279,
+                "action_magnitude_max": 556.8051723897687,
+                "action_change_p95": 23.323807579381203,
+                "state_range_mean": 209.28346252441406,
+                "state_range_max": 235.80807495117188
+            }
+        },
+        {
+            "episode_index": 142,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13462796472876465,
+            "anomaly_score": 0.41767509959670795,
+            "features": {
+                "frame_count": 122.0,
+                "duration_seconds": 12.100000381469727,
+                "state_step_p95": 25.048308024407323,
+                "state_step_max": 31.387001906900572,
+                "action_magnitude_p95": 475.57161189096445,
+                "action_magnitude_max": 495.9042246240699,
+                "action_change_p95": 28.178005607210743,
+                "state_range_mean": 352.982572555542,
+                "state_range_max": 353.6189613342285
+            }
+        },
+        {
+            "episode_index": 22,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.135172370546703,
+            "anomaly_score": 0.4171306937787696,
+            "features": {
+                "frame_count": 109.0,
+                "duration_seconds": 10.800000190734863,
+                "state_step_p95": 19.98475702553523,
+                "state_step_max": 25.44035002473221,
+                "action_magnitude_p95": 477.4615678816977,
+                "action_magnitude_max": 484.7617971746536,
+                "action_change_p95": 26.848275565023407,
+                "state_range_mean": 338.503963470459,
+                "state_range_max": 383.2843551635742
+            }
+        },
+        {
+            "episode_index": 8,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13522577583848772,
+            "anomaly_score": 0.4170772884869849,
+            "features": {
+                "frame_count": 80.0,
+                "duration_seconds": 7.900000095367432,
+                "state_step_p95": 25.89949088547403,
+                "state_step_max": 31.473834322566265,
+                "action_magnitude_p95": 523.8326497531506,
+                "action_magnitude_max": 557.288076312422,
+                "action_change_p95": 29.559052887040117,
+                "state_range_mean": 290.2674140930176,
+                "state_range_max": 317.91539764404297
+            }
+        },
+        {
+            "episode_index": 76,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13568929901544402,
+            "anomaly_score": 0.4166137653100286,
+            "features": {
+                "frame_count": 89.0,
+                "duration_seconds": 8.800000190734863,
+                "state_step_p95": 17.981885440759296,
+                "state_step_max": 21.321687197869775,
+                "action_magnitude_p95": 502.4209415841318,
+                "action_magnitude_max": 506.54614794705526,
+                "action_change_p95": 20.819189556555035,
+                "state_range_mean": 290.30208587646484,
+                "state_range_max": 334.12603759765625
+            }
+        },
+        {
+            "episode_index": 61,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13598042469432337,
+            "anomaly_score": 0.41632263963114924,
+            "features": {
+                "frame_count": 150.0,
+                "duration_seconds": 14.899999618530273,
+                "state_step_p95": 21.93378896443078,
+                "state_step_max": 25.382314175052915,
+                "action_magnitude_p95": 504.95515213275183,
+                "action_magnitude_max": 532.6434079194072,
+                "action_change_p95": 29.09700648033466,
+                "state_range_mean": 336.07701587677,
+                "state_range_max": 409.5727844238281
+            }
+        },
+        {
+            "episode_index": 29,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1360480374385512,
+            "anomaly_score": 0.4162550268869214,
+            "features": {
+                "frame_count": 115.0,
+                "duration_seconds": 11.399999618530273,
+                "state_step_p95": 21.753987554025894,
+                "state_step_max": 25.382427420441296,
+                "action_magnitude_p95": 499.9481406557299,
+                "action_magnitude_max": 504.2955482651022,
+                "action_change_p95": 21.530739196044088,
+                "state_range_mean": 309.2831792831421,
+                "state_range_max": 397.4037914276123
+            }
+        },
+        {
+            "episode_index": 199,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13655181560171803,
+            "anomaly_score": 0.4157512487237546,
+            "features": {
+                "frame_count": 153.0,
+                "duration_seconds": 15.199999809265137,
+                "state_step_p95": 25.822861401150416,
+                "state_step_max": 29.30318060796312,
+                "action_magnitude_p95": 488.59499762194235,
+                "action_magnitude_max": 561.5282717726686,
+                "action_change_p95": 29.152766366251605,
+                "state_range_mean": 312.7318859100342,
+                "state_range_max": 377.1106376647949
+            }
+        },
+        {
+            "episode_index": 34,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13813215203560353,
+            "anomaly_score": 0.4141709122898691,
+            "features": {
+                "frame_count": 142.0,
+                "duration_seconds": 14.100000381469727,
+                "state_step_p95": 22.863671429495422,
+                "state_step_max": 42.66517486022454,
+                "action_magnitude_p95": 522.3269860349784,
+                "action_magnitude_max": 531.5496213901389,
+                "action_change_p95": 27.202941017470888,
+                "state_range_mean": 295.3299102783203,
+                "state_range_max": 303.1841278076172
+            }
+        },
+        {
+            "episode_index": 189,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1381750352657508,
+            "anomaly_score": 0.4141280290597218,
+            "features": {
+                "frame_count": 160.0,
+                "duration_seconds": 15.899999618530273,
+                "state_step_p95": 24.21913105756798,
+                "state_step_max": 27.678412576869064,
+                "action_magnitude_p95": 475.28824778468,
+                "action_magnitude_max": 495.86490095589545,
+                "action_change_p95": 28.85996918334072,
+                "state_range_mean": 256.0859794616699,
+                "state_range_max": 267.23789978027344
+            }
+        },
+        {
+            "episode_index": 139,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1383073264949179,
+            "anomaly_score": 0.4139957378305547,
+            "features": {
+                "frame_count": 105.0,
+                "duration_seconds": 10.399999618530273,
+                "state_step_p95": 16.543716138494645,
+                "state_step_max": 18.590494122689144,
+                "action_magnitude_p95": 498.5731172477862,
+                "action_magnitude_max": 514.2810515661646,
+                "action_change_p95": 19.849999999999994,
+                "state_range_mean": 276.4394836425781,
+                "state_range_max": 302.6470184326172
+            }
+        },
+        {
+            "episode_index": 58,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.13935598111573405,
+            "anomaly_score": 0.41294708320973855,
+            "features": {
+                "frame_count": 118.0,
+                "duration_seconds": 11.699999809265137,
+                "state_step_p95": 21.05080620656078,
+                "state_step_max": 31.603654657351818,
+                "action_magnitude_p95": 493.76187464919326,
+                "action_magnitude_max": 515.7072813137313,
+                "action_change_p95": 23.309807337191,
+                "state_range_mean": 213.28524780273438,
+                "state_range_max": 247.8134765625
+            }
+        },
+        {
+            "episode_index": 173,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14072782409300522,
+            "anomaly_score": 0.4115752402324674,
+            "features": {
+                "frame_count": 131.0,
+                "duration_seconds": 13.0,
+                "state_step_p95": 16.34079136950763,
+                "state_step_max": 27.75362617357146,
+                "action_magnitude_p95": 536.030146030474,
+                "action_magnitude_max": 547.0959696433524,
+                "action_change_p95": 22.0026378948234,
+                "state_range_mean": 289.3232307434082,
+                "state_range_max": 364.21165466308594
+            }
+        },
+        {
+            "episode_index": 169,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14170354551562603,
+            "anomaly_score": 0.4105995188098466,
+            "features": {
+                "frame_count": 134.0,
+                "duration_seconds": 13.300000190734863,
+                "state_step_p95": 19.98780897816609,
+                "state_step_max": 22.487601193609542,
+                "action_magnitude_p95": 601.0533278106789,
+                "action_magnitude_max": 609.0755289781391,
+                "action_change_p95": 24.407996802557435,
+                "state_range_mean": 267.9280090332031,
+                "state_range_max": 336.0107116699219
+            }
+        },
+        {
+            "episode_index": 73,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14361995781245485,
+            "anomaly_score": 0.40868310651301776,
+            "features": {
+                "frame_count": 112.0,
+                "duration_seconds": 11.100000381469727,
+                "state_step_p95": 20.450547137424216,
+                "state_step_max": 24.77346616647172,
+                "action_magnitude_p95": 579.4251426710083,
+                "action_magnitude_max": 587.6495554324873,
+                "action_change_p95": 24.683064934461996,
+                "state_range_mean": 240.65438079833984,
+                "state_range_max": 257.23052978515625
+            }
+        },
+        {
+            "episode_index": 91,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1445533199978904,
+            "anomaly_score": 0.4077497443275822,
+            "features": {
+                "frame_count": 101.0,
+                "duration_seconds": 10.0,
+                "state_step_p95": 24.44092911738294,
+                "state_step_max": 33.00395311554548,
+                "action_magnitude_p95": 514.9262083056174,
+                "action_magnitude_max": 527.928025397402,
+                "action_change_p95": 30.081138830084186,
+                "state_range_mean": 241.08780670166016,
+                "state_range_max": 269.39910888671875
+            }
+        },
+        {
+            "episode_index": 195,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1451053281247603,
+            "anomaly_score": 0.4071977362007123,
+            "features": {
+                "frame_count": 100.0,
+                "duration_seconds": 9.899999618530273,
+                "state_step_p95": 21.558430071093046,
+                "state_step_max": 26.931766772564373,
+                "action_magnitude_p95": 583.6542168403844,
+                "action_magnitude_max": 585.6995816969652,
+                "action_change_p95": 26.77890421643443,
+                "state_range_mean": 292.72251892089844,
+                "state_range_max": 293.79481506347656
+            }
+        },
+        {
+            "episode_index": 133,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14610565296362793,
+            "anomaly_score": 0.4061974113618447,
+            "features": {
+                "frame_count": 131.0,
+                "duration_seconds": 13.0,
+                "state_step_p95": 22.153027502556053,
+                "state_step_max": 25.937132391313806,
+                "action_magnitude_p95": 417.6725576372619,
+                "action_magnitude_max": 498.0090360626,
+                "action_change_p95": 24.31373813505818,
+                "state_range_mean": 295.16114234924316,
+                "state_range_max": 322.56878662109375
+            }
+        },
+        {
+            "episode_index": 129,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14622729313910598,
+            "anomaly_score": 0.4060757711863666,
+            "features": {
+                "frame_count": 156.0,
+                "duration_seconds": 15.5,
+                "state_step_p95": 22.26463526203823,
+                "state_step_max": 24.960931569388443,
+                "action_magnitude_p95": 475.6714502833924,
+                "action_magnitude_max": 483.2928718696356,
+                "action_change_p95": 28.1033380688287,
+                "state_range_mean": 275.9397087097168,
+                "state_range_max": 347.74188232421875
+            }
+        },
+        {
+            "episode_index": 75,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14652181786684432,
+            "anomaly_score": 0.4057812464586283,
+            "features": {
+                "frame_count": 98.0,
+                "duration_seconds": 9.699999809265137,
+                "state_step_p95": 20.80935544259482,
+                "state_step_max": 24.232848892825483,
+                "action_magnitude_p95": 506.2208027825196,
+                "action_magnitude_max": 517.099603558154,
+                "action_change_p95": 23.746887978168083,
+                "state_range_mean": 206.37115097045898,
+                "state_range_max": 236.2860336303711
+            }
+        },
+        {
+            "episode_index": 178,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14659838544552073,
+            "anomaly_score": 0.4057046788799519,
+            "features": {
+                "frame_count": 148.0,
+                "duration_seconds": 14.699999809265137,
+                "state_step_p95": 24.20387054212739,
+                "state_step_max": 35.75975144282251,
+                "action_magnitude_p95": 484.3354351275388,
+                "action_magnitude_max": 508.17811837976654,
+                "action_change_p95": 28.050467093493793,
+                "state_range_mean": 323.17725372314453,
+                "state_range_max": 366.55909729003906
+            }
+        },
+        {
+            "episode_index": 188,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1469165256433772,
+            "anomaly_score": 0.4053865386820954,
+            "features": {
+                "frame_count": 105.0,
+                "duration_seconds": 10.399999618530273,
+                "state_step_p95": 25.80726569627818,
+                "state_step_max": 28.32805120784546,
+                "action_magnitude_p95": 511.1434222204859,
+                "action_magnitude_max": 512.937618039465,
+                "action_change_p95": 27.867950560239112,
+                "state_range_mean": 320.46088790893555,
+                "state_range_max": 372.40826416015625
+            }
+        },
+        {
+            "episode_index": 37,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1470311890301707,
+            "anomaly_score": 0.4052718752953019,
+            "features": {
+                "frame_count": 121.0,
+                "duration_seconds": 12.0,
+                "state_step_p95": 20.054398802011363,
+                "state_step_max": 22.266042915843393,
+                "action_magnitude_p95": 539.874059387928,
+                "action_magnitude_max": 589.04074561952,
+                "action_change_p95": 23.098643502137932,
+                "state_range_mean": 322.1000633239746,
+                "state_range_max": 352.46874237060547
+            }
+        },
+        {
+            "episode_index": 113,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1470650876676472,
+            "anomaly_score": 0.4052379766578254,
+            "features": {
+                "frame_count": 149.0,
+                "duration_seconds": 14.800000190734863,
+                "state_step_p95": 23.8344576965954,
+                "state_step_max": 29.52937281510697,
+                "action_magnitude_p95": 470.1737401948416,
+                "action_magnitude_max": 490.9297302058615,
+                "action_change_p95": 30.979131838723596,
+                "state_range_mean": 273.9947052001953,
+                "state_range_max": 301.01025390625
+            }
+        },
+        {
+            "episode_index": 36,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14740152588029853,
+            "anomaly_score": 0.40490153844517407,
+            "features": {
+                "frame_count": 142.0,
+                "duration_seconds": 14.100000381469727,
+                "state_step_p95": 16.96887947379014,
+                "state_step_max": 21.201547052539027,
+                "action_magnitude_p95": 504.918383838781,
+                "action_magnitude_max": 528.4183948350019,
+                "action_change_p95": 21.095023109728988,
+                "state_range_mean": 248.41838836669922,
+                "state_range_max": 319.703125
+            }
+        },
+        {
+            "episode_index": 115,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14798821509060883,
+            "anomaly_score": 0.40431484923486377,
+            "features": {
+                "frame_count": 97.0,
+                "duration_seconds": 9.600000381469727,
+                "state_step_p95": 16.62974389402463,
+                "state_step_max": 23.257627754144195,
+                "action_magnitude_p95": 533.107424192466,
+                "action_magnitude_max": 558.6573189353202,
+                "action_change_p95": 21.925857865083643,
+                "state_range_mean": 272.40828704833984,
+                "state_range_max": 280.6204528808594
+            }
+        },
+        {
+            "episode_index": 197,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.14807711776749938,
+            "anomaly_score": 0.4042259465579732,
+            "features": {
+                "frame_count": 167.0,
+                "duration_seconds": 16.600000381469727,
+                "state_step_p95": 20.36844719884457,
+                "state_step_max": 32.54460094276553,
+                "action_magnitude_p95": 471.12909180033745,
+                "action_magnitude_max": 517.0541557709405,
+                "action_change_p95": 25.951589165680865,
+                "state_range_mean": 280.9551658630371,
+                "state_range_max": 291.9662857055664
+            }
+        },
+        {
+            "episode_index": 33,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1494553296037846,
+            "anomaly_score": 0.402847734721688,
+            "features": {
+                "frame_count": 120.0,
+                "duration_seconds": 11.899999618530273,
+                "state_step_p95": 24.63244149956575,
+                "state_step_max": 33.08143198565661,
+                "action_magnitude_p95": 500.6614075398471,
+                "action_magnitude_max": 508.76812007043054,
+                "action_change_p95": 27.913287551759367,
+                "state_range_mean": 344.92840576171875,
+                "state_range_max": 350.91522216796875
+            }
+        },
+        {
+            "episode_index": 187,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15067628149025503,
+            "anomaly_score": 0.4016267828352176,
+            "features": {
+                "frame_count": 145.0,
+                "duration_seconds": 14.399999618530273,
+                "state_step_p95": 18.40877578395932,
+                "state_step_max": 27.334648241508376,
+                "action_magnitude_p95": 465.0152891944962,
+                "action_magnitude_max": 484.05061718791353,
+                "action_change_p95": 23.332360805762782,
+                "state_range_mean": 261.74485969543457,
+                "state_range_max": 286.72912979125977
+            }
+        },
+        {
+            "episode_index": 86,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15143290364597173,
+            "anomaly_score": 0.4008701606795009,
+            "features": {
+                "frame_count": 104.0,
+                "duration_seconds": 10.300000190734863,
+                "state_step_p95": 24.613041050503465,
+                "state_step_max": 27.39675152138395,
+                "action_magnitude_p95": 553.6666376907754,
+                "action_magnitude_max": 565.3326454398331,
+                "action_change_p95": 28.573863059121813,
+                "state_range_mean": 254.061279296875,
+                "state_range_max": 286.1187438964844
+            }
+        },
+        {
+            "episode_index": 24,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15175668457662722,
+            "anomaly_score": 0.4005463797488454,
+            "features": {
+                "frame_count": 98.0,
+                "duration_seconds": 9.699999809265137,
+                "state_step_p95": 21.250500200194185,
+                "state_step_max": 24.622098937752902,
+                "action_magnitude_p95": 499.0033823096599,
+                "action_magnitude_max": 525.8307712563045,
+                "action_change_p95": 30.62721661031232,
+                "state_range_mean": 286.2107391357422,
+                "state_range_max": 324.11016845703125
+            }
+        },
+        {
+            "episode_index": 9,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15181182403486293,
+            "anomaly_score": 0.4004912402906097,
+            "features": {
+                "frame_count": 134.0,
+                "duration_seconds": 13.300000190734863,
+                "state_step_p95": 24.478755372100515,
+                "state_step_max": 34.97437039994684,
+                "action_magnitude_p95": 516.53561876357,
+                "action_magnitude_max": 577.0147311811025,
+                "action_change_p95": 28.566266539190625,
+                "state_range_mean": 307.1190948486328,
+                "state_range_max": 335.0159606933594
+            }
+        },
+        {
+            "episode_index": 78,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15184660699416114,
+            "anomaly_score": 0.40045645733131147,
+            "features": {
+                "frame_count": 176.0,
+                "duration_seconds": 17.5,
+                "state_step_p95": 21.069782532103023,
+                "state_step_max": 29.88599970530657,
+                "action_magnitude_p95": 511.33843887457977,
+                "action_magnitude_max": 526.4370807608445,
+                "action_change_p95": 25.071657678474374,
+                "state_range_mean": 300.13047790527344,
+                "state_range_max": 374.433349609375
+            }
+        },
+        {
+            "episode_index": 89,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1535651765931489,
+            "anomaly_score": 0.3987378877323237,
+            "features": {
+                "frame_count": 138.0,
+                "duration_seconds": 13.699999809265137,
+                "state_step_p95": 24.687000038401326,
+                "state_step_max": 33.04985877042402,
+                "action_magnitude_p95": 498.30400567333896,
+                "action_magnitude_max": 534.8831648126533,
+                "action_change_p95": 31.756075777798188,
+                "state_range_mean": 313.55409717559814,
+                "state_range_max": 313.8260192871094
+            }
+        },
+        {
+            "episode_index": 145,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15535333960646402,
+            "anomaly_score": 0.3969497247190086,
+            "features": {
+                "frame_count": 167.0,
+                "duration_seconds": 16.600000381469727,
+                "state_step_p95": 21.366348568186552,
+                "state_step_max": 27.40640987609813,
+                "action_magnitude_p95": 479.4711852547492,
+                "action_magnitude_max": 511.4694516782014,
+                "action_change_p95": 28.664138958301816,
+                "state_range_mean": 277.29607009887695,
+                "state_range_max": 312.93688201904297
+            }
+        },
+        {
+            "episode_index": 81,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15542405221439431,
+            "anomaly_score": 0.3968790121110783,
+            "features": {
+                "frame_count": 113.0,
+                "duration_seconds": 11.199999809265137,
+                "state_step_p95": 17.509840555418076,
+                "state_step_max": 25.910562144944382,
+                "action_magnitude_p95": 481.37603127256716,
+                "action_magnitude_max": 490.6495694485016,
+                "action_change_p95": 21.92286581279493,
+                "state_range_mean": 286.44281101226807,
+                "state_range_max": 342.051851272583
+            }
+        },
+        {
+            "episode_index": 53,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15555715173946383,
+            "anomaly_score": 0.3967459125860088,
+            "features": {
+                "frame_count": 173.0,
+                "duration_seconds": 17.200000762939453,
+                "state_step_p95": 20.379651388368654,
+                "state_step_max": 26.079722992100276,
+                "action_magnitude_p95": 541.2652396300124,
+                "action_magnitude_max": 557.288076312422,
+                "action_change_p95": 26.08478007975577,
+                "state_range_mean": 311.2376823425293,
+                "state_range_max": 329.8656234741211
+            }
+        },
+        {
+            "episode_index": 162,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15561261247834002,
+            "anomaly_score": 0.3966904518471326,
+            "features": {
+                "frame_count": 161.0,
+                "duration_seconds": 16.0,
+                "state_step_p95": 19.36216699606594,
+                "state_step_max": 26.761693158810527,
+                "action_magnitude_p95": 536.9487871296479,
+                "action_magnitude_max": 569.5085600761414,
+                "action_change_p95": 26.204751246097658,
+                "state_range_mean": 319.3330936431885,
+                "state_range_max": 323.4382667541504
+            }
+        },
+        {
+            "episode_index": 103,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15643659942681049,
+            "anomaly_score": 0.3958664648986621,
+            "features": {
+                "frame_count": 141.0,
+                "duration_seconds": 14.0,
+                "state_step_p95": 23.74233655745386,
+                "state_step_max": 27.10576211254424,
+                "action_magnitude_p95": 566.3929731202534,
+                "action_magnitude_max": 576.0555528766301,
+                "action_change_p95": 27.265818913673094,
+                "state_range_mean": 269.5073127746582,
+                "state_range_max": 315.28995513916016
+            }
+        },
+        {
+            "episode_index": 32,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15842795245083635,
+            "anomaly_score": 0.39387511187463625,
+            "features": {
+                "frame_count": 148.0,
+                "duration_seconds": 14.699999809265137,
+                "state_step_p95": 17.951085425350318,
+                "state_step_max": 25.58325225476981,
+                "action_magnitude_p95": 508.53676563698224,
+                "action_magnitude_max": 517.0009671170839,
+                "action_change_p95": 23.778368597734932,
+                "state_range_mean": 299.3237190246582,
+                "state_range_max": 376.1025085449219
+            }
+        },
+        {
+            "episode_index": 198,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15877100971401664,
+            "anomaly_score": 0.39353205461145596,
+            "features": {
+                "frame_count": 125.0,
+                "duration_seconds": 12.399999618530273,
+                "state_step_p95": 18.534946198189278,
+                "state_step_max": 23.048737655972353,
+                "action_magnitude_p95": 470.55608400933033,
+                "action_magnitude_max": 482.8923275431077,
+                "action_change_p95": 25.37686699132307,
+                "state_range_mean": 280.04716873168945,
+                "state_range_max": 302.3089599609375
+            }
+        },
+        {
+            "episode_index": 109,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1591417007449762,
+            "anomaly_score": 0.3931613635804964,
+            "features": {
+                "frame_count": 145.0,
+                "duration_seconds": 14.399999618530273,
+                "state_step_p95": 23.17678647568244,
+                "state_step_max": 27.645822431417443,
+                "action_magnitude_p95": 513.5827248562807,
+                "action_magnitude_max": 530.6486596609851,
+                "action_change_p95": 29.17782461163147,
+                "state_range_mean": 250.11970138549805,
+                "state_range_max": 291.49605560302734
+            }
+        },
+        {
+            "episode_index": 45,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.15986879398515808,
+            "anomaly_score": 0.39243427034031453,
+            "features": {
+                "frame_count": 152.0,
+                "duration_seconds": 15.100000381469727,
+                "state_step_p95": 21.545632836445456,
+                "state_step_max": 29.484184416201476,
+                "action_magnitude_p95": 459.06671627625093,
+                "action_magnitude_max": 495.3836896790204,
+                "action_change_p95": 25.5244811231626,
+                "state_range_mean": 280.32982063293457,
+                "state_range_max": 293.41325759887695
+            }
+        },
+        {
+            "episode_index": 150,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16021931488389524,
+            "anomaly_score": 0.39208374944157737,
+            "features": {
+                "frame_count": 113.0,
+                "duration_seconds": 11.199999809265137,
+                "state_step_p95": 22.546314392290203,
+                "state_step_max": 27.835377701776196,
+                "action_magnitude_p95": 551.61590942124,
+                "action_magnitude_max": 570.1482263411858,
+                "action_change_p95": 24.68648986691271,
+                "state_range_mean": 320.4167671203613,
+                "state_range_max": 329.13206481933594
+            }
+        },
+        {
+            "episode_index": 117,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1606710143488218,
+            "anomaly_score": 0.3916320499766508,
+            "features": {
+                "frame_count": 116.0,
+                "duration_seconds": 11.5,
+                "state_step_p95": 25.947293005737148,
+                "state_step_max": 31.179221465569224,
+                "action_magnitude_p95": 511.110299578237,
+                "action_magnitude_max": 516.1782637810313,
+                "action_change_p95": 29.67949089935797,
+                "state_range_mean": 300.6864814758301,
+                "state_range_max": 358.5544128417969
+            }
+        },
+        {
+            "episode_index": 77,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1608192562444622,
+            "anomaly_score": 0.3914838080810104,
+            "features": {
+                "frame_count": 122.0,
+                "duration_seconds": 12.100000381469727,
+                "state_step_p95": 20.84696849314778,
+                "state_step_max": 34.031571707803685,
+                "action_magnitude_p95": 514.3941582020691,
+                "action_magnitude_max": 519.2157547686703,
+                "action_change_p95": 22.20360331117452,
+                "state_range_mean": 279.7285804748535,
+                "state_range_max": 321.9485778808594
+            }
+        },
+        {
+            "episode_index": 140,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16156791246694174,
+            "anomaly_score": 0.39073515185853086,
+            "features": {
+                "frame_count": 112.0,
+                "duration_seconds": 11.100000381469727,
+                "state_step_p95": 20.19333610676049,
+                "state_step_max": 24.266957580204277,
+                "action_magnitude_p95": 537.0654601386308,
+                "action_magnitude_max": 565.9717307427995,
+                "action_change_p95": 27.86498553355753,
+                "state_range_mean": 258.87267303466797,
+                "state_range_max": 281.7010498046875
+            }
+        },
+        {
+            "episode_index": 80,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16197033913789438,
+            "anomaly_score": 0.3903327251875782,
+            "features": {
+                "frame_count": 117.0,
+                "duration_seconds": 11.600000381469727,
+                "state_step_p95": 19.864850891438515,
+                "state_step_max": 33.655874346592746,
+                "action_magnitude_p95": 493.0279803422868,
+                "action_magnitude_max": 505.88733923671185,
+                "action_change_p95": 28.071337695236398,
+                "state_range_mean": 297.09745025634766,
+                "state_range_max": 338.37811279296875
+            }
+        },
+        {
+            "episode_index": 177,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.163651670863954,
+            "anomaly_score": 0.3886513934615186,
+            "features": {
+                "frame_count": 127.0,
+                "duration_seconds": 12.600000381469727,
+                "state_step_p95": 19.878523257273862,
+                "state_step_max": 22.997512422722558,
+                "action_magnitude_p95": 547.4965031732002,
+                "action_magnitude_max": 551.8523353216873,
+                "action_change_p95": 21.91626797351232,
+                "state_range_mean": 293.6899719238281,
+                "state_range_max": 322.3152542114258
+            }
+        },
+        {
+            "episode_index": 1,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16447744661032399,
+            "anomaly_score": 0.3878256177151486,
+            "features": {
+                "frame_count": 118.0,
+                "duration_seconds": 11.699999809265137,
+                "state_step_p95": 18.624465648544966,
+                "state_step_max": 26.199393171205912,
+                "action_magnitude_p95": 493.5410393771632,
+                "action_magnitude_max": 507.74501474657535,
+                "action_change_p95": 21.37045949863202,
+                "state_range_mean": 299.1089344024658,
+                "state_range_max": 312.8240547180176
+            }
+        },
+        {
+            "episode_index": 152,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16543031443971284,
+            "anomaly_score": 0.38687274988575976,
+            "features": {
+                "frame_count": 154.0,
+                "duration_seconds": 15.300000190734863,
+                "state_step_p95": 21.523402368576598,
+                "state_step_max": 31.46972508634308,
+                "action_magnitude_p95": 516.9335875691514,
+                "action_magnitude_max": 531.1732297471325,
+                "action_change_p95": 24.33620379916522,
+                "state_range_mean": 266.33698654174805,
+                "state_range_max": 317.97476959228516
+            }
+        },
+        {
+            "episode_index": 157,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16547453615051066,
+            "anomaly_score": 0.38682852817496194,
+            "features": {
+                "frame_count": 114.0,
+                "duration_seconds": 11.300000190734863,
+                "state_step_p95": 20.665032480731945,
+                "state_step_max": 25.358369455839906,
+                "action_magnitude_p95": 538.6773907574541,
+                "action_magnitude_max": 553.7300786484332,
+                "action_change_p95": 24.48136792336719,
+                "state_range_mean": 275.585262298584,
+                "state_range_max": 363.92456817626953
+            }
+        },
+        {
+            "episode_index": 136,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16560579909441187,
+            "anomaly_score": 0.38669726523106074,
+            "features": {
+                "frame_count": 125.0,
+                "duration_seconds": 12.399999618530273,
+                "state_step_p95": 20.710572038756663,
+                "state_step_max": 27.399133126848877,
+                "action_magnitude_p95": 535.9985690291685,
+                "action_magnitude_max": 564.6733569064509,
+                "action_change_p95": 22.686389558517128,
+                "state_range_mean": 296.95018005371094,
+                "state_range_max": 361.70037841796875
+            }
+        },
+        {
+            "episode_index": 102,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16574269301158523,
+            "anomaly_score": 0.3865603713138874,
+            "features": {
+                "frame_count": 114.0,
+                "duration_seconds": 11.300000190734863,
+                "state_step_p95": 18.732203838352817,
+                "state_step_max": 28.239949078859716,
+                "action_magnitude_p95": 534.4733368513843,
+                "action_magnitude_max": 538.5851836060847,
+                "action_change_p95": 25.71119120784707,
+                "state_range_mean": 289.2479839324951,
+                "state_range_max": 318.2370147705078
+            }
+        },
+        {
+            "episode_index": 175,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16585943632748967,
+            "anomaly_score": 0.38644362799798293,
+            "features": {
+                "frame_count": 146.0,
+                "duration_seconds": 14.5,
+                "state_step_p95": 22.051616213270364,
+                "state_step_max": 26.144524788674925,
+                "action_magnitude_p95": 503.9538620008973,
+                "action_magnitude_max": 521.9396516839854,
+                "action_change_p95": 25.079872407968907,
+                "state_range_mean": 342.3073539733887,
+                "state_range_max": 373.89495849609375
+            }
+        },
+        {
+            "episode_index": 72,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16601863651343235,
+            "anomaly_score": 0.38628442781204025,
+            "features": {
+                "frame_count": 148.0,
+                "duration_seconds": 14.699999809265137,
+                "state_step_p95": 22.691151094922983,
+                "state_step_max": 28.001213539225027,
+                "action_magnitude_p95": 493.645790595883,
+                "action_magnitude_max": 500.8792269599529,
+                "action_change_p95": 26.235875479410424,
+                "state_range_mean": 308.7356491088867,
+                "state_range_max": 361.1276550292969
+            }
+        },
+        {
+            "episode_index": 135,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16613046532257703,
+            "anomaly_score": 0.3861725990028956,
+            "features": {
+                "frame_count": 103.0,
+                "duration_seconds": 10.199999809265137,
+                "state_step_p95": 19.181148356623613,
+                "state_step_max": 23.344670208702574,
+                "action_magnitude_p95": 526.2190353006727,
+                "action_magnitude_max": 531.4329684917939,
+                "action_change_p95": 23.933780855191777,
+                "state_range_mean": 259.83774185180664,
+                "state_range_max": 279.96866607666016
+            }
+        },
+        {
+            "episode_index": 183,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1681578428469323,
+            "anomaly_score": 0.3841452214785403,
+            "features": {
+                "frame_count": 139.0,
+                "duration_seconds": 13.800000190734863,
+                "state_step_p95": 20.68770488316427,
+                "state_step_max": 27.630842370510496,
+                "action_magnitude_p95": 527.673785693131,
+                "action_magnitude_max": 543.6221113972463,
+                "action_change_p95": 22.20360331117452,
+                "state_range_mean": 269.93273544311523,
+                "state_range_max": 298.4360046386719
+            }
+        },
+        {
+            "episode_index": 47,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16860506188558816,
+            "anomaly_score": 0.38369800243988444,
+            "features": {
+                "frame_count": 109.0,
+                "duration_seconds": 10.800000190734863,
+                "state_step_p95": 23.425548340194478,
+                "state_step_max": 29.759429878454704,
+                "action_magnitude_p95": 520.7124218165102,
+                "action_magnitude_max": 542.3734875526274,
+                "action_change_p95": 26.688868947071814,
+                "state_range_mean": 294.6975326538086,
+                "state_range_max": 336.689697265625
+            }
+        },
+        {
+            "episode_index": 196,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.168796566713869,
+            "anomaly_score": 0.3835064976116036,
+            "features": {
+                "frame_count": 105.0,
+                "duration_seconds": 10.399999618530273,
+                "state_step_p95": 21.356064591437605,
+                "state_step_max": 24.155977811920014,
+                "action_magnitude_p95": 480.7831778051864,
+                "action_magnitude_max": 493.1703559623186,
+                "action_change_p95": 25.90739505047857,
+                "state_range_mean": 295.9549903869629,
+                "state_range_max": 296.12952423095703
+            }
+        },
+        {
+            "episode_index": 134,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1689005880394206,
+            "anomaly_score": 0.383402476286052,
+            "features": {
+                "frame_count": 123.0,
+                "duration_seconds": 12.199999809265137,
+                "state_step_p95": 21.927422218767017,
+                "state_step_max": 29.506095685610386,
+                "action_magnitude_p95": 501.27091144990663,
+                "action_magnitude_max": 524.4702088774919,
+                "action_change_p95": 25.03003824544968,
+                "state_range_mean": 237.25952911376953,
+                "state_range_max": 287.1023406982422
+            }
+        },
+        {
+            "episode_index": 21,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16909236543174783,
+            "anomaly_score": 0.3832106988937248,
+            "features": {
+                "frame_count": 115.0,
+                "duration_seconds": 11.399999618530273,
+                "state_step_p95": 20.08195782145413,
+                "state_step_max": 23.57899242820538,
+                "action_magnitude_p95": 492.59368149895437,
+                "action_magnitude_max": 498.4385619110945,
+                "action_change_p95": 24.84408341932795,
+                "state_range_mean": 233.38813018798828,
+                "state_range_max": 278.5050048828125
+            }
+        },
+        {
+            "episode_index": 44,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16935577998943635,
+            "anomaly_score": 0.38294728433603625,
+            "features": {
+                "frame_count": 127.0,
+                "duration_seconds": 12.600000381469727,
+                "state_step_p95": 20.693778918838838,
+                "state_step_max": 28.17366188837011,
+                "action_magnitude_p95": 478.38574296539065,
+                "action_magnitude_max": 493.4146329406942,
+                "action_change_p95": 25.778565430578023,
+                "state_range_mean": 247.30257034301758,
+                "state_range_max": 297.6257095336914
+            }
+        },
+        {
+            "episode_index": 143,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.16996356004571506,
+            "anomaly_score": 0.38233950427975755,
+            "features": {
+                "frame_count": 146.0,
+                "duration_seconds": 14.5,
+                "state_step_p95": 22.196189291395964,
+                "state_step_max": 28.085819867019396,
+                "action_magnitude_p95": 488.3626247307759,
+                "action_magnitude_max": 498.9318590749643,
+                "action_change_p95": 25.92615186568455,
+                "state_range_mean": 323.0517358779907,
+                "state_range_max": 349.49531745910645
+            }
+        },
+        {
+            "episode_index": 160,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1707621645970146,
+            "anomaly_score": 0.381540899728458,
+            "features": {
+                "frame_count": 147.0,
+                "duration_seconds": 14.600000381469727,
+                "state_step_p95": 22.63404115044309,
+                "state_step_max": 27.556921880668206,
+                "action_magnitude_p95": 480.15771963242685,
+                "action_magnitude_max": 498.0813186619229,
+                "action_change_p95": 27.40073850675617,
+                "state_range_mean": 274.40811920166016,
+                "state_range_max": 292.75743865966797
+            }
+        },
+        {
+            "episode_index": 42,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17221161807128782,
+            "anomaly_score": 0.3800914462541848,
+            "features": {
+                "frame_count": 136.0,
+                "duration_seconds": 13.5,
+                "state_step_p95": 20.645096984268072,
+                "state_step_max": 26.09203533639759,
+                "action_magnitude_p95": 538.9903743446082,
+                "action_magnitude_max": 557.8826041381825,
+                "action_change_p95": 27.16615541441225,
+                "state_range_mean": 265.9968490600586,
+                "state_range_max": 304.23731994628906
+            }
+        },
+        {
+            "episode_index": 124,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1722409973165524,
+            "anomaly_score": 0.3800620670089202,
+            "features": {
+                "frame_count": 148.0,
+                "duration_seconds": 14.699999809265137,
+                "state_step_p95": 20.932581350518205,
+                "state_step_max": 25.522775215131887,
+                "action_magnitude_p95": 518.3201903314595,
+                "action_magnitude_max": 530.7899772979893,
+                "action_change_p95": 26.248809496813376,
+                "state_range_mean": 313.00766372680664,
+                "state_range_max": 366.6602783203125
+            }
+        },
+        {
+            "episode_index": 27,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17231270403018156,
+            "anomaly_score": 0.37999036029529104,
+            "features": {
+                "frame_count": 112.0,
+                "duration_seconds": 11.100000381469727,
+                "state_step_p95": 20.07875985169956,
+                "state_step_max": 24.139270405143634,
+                "action_magnitude_p95": 492.54948989923844,
+                "action_magnitude_max": 512.2001561889649,
+                "action_change_p95": 25.059928172283335,
+                "state_range_mean": 237.94681549072266,
+                "state_range_max": 266.3298645019531
+            }
+        },
+        {
+            "episode_index": 74,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17270873225721645,
+            "anomaly_score": 0.37959433206825616,
+            "features": {
+                "frame_count": 118.0,
+                "duration_seconds": 11.699999809265137,
+                "state_step_p95": 19.571210106968778,
+                "state_step_max": 26.852168517313046,
+                "action_magnitude_p95": 484.9117799894575,
+                "action_magnitude_max": 496.1794030388605,
+                "action_change_p95": 23.400353899956837,
+                "state_range_mean": 262.70773696899414,
+                "state_range_max": 325.04163360595703
+            }
+        },
+        {
+            "episode_index": 130,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.1728285531319711,
+            "anomaly_score": 0.3794745111935015,
+            "features": {
+                "frame_count": 152.0,
+                "duration_seconds": 15.100000381469727,
+                "state_step_p95": 21.193967909588935,
+                "state_step_max": 24.410548941951948,
+                "action_magnitude_p95": 486.7956268896405,
+                "action_magnitude_max": 504.93761990962804,
+                "action_change_p95": 26.4734336529497,
+                "state_range_mean": 275.0060272216797,
+                "state_range_max": 307.9114227294922
+            }
+        },
+        {
+            "episode_index": 166,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17296567427851078,
+            "anomaly_score": 0.3793373900469618,
+            "features": {
+                "frame_count": 105.0,
+                "duration_seconds": 10.399999618530273,
+                "state_step_p95": 19.54217579388897,
+                "state_step_max": 22.235872228973463,
+                "action_magnitude_p95": 493.1724204687958,
+                "action_magnitude_max": 505.1148384278569,
+                "action_change_p95": 25.556194480654078,
+                "state_range_mean": 265.88636779785156,
+                "state_range_max": 286.8828430175781
+            }
+        },
+        {
+            "episode_index": 63,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17306804061167386,
+            "anomaly_score": 0.37923502371379875,
+            "features": {
+                "frame_count": 140.0,
+                "duration_seconds": 13.899999618530273,
+                "state_step_p95": 22.044730499923432,
+                "state_step_max": 27.421930437290094,
+                "action_magnitude_p95": 544.1950845066924,
+                "action_magnitude_max": 559.475647369928,
+                "action_change_p95": 26.808641050915394,
+                "state_range_mean": 311.47988510131836,
+                "state_range_max": 335.0208740234375
+            }
+        },
+        {
+            "episode_index": 167,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17478082076402146,
+            "anomaly_score": 0.37752224356145114,
+            "features": {
+                "frame_count": 140.0,
+                "duration_seconds": 13.899999618530273,
+                "state_step_p95": 19.75877789834154,
+                "state_step_max": 23.253093893869085,
+                "action_magnitude_p95": 486.6258703320939,
+                "action_magnitude_max": 505.15938078986517,
+                "action_change_p95": 24.10797525394542,
+                "state_range_mean": 282.3398857116699,
+                "state_range_max": 312.2402877807617
+            }
+        },
+        {
+            "episode_index": 67,
+            "status": "normal",
+            "prediction": 1,
+            "decision_score": 0.17568499658049636,
+            "anomaly_score": 0.37661806774497625,
+            "features": {
+                "frame_count": 104.0,
+                "duration_seconds": 10.300000190734863,
+                "state_step_p95": 22.08623479390601,
+                "state_step_max": 25.70245911846597,
+                "action_magnitude_p95": 511.64833647884717,
+                "action_magnitude_max": 536.0335810376063,
+                "action_change_p95": 23.763409701434423,
+                "state_range_mean": 287.81742095947266,
+                "state_range_max": 319.06378173828125
+            }
+        }
+    ],
+    "extraction_errors": []
+}

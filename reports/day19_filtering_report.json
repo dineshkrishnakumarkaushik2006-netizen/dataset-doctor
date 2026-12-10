@@ -1,0 +1,2081 @@
+{
+  "dataset": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/raw/pusht",
+  "quality_report": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/reports/day18_quality_report.json",
+  "policy": {
+    "minimum_quality_score": 75.0,
+    "quarantine_manual_review": true
+  },
+  "summary": {
+    "total_episodes": 206,
+    "processed_episodes": 206,
+    "quarantined_episodes": 0,
+    "original_rows": 25650,
+    "processed_rows": 25650,
+    "quarantined_rows": 0,
+    "row_conservation_passed": true,
+    "episode_conservation_passed": true
+  },
+  "processed": [
+    {
+      "episode_index": 0,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000000.parquet",
+      "rows": 161
+    },
+    {
+      "episode_index": 1,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000001.parquet",
+      "rows": 118
+    },
+    {
+      "episode_index": 2,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000002.parquet",
+      "rows": 141
+    },
+    {
+      "episode_index": 3,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000003.parquet",
+      "rows": 159
+    },
+    {
+      "episode_index": 4,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000004.parquet",
+      "rows": 159
+    },
+    {
+      "episode_index": 5,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000005.parquet",
+      "rows": 157
+    },
+    {
+      "episode_index": 6,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000006.parquet",
+      "rows": 69
+    },
+    {
+      "episode_index": 7,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000007.parquet",
+      "rows": 169
+    },
+    {
+      "episode_index": 8,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000008.parquet",
+      "rows": 80
+    },
+    {
+      "episode_index": 9,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000009.parquet",
+      "rows": 134
+    },
+    {
+      "episode_index": 10,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000010.parquet",
+      "rows": 188
+    },
+    {
+      "episode_index": 11,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000011.parquet",
+      "rows": 149
+    },
+    {
+      "episode_index": 12,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000012.parquet",
+      "rows": 140
+    },
+    {
+      "episode_index": 13,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000013.parquet",
+      "rows": 125
+    },
+    {
+      "episode_index": 14,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000014.parquet",
+      "rows": 107
+    },
+    {
+      "episode_index": 15,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000015.parquet",
+      "rows": 153
+    },
+    {
+      "episode_index": 16,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000016.parquet",
+      "rows": 126
+    },
+    {
+      "episode_index": 17,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000017.parquet",
+      "rows": 102
+    },
+    {
+      "episode_index": 18,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000018.parquet",
+      "rows": 86
+    },
+    {
+      "episode_index": 19,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000019.parquet",
+      "rows": 75
+    },
+    {
+      "episode_index": 20,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000020.parquet",
+      "rows": 142
+    },
+    {
+      "episode_index": 21,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000021.parquet",
+      "rows": 115
+    },
+    {
+      "episode_index": 22,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000022.parquet",
+      "rows": 109
+    },
+    {
+      "episode_index": 23,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000023.parquet",
+      "rows": 110
+    },
+    {
+      "episode_index": 24,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000024.parquet",
+      "rows": 98
+    },
+    {
+      "episode_index": 25,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000025.parquet",
+      "rows": 133
+    },
+    {
+      "episode_index": 26,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000026.parquet",
+      "rows": 158
+    },
+    {
+      "episode_index": 27,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000027.parquet",
+      "rows": 112
+    },
+    {
+      "episode_index": 28,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000028.parquet",
+      "rows": 107
+    },
+    {
+      "episode_index": 29,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000029.parquet",
+      "rows": 115
+    },
+    {
+      "episode_index": 30,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000030.parquet",
+      "rows": 84
+    },
+    {
+      "episode_index": 31,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000031.parquet",
+      "rows": 95
+    },
+    {
+      "episode_index": 32,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000032.parquet",
+      "rows": 148
+    },
+    {
+      "episode_index": 33,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000033.parquet",
+      "rows": 120
+    },
+    {
+      "episode_index": 34,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000034.parquet",
+      "rows": 142
+    },
+    {
+      "episode_index": 35,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000035.parquet",
+      "rows": 143
+    },
+    {
+      "episode_index": 36,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000036.parquet",
+      "rows": 142
+    },
+    {
+      "episode_index": 37,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000037.parquet",
+      "rows": 121
+    },
+    {
+      "episode_index": 38,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000038.parquet",
+      "rows": 186
+    },
+    {
+      "episode_index": 39,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000039.parquet",
+      "rows": 99
+    },
+    {
+      "episode_index": 40,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000040.parquet",
+      "rows": 139
+    },
+    {
+      "episode_index": 41,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000041.parquet",
+      "rows": 73
+    },
+    {
+      "episode_index": 42,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000042.parquet",
+      "rows": 136
+    },
+    {
+      "episode_index": 43,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000043.parquet",
+      "rows": 118
+    },
+    {
+      "episode_index": 44,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000044.parquet",
+      "rows": 127
+    },
+    {
+      "episode_index": 45,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000045.parquet",
+      "rows": 152
+    },
+    {
+      "episode_index": 46,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000046.parquet",
+      "rows": 83
+    },
+    {
+      "episode_index": 47,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000047.parquet",
+      "rows": 109
+    },
+    {
+      "episode_index": 48,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000048.parquet",
+      "rows": 138
+    },
+    {
+      "episode_index": 49,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000049.parquet",
+      "rows": 83
+    },
+    {
+      "episode_index": 50,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000050.parquet",
+      "rows": 69
+    },
+    {
+      "episode_index": 51,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000051.parquet",
+      "rows": 73
+    },
+    {
+      "episode_index": 52,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000052.parquet",
+      "rows": 136
+    },
+    {
+      "episode_index": 53,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000053.parquet",
+      "rows": 173
+    },
+    {
+      "episode_index": 54,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000054.parquet",
+      "rows": 205
+    },
+    {
+      "episode_index": 55,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000055.parquet",
+      "rows": 106
+    },
+    {
+      "episode_index": 56,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000056.parquet",
+      "rows": 105
+    },
+    {
+      "episode_index": 57,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000057.parquet",
+      "rows": 83
+    },
+    {
+      "episode_index": 58,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000058.parquet",
+      "rows": 118
+    },
+    {
+      "episode_index": 59,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000059.parquet",
+      "rows": 122
+    },
+    {
+      "episode_index": 60,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000060.parquet",
+      "rows": 60
+    },
+    {
+      "episode_index": 61,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000061.parquet",
+      "rows": 150
+    },
+    {
+      "episode_index": 62,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000062.parquet",
+      "rows": 67
+    },
+    {
+      "episode_index": 63,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000063.parquet",
+      "rows": 140
+    },
+    {
+      "episode_index": 64,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000064.parquet",
+      "rows": 103
+    },
+    {
+      "episode_index": 65,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000065.parquet",
+      "rows": 166
+    },
+    {
+      "episode_index": 66,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000066.parquet",
+      "rows": 67
+    },
+    {
+      "episode_index": 67,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000067.parquet",
+      "rows": 104
+    },
+    {
+      "episode_index": 68,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000068.parquet",
+      "rows": 90
+    },
+    {
+      "episode_index": 69,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000069.parquet",
+      "rows": 150
+    },
+    {
+      "episode_index": 70,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000070.parquet",
+      "rows": 186
+    },
+    {
+      "episode_index": 71,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000071.parquet",
+      "rows": 134
+    },
+    {
+      "episode_index": 72,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000072.parquet",
+      "rows": 148
+    },
+    {
+      "episode_index": 73,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000073.parquet",
+      "rows": 112
+    },
+    {
+      "episode_index": 74,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000074.parquet",
+      "rows": 118
+    },
+    {
+      "episode_index": 75,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000075.parquet",
+      "rows": 98
+    },
+    {
+      "episode_index": 76,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000076.parquet",
+      "rows": 89
+    },
+    {
+      "episode_index": 77,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000077.parquet",
+      "rows": 122
+    },
+    {
+      "episode_index": 78,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000078.parquet",
+      "rows": 176
+    },
+    {
+      "episode_index": 79,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000079.parquet",
+      "rows": 70
+    },
+    {
+      "episode_index": 80,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000080.parquet",
+      "rows": 117
+    },
+    {
+      "episode_index": 81,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000081.parquet",
+      "rows": 113
+    },
+    {
+      "episode_index": 82,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000082.parquet",
+      "rows": 94
+    },
+    {
+      "episode_index": 83,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000083.parquet",
+      "rows": 139
+    },
+    {
+      "episode_index": 84,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000084.parquet",
+      "rows": 80
+    },
+    {
+      "episode_index": 85,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000085.parquet",
+      "rows": 111
+    },
+    {
+      "episode_index": 86,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000086.parquet",
+      "rows": 104
+    },
+    {
+      "episode_index": 87,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000087.parquet",
+      "rows": 115
+    },
+    {
+      "episode_index": 88,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000088.parquet",
+      "rows": 81
+    },
+    {
+      "episode_index": 89,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000089.parquet",
+      "rows": 138
+    },
+    {
+      "episode_index": 90,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000090.parquet",
+      "rows": 109
+    },
+    {
+      "episode_index": 91,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000091.parquet",
+      "rows": 101
+    },
+    {
+      "episode_index": 92,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000092.parquet",
+      "rows": 78
+    },
+    {
+      "episode_index": 93,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000093.parquet",
+      "rows": 64
+    },
+    {
+      "episode_index": 94,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000094.parquet",
+      "rows": 67
+    },
+    {
+      "episode_index": 95,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000095.parquet",
+      "rows": 107
+    },
+    {
+      "episode_index": 96,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000096.parquet",
+      "rows": 190
+    },
+    {
+      "episode_index": 97,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000097.parquet",
+      "rows": 111
+    },
+    {
+      "episode_index": 98,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000098.parquet",
+      "rows": 68
+    },
+    {
+      "episode_index": 99,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000099.parquet",
+      "rows": 82
+    },
+    {
+      "episode_index": 100,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000100.parquet",
+      "rows": 117
+    },
+    {
+      "episode_index": 101,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000101.parquet",
+      "rows": 92
+    },
+    {
+      "episode_index": 102,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000102.parquet",
+      "rows": 114
+    },
+    {
+      "episode_index": 103,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000103.parquet",
+      "rows": 141
+    },
+    {
+      "episode_index": 104,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000104.parquet",
+      "rows": 137
+    },
+    {
+      "episode_index": 105,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000105.parquet",
+      "rows": 75
+    },
+    {
+      "episode_index": 106,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000106.parquet",
+      "rows": 126
+    },
+    {
+      "episode_index": 107,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000107.parquet",
+      "rows": 197
+    },
+    {
+      "episode_index": 108,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000108.parquet",
+      "rows": 112
+    },
+    {
+      "episode_index": 109,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000109.parquet",
+      "rows": 145
+    },
+    {
+      "episode_index": 110,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000110.parquet",
+      "rows": 131
+    },
+    {
+      "episode_index": 111,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000111.parquet",
+      "rows": 98
+    },
+    {
+      "episode_index": 112,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000112.parquet",
+      "rows": 71
+    },
+    {
+      "episode_index": 113,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000113.parquet",
+      "rows": 149
+    },
+    {
+      "episode_index": 114,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000114.parquet",
+      "rows": 165
+    },
+    {
+      "episode_index": 115,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000115.parquet",
+      "rows": 97
+    },
+    {
+      "episode_index": 116,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000116.parquet",
+      "rows": 178
+    },
+    {
+      "episode_index": 117,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000117.parquet",
+      "rows": 116
+    },
+    {
+      "episode_index": 118,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000118.parquet",
+      "rows": 102
+    },
+    {
+      "episode_index": 119,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000119.parquet",
+      "rows": 121
+    },
+    {
+      "episode_index": 120,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000120.parquet",
+      "rows": 65
+    },
+    {
+      "episode_index": 121,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000121.parquet",
+      "rows": 137
+    },
+    {
+      "episode_index": 122,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000122.parquet",
+      "rows": 119
+    },
+    {
+      "episode_index": 123,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000123.parquet",
+      "rows": 205
+    },
+    {
+      "episode_index": 124,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000124.parquet",
+      "rows": 148
+    },
+    {
+      "episode_index": 125,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000125.parquet",
+      "rows": 159
+    },
+    {
+      "episode_index": 126,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000126.parquet",
+      "rows": 171
+    },
+    {
+      "episode_index": 127,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000127.parquet",
+      "rows": 141
+    },
+    {
+      "episode_index": 128,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000128.parquet",
+      "rows": 96
+    },
+    {
+      "episode_index": 129,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000129.parquet",
+      "rows": 156
+    },
+    {
+      "episode_index": 130,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000130.parquet",
+      "rows": 152
+    },
+    {
+      "episode_index": 131,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000131.parquet",
+      "rows": 183
+    },
+    {
+      "episode_index": 132,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000132.parquet",
+      "rows": 155
+    },
+    {
+      "episode_index": 133,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000133.parquet",
+      "rows": 131
+    },
+    {
+      "episode_index": 134,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000134.parquet",
+      "rows": 123
+    },
+    {
+      "episode_index": 135,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000135.parquet",
+      "rows": 103
+    },
+    {
+      "episode_index": 136,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000136.parquet",
+      "rows": 125
+    },
+    {
+      "episode_index": 137,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000137.parquet",
+      "rows": 92
+    },
+    {
+      "episode_index": 138,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000138.parquet",
+      "rows": 186
+    },
+    {
+      "episode_index": 139,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000139.parquet",
+      "rows": 105
+    },
+    {
+      "episode_index": 140,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000140.parquet",
+      "rows": 112
+    },
+    {
+      "episode_index": 141,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000141.parquet",
+      "rows": 186
+    },
+    {
+      "episode_index": 142,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000142.parquet",
+      "rows": 122
+    },
+    {
+      "episode_index": 143,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000143.parquet",
+      "rows": 146
+    },
+    {
+      "episode_index": 144,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000144.parquet",
+      "rows": 133
+    },
+    {
+      "episode_index": 145,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000145.parquet",
+      "rows": 167
+    },
+    {
+      "episode_index": 146,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000146.parquet",
+      "rows": 103
+    },
+    {
+      "episode_index": 147,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000147.parquet",
+      "rows": 162
+    },
+    {
+      "episode_index": 148,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000148.parquet",
+      "rows": 78
+    },
+    {
+      "episode_index": 149,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000149.parquet",
+      "rows": 137
+    },
+    {
+      "episode_index": 150,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000150.parquet",
+      "rows": 113
+    },
+    {
+      "episode_index": 151,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000151.parquet",
+      "rows": 152
+    },
+    {
+      "episode_index": 152,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000152.parquet",
+      "rows": 154
+    },
+    {
+      "episode_index": 153,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000153.parquet",
+      "rows": 97
+    },
+    {
+      "episode_index": 154,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000154.parquet",
+      "rows": 99
+    },
+    {
+      "episode_index": 155,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000155.parquet",
+      "rows": 94
+    },
+    {
+      "episode_index": 156,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000156.parquet",
+      "rows": 90
+    },
+    {
+      "episode_index": 157,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000157.parquet",
+      "rows": 114
+    },
+    {
+      "episode_index": 158,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000158.parquet",
+      "rows": 105
+    },
+    {
+      "episode_index": 159,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000159.parquet",
+      "rows": 94
+    },
+    {
+      "episode_index": 160,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000160.parquet",
+      "rows": 147
+    },
+    {
+      "episode_index": 161,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000161.parquet",
+      "rows": 137
+    },
+    {
+      "episode_index": 162,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000162.parquet",
+      "rows": 161
+    },
+    {
+      "episode_index": 163,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000163.parquet",
+      "rows": 76
+    },
+    {
+      "episode_index": 164,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000164.parquet",
+      "rows": 126
+    },
+    {
+      "episode_index": 165,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000165.parquet",
+      "rows": 193
+    },
+    {
+      "episode_index": 166,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000166.parquet",
+      "rows": 105
+    },
+    {
+      "episode_index": 167,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000167.parquet",
+      "rows": 140
+    },
+    {
+      "episode_index": 168,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000168.parquet",
+      "rows": 85
+    },
+    {
+      "episode_index": 169,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000169.parquet",
+      "rows": 134
+    },
+    {
+      "episode_index": 170,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000170.parquet",
+      "rows": 130
+    },
+    {
+      "episode_index": 171,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000171.parquet",
+      "rows": 115
+    },
+    {
+      "episode_index": 172,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000172.parquet",
+      "rows": 78
+    },
+    {
+      "episode_index": 173,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000173.parquet",
+      "rows": 131
+    },
+    {
+      "episode_index": 174,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000174.parquet",
+      "rows": 246
+    },
+    {
+      "episode_index": 175,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000175.parquet",
+      "rows": 146
+    },
+    {
+      "episode_index": 176,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000176.parquet",
+      "rows": 89
+    },
+    {
+      "episode_index": 177,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000177.parquet",
+      "rows": 127
+    },
+    {
+      "episode_index": 178,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000178.parquet",
+      "rows": 148
+    },
+    {
+      "episode_index": 179,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000179.parquet",
+      "rows": 155
+    },
+    {
+      "episode_index": 180,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000180.parquet",
+      "rows": 170
+    },
+    {
+      "episode_index": 181,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000181.parquet",
+      "rows": 107
+    },
+    {
+      "episode_index": 182,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000182.parquet",
+      "rows": 56
+    },
+    {
+      "episode_index": 183,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000183.parquet",
+      "rows": 139
+    },
+    {
+      "episode_index": 184,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000184.parquet",
+      "rows": 229
+    },
+    {
+      "episode_index": 185,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000185.parquet",
+      "rows": 64
+    },
+    {
+      "episode_index": 186,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000186.parquet",
+      "rows": 92
+    },
+    {
+      "episode_index": 187,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000187.parquet",
+      "rows": 145
+    },
+    {
+      "episode_index": 188,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000188.parquet",
+      "rows": 105
+    },
+    {
+      "episode_index": 189,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000189.parquet",
+      "rows": 160
+    },
+    {
+      "episode_index": 190,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000190.parquet",
+      "rows": 204
+    },
+    {
+      "episode_index": 191,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000191.parquet",
+      "rows": 159
+    },
+    {
+      "episode_index": 192,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000192.parquet",
+      "rows": 185
+    },
+    {
+      "episode_index": 193,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000193.parquet",
+      "rows": 125
+    },
+    {
+      "episode_index": 194,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000194.parquet",
+      "rows": 95
+    },
+    {
+      "episode_index": 195,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000195.parquet",
+      "rows": 100
+    },
+    {
+      "episode_index": 196,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000196.parquet",
+      "rows": 105
+    },
+    {
+      "episode_index": 197,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000197.parquet",
+      "rows": 167
+    },
+    {
+      "episode_index": 198,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000198.parquet",
+      "rows": 125
+    },
+    {
+      "episode_index": 199,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000199.parquet",
+      "rows": 153
+    },
+    {
+      "episode_index": 200,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000200.parquet",
+      "rows": 167
+    },
+    {
+      "episode_index": 201,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000201.parquet",
+      "rows": 92
+    },
+    {
+      "episode_index": 202,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000202.parquet",
+      "rows": 167
+    },
+    {
+      "episode_index": 203,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000203.parquet",
+      "rows": 150
+    },
+    {
+      "episode_index": 204,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000204.parquet",
+      "rows": 133
+    },
+    {
+      "episode_index": 205,
+      "quality_score": 90.0,
+      "accepted": true,
+      "destination": "processed",
+      "reasons": [],
+      "manual_review_required": false,
+      "path": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht/processed/episode_000205.parquet",
+      "rows": 49
+    }
+  ],
+  "quarantine": []
+}

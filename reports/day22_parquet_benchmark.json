@@ -1,0 +1,55 @@
+{
+  "benchmark": "DuckDB vs Pandas Parquet Analytics",
+  "dataset": "/home/dinesh-krishn-kumar-kaushik/projects/dataset-doctor/datasets/filtered/pusht",
+  "parquet_file_count": 206,
+  "repetitions": 3,
+  "duckdb": {
+    "runs_seconds": [
+      0.07110384099996736,
+      0.05715839799995592,
+      0.05712569299976167
+    ],
+    "median_seconds": 0.05715839799995592,
+    "mean_seconds": 0.061795977333228315,
+    "minimum_seconds": 0.05712569299976167,
+    "maximum_seconds": 0.07110384099996736,
+    "total_rows": 25650,
+    "total_episodes": 206,
+    "summary": {
+      "duplicate_frames": 0,
+      "missing_frame_estimate": 0,
+      "duplicate_timestamps": 0,
+      "backward_timestamps": 0,
+      "null_frames": 0,
+      "null_timestamps": 0
+    }
+  },
+  "pandas": {
+    "runs_seconds": [
+      0.23836680699969293,
+      0.23172968199969546,
+      0.23075232100018184
+    ],
+    "median_seconds": 0.23172968199969546,
+    "mean_seconds": 0.23361626999985674,
+    "minimum_seconds": 0.23075232100018184,
+    "maximum_seconds": 0.23836680699969293,
+    "total_rows": 25650,
+    "total_episodes": 206,
+    "summary": {
+      "duplicate_frames": 0,
+      "missing_frame_estimate": 0,
+      "duplicate_timestamps": 0,
+      "backward_timestamps": 0,
+      "null_frames": 0,
+      "null_timestamps": 0
+    }
+  },
+  "comparison": {
+    "results_match": true,
+    "median_speedup_pandas_over_duckdb": 4.054166843512202,
+    "faster_engine": "duckdb",
+    "duckdb_rows_per_second": 448752.954902966,
+    "pandas_rows_per_second": 110689.31601103094
+  }
+}
